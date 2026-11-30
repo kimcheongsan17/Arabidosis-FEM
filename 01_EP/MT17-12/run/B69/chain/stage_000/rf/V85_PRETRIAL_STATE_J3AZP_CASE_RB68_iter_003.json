@@ -1,0 +1,5754 @@
+{
+  "applied_pressure_by_surface": {
+    "AZ_p_surface_01": 0.11243097068913434, 
+    "AZ_p_surface_02": 0.09648280611112263, 
+    "AZ_p_surface_03": 0.09312421912490455, 
+    "AZ_p_surface_04": 0.09222678889682145, 
+    "AZ_p_surface_05": 0.09205906193478769, 
+    "AZ_p_surface_06": 0.09183684702687972, 
+    "AZ_p_surface_07": 0.0915393105513999, 
+    "AZ_p_surface_08": 0.0911491296341008, 
+    "AZ_p_surface_09": 0.09061920671759527, 
+    "AZ_p_surface_10": 0.09003393036653361, 
+    "AZ_p_surface_11": 0.08937948688388589, 
+    "AZ_p_surface_12": 0.08866042481629659, 
+    "AZ_p_surface_13": 0.08848471294751083, 
+    "AZ_p_surface_14": 0.08960211977909151, 
+    "AZ_p_surface_15": 0.09948154446034661, 
+    "PEDI_p_surface_01": 0.0, 
+    "PEDI_p_surface_02": 0.0, 
+    "top_surface_p": 0.0
+  }, 
+  "base_length_by_set": {
+    "AZ_L_SUR_TOTAL": 136.71511731529307, 
+    "AZ_L_sur_01": 9.107772936601094, 
+    "AZ_L_sur_02": 9.260742049142111, 
+    "AZ_L_sur_03": 9.29824119421261, 
+    "AZ_L_sur_04": 9.308918906472556, 
+    "AZ_L_sur_05": 9.311963840835954, 
+    "AZ_L_sur_06": 9.315440568907466, 
+    "AZ_L_sur_07": 9.320048731816758, 
+    "AZ_L_sur_08": 9.323784643002124, 
+    "AZ_L_sur_09": 9.329474959784797, 
+    "AZ_L_sur_10": 9.335830753079389, 
+    "AZ_L_sur_11": 9.337885709966296, 
+    "AZ_L_sur_12": 9.349115846831095, 
+    "AZ_L_sur_13": 9.337140460039238, 
+    "AZ_L_sur_14": 9.336189334469978, 
+    "AZ_L_sur_15": 6.4425673801316545, 
+    "PEDI_L_SUR_01": 215.82835486354688, 
+    "PEDI_L_SUR_02": 41.65847755778835, 
+    "TOP_L_SUR": 164.42202353477478
+  }, 
+  "base_pressure_by_surface": {
+    "AZ_p_surface_01": 0.1217445474823, 
+    "AZ_p_surface_02": 0.1198469894205, 
+    "AZ_p_surface_03": 0.1194188038828, 
+    "AZ_p_surface_04": 0.1192597415595, 
+    "AZ_p_surface_05": 0.1191504200723, 
+    "AZ_p_surface_06": 0.1190697269697, 
+    "AZ_p_surface_07": 0.1189749283442, 
+    "AZ_p_surface_08": 0.118941602397, 
+    "AZ_p_surface_09": 0.1189182269404, 
+    "AZ_p_surface_10": 0.1188682263499, 
+    "AZ_p_surface_11": 0.119051134444, 
+    "AZ_p_surface_12": 0.118921931641, 
+    "AZ_p_surface_13": 0.1195136902985, 
+    "AZ_p_surface_14": 0.1193784147225, 
+    "AZ_p_surface_15": 0.1224355590859, 
+    "PEDI_p_surface_01": 0.0, 
+    "PEDI_p_surface_02": 0.0, 
+    "top_surface_p": 0.0
+  }, 
+  "embedded_Pbase_memory_used_for_increment": true, 
+  "feedback_reference_policy": "ORIGINAL_JOB3_L0_PROGRESSIVE_LAMBDA_EMBEDDED_PBASE_HISTORY_PLUS_NONNEGATIVE_APPLIED", 
+  "first_sequential_lambda_alignment_pending": {
+    "AZ_01": false, 
+    "AZ_02": false, 
+    "AZ_03": false, 
+    "AZ_04": false, 
+    "AZ_05": false, 
+    "AZ_06": false, 
+    "AZ_07": false, 
+    "AZ_08": false, 
+    "AZ_09": false, 
+    "AZ_10": false, 
+    "AZ_11": false, 
+    "AZ_12": false, 
+    "AZ_13": false, 
+    "AZ_14": false, 
+    "AZ_15": false, 
+    "PEDI_01": false, 
+    "PEDI_02": false, 
+    "TOP": false
+  }, 
+  "format": "V68_EMBEDDED_PBASE_HISTORY_STATE_1", 
+  "group_lambda": {
+    "AZ_01": 0.2, 
+    "AZ_02": 0.2, 
+    "AZ_03": 0.2, 
+    "AZ_04": 0.2, 
+    "AZ_05": 0.2, 
+    "AZ_06": 0.2, 
+    "AZ_07": 0.2, 
+    "AZ_08": 0.2, 
+    "AZ_09": 0.2, 
+    "AZ_10": 0.2, 
+    "AZ_11": 0.2, 
+    "AZ_12": 0.2, 
+    "AZ_13": 0.2, 
+    "AZ_14": 0.2, 
+    "AZ_15": 0.2, 
+    "PEDI_01": 0.5, 
+    "PEDI_02": 0.5, 
+    "TOP": 0.5
+  }, 
+  "immutable_L0_by_set": {
+    "AZ_L_sur_01": 9.000004147480922, 
+    "AZ_L_sur_02": 8.98680166391147, 
+    "AZ_L_sur_03": 8.986802529791985, 
+    "AZ_L_sur_04": 8.986801663913957, 
+    "AZ_L_sur_05": 8.986831619938865, 
+    "AZ_L_sur_06": 8.986832618470634, 
+    "AZ_L_sur_07": 8.986800665378885, 
+    "AZ_L_sur_08": 8.986801663897243, 
+    "AZ_L_sur_09": 8.986831619964088, 
+    "AZ_L_sur_10": 8.98680252979123, 
+    "AZ_L_sur_11": 8.9868016639139, 
+    "AZ_L_sur_12": 8.986831619964086, 
+    "AZ_L_sur_13": 8.9868016639139, 
+    "AZ_L_sur_14": 8.986801663912168, 
+    "AZ_L_sur_15": 6.295052686976375, 
+    "AZ_L_sur_TOTAL": 132.1236000212197, 
+    "PEDI_L_sur_01": 213.66239646027094, 
+    "PEDI_L_sur_02": 41.05999800000001, 
+    "top_L_sur": 163.39999400000002
+  }, 
+  "immutable_l0_sha256": "c220c9a58b494734490e6bc97193ac5ecf07840f59ebf32ecb25e95ca6df301a", 
+  "immutable_l0_source": "PREPARED_SOURCE_Job-3.inp", 
+  "inherited_control_lambda_floor": {
+    "AZ_01": 0.10129430499009674, 
+    "AZ_02": 0.10129430499009674, 
+    "AZ_03": 0.10129430499009674, 
+    "AZ_04": 0.10129430499009674, 
+    "AZ_05": 0.10129430499009674, 
+    "AZ_06": 0.10129430499009674, 
+    "AZ_07": 0.10129430499009674, 
+    "AZ_08": 0.10129430499009674, 
+    "AZ_09": 0.10129430499009674, 
+    "AZ_10": 0.10129430499009674, 
+    "AZ_11": 0.10129430499009674, 
+    "AZ_12": 0.10129430499009674, 
+    "AZ_13": 0.10129430499009674, 
+    "AZ_14": 0.10129430499009674, 
+    "AZ_15": 0.10129430499009674, 
+    "PEDI_01": 0.30000000000000004, 
+    "PEDI_02": 0.30000000000000004, 
+    "TOP": 0.30000000000000004
+  }, 
+  "initialization_job": false, 
+  "iteration": 3, 
+  "job": "J3AZP_CASE_RB68_iter_003", 
+  "job3new_initial_current_length_by_set": {
+    "AZ_L_sur_01": 9.107772936601092, 
+    "AZ_L_sur_02": 9.260742049142111, 
+    "AZ_L_sur_03": 9.29824119421261, 
+    "AZ_L_sur_04": 9.308918906472552, 
+    "AZ_L_sur_05": 9.311963840835954, 
+    "AZ_L_sur_06": 9.315440568907468, 
+    "AZ_L_sur_07": 9.320048731816758, 
+    "AZ_L_sur_08": 9.323784643002124, 
+    "AZ_L_sur_09": 9.329474959784797, 
+    "AZ_L_sur_10": 9.33583075307939, 
+    "AZ_L_sur_11": 9.337885709966296, 
+    "AZ_L_sur_12": 9.349115846831095, 
+    "AZ_L_sur_13": 9.337140460039237, 
+    "AZ_L_sur_14": 9.33618933446998, 
+    "AZ_L_sur_15": 6.4425673801316545, 
+    "PEDI_L_sur_01": 215.82835486354696, 
+    "PEDI_L_sur_02": 41.658477557788345, 
+    "top_L_sur": 164.42202353477478
+  }, 
+  "job3new_length_used_as_reference": false, 
+  "job3new_role": "STRESS_FREE_REMESHED_GEOMETRY_ASSOCIATED_WITH_EMBEDDED_PBASE_HISTORY", 
+  "nonnegative_applied_pressure_only": true, 
+  "original_L0_by_set": {
+    "AZ_L_sur_01": 9.000004147480922, 
+    "AZ_L_sur_02": 8.98680166391147, 
+    "AZ_L_sur_03": 8.986802529791985, 
+    "AZ_L_sur_04": 8.986801663913957, 
+    "AZ_L_sur_05": 8.986831619938865, 
+    "AZ_L_sur_06": 8.986832618470634, 
+    "AZ_L_sur_07": 8.986800665378885, 
+    "AZ_L_sur_08": 8.986801663897243, 
+    "AZ_L_sur_09": 8.986831619964088, 
+    "AZ_L_sur_10": 8.98680252979123, 
+    "AZ_L_sur_11": 8.9868016639139, 
+    "AZ_L_sur_12": 8.986831619964086, 
+    "AZ_L_sur_13": 8.9868016639139, 
+    "AZ_L_sur_14": 8.986801663912168, 
+    "AZ_L_sur_15": 6.295052686976375, 
+    "AZ_L_sur_TOTAL": 132.1236000212197, 
+    "PEDI_L_sur_01": 213.66239646027094, 
+    "PEDI_L_sur_02": 41.05999800000001, 
+    "top_L_sur": 163.39999400000002
+  }, 
+  "p_ref_by_surface": {
+    "AZ_p_surface_01": 1.24, 
+    "AZ_p_surface_02": 1.24, 
+    "AZ_p_surface_03": 1.24, 
+    "AZ_p_surface_04": 1.24, 
+    "AZ_p_surface_05": 1.24, 
+    "AZ_p_surface_06": 1.24, 
+    "AZ_p_surface_07": 1.24, 
+    "AZ_p_surface_08": 1.24, 
+    "AZ_p_surface_09": 1.24, 
+    "AZ_p_surface_10": 1.24, 
+    "AZ_p_surface_11": 1.24, 
+    "AZ_p_surface_12": 1.24, 
+    "AZ_p_surface_13": 1.24, 
+    "AZ_p_surface_14": 1.24, 
+    "AZ_p_surface_15": 1.24, 
+    "PEDI_p_surface_01": 0.0, 
+    "PEDI_p_surface_02": 0.0, 
+    "top_surface_p": 0.0
+  }, 
+  "physical_total_by_surface": {
+    "AZ_p_surface_01": 0.23417551817143434, 
+    "AZ_p_surface_02": 0.21632979553162263, 
+    "AZ_p_surface_03": 0.21254302300770456, 
+    "AZ_p_surface_04": 0.21148653045632146, 
+    "AZ_p_surface_05": 0.2112094820070877, 
+    "AZ_p_surface_06": 0.21090657399657972, 
+    "AZ_p_surface_07": 0.2105142388955999, 
+    "AZ_p_surface_08": 0.2100907320311008, 
+    "AZ_p_surface_09": 0.20953743365799526, 
+    "AZ_p_surface_10": 0.2089021567164336, 
+    "AZ_p_surface_11": 0.2084306213278859, 
+    "AZ_p_surface_12": 0.20758235645729659, 
+    "AZ_p_surface_13": 0.20799840324601082, 
+    "AZ_p_surface_14": 0.20898053450159151, 
+    "AZ_p_surface_15": 0.2219171035462466, 
+    "PEDI_p_surface_01": 0.0, 
+    "PEDI_p_surface_02": 0.0, 
+    "top_surface_p": 0.0
+  }, 
+  "surface_family": {
+    "AZ_p_surface_01": "AZ", 
+    "AZ_p_surface_02": "AZ", 
+    "AZ_p_surface_03": "AZ", 
+    "AZ_p_surface_04": "AZ", 
+    "AZ_p_surface_05": "AZ", 
+    "AZ_p_surface_06": "AZ", 
+    "AZ_p_surface_07": "AZ", 
+    "AZ_p_surface_08": "AZ", 
+    "AZ_p_surface_09": "AZ", 
+    "AZ_p_surface_10": "AZ", 
+    "AZ_p_surface_11": "AZ", 
+    "AZ_p_surface_12": "AZ", 
+    "AZ_p_surface_13": "AZ", 
+    "AZ_p_surface_14": "AZ", 
+    "AZ_p_surface_15": "AZ", 
+    "PEDI_p_surface_01": "PEDI_01", 
+    "PEDI_p_surface_02": "PEDI_02", 
+    "top_surface_p": "TOP"
+  }, 
+  "surface_group": {
+    "AZ_p_surface_01": "AZ_01", 
+    "AZ_p_surface_02": "AZ_02", 
+    "AZ_p_surface_03": "AZ_03", 
+    "AZ_p_surface_04": "AZ_04", 
+    "AZ_p_surface_05": "AZ_05", 
+    "AZ_p_surface_06": "AZ_06", 
+    "AZ_p_surface_07": "AZ_07", 
+    "AZ_p_surface_08": "AZ_08", 
+    "AZ_p_surface_09": "AZ_09", 
+    "AZ_p_surface_10": "AZ_10", 
+    "AZ_p_surface_11": "AZ_11", 
+    "AZ_p_surface_12": "AZ_12", 
+    "AZ_p_surface_13": "AZ_13", 
+    "AZ_p_surface_14": "AZ_14", 
+    "AZ_p_surface_15": "AZ_15", 
+    "PEDI_p_surface_01": "PEDI_01", 
+    "PEDI_p_surface_02": "PEDI_02", 
+    "top_surface_p": "TOP"
+  }, 
+  "surface_length_set": {
+    "AZ_p_surface_01": "AZ_L_sur_01", 
+    "AZ_p_surface_02": "AZ_L_sur_02", 
+    "AZ_p_surface_03": "AZ_L_sur_03", 
+    "AZ_p_surface_04": "AZ_L_sur_04", 
+    "AZ_p_surface_05": "AZ_L_sur_05", 
+    "AZ_p_surface_06": "AZ_L_sur_06", 
+    "AZ_p_surface_07": "AZ_L_sur_07", 
+    "AZ_p_surface_08": "AZ_L_sur_08", 
+    "AZ_p_surface_09": "AZ_L_sur_09", 
+    "AZ_p_surface_10": "AZ_L_sur_10", 
+    "AZ_p_surface_11": "AZ_L_sur_11", 
+    "AZ_p_surface_12": "AZ_L_sur_12", 
+    "AZ_p_surface_13": "AZ_L_sur_13", 
+    "AZ_p_surface_14": "AZ_L_sur_14", 
+    "AZ_p_surface_15": "AZ_L_sur_15", 
+    "PEDI_p_surface_01": "PEDI_L_sur_01", 
+    "PEDI_p_surface_02": "PEDI_L_sur_02", 
+    "top_surface_p": "top_L_sur"
+  }, 
+  "sync_reference_input_sha256": "75f322590b63f03cfd91f94f41fc42699a55e01535525a59fbd4f04fcbc19231", 
+  "target_instance": "Part-2-1", 
+  "target_lambda": 1.0, 
+  "v82_active_groups": [
+    "AZ_01", 
+    "AZ_02", 
+    "AZ_03", 
+    "AZ_04", 
+    "AZ_05", 
+    "AZ_06", 
+    "AZ_07", 
+    "AZ_08", 
+    "AZ_09", 
+    "AZ_10", 
+    "AZ_11", 
+    "AZ_12", 
+    "AZ_13", 
+    "AZ_14", 
+    "AZ_15", 
+    "PEDI_01", 
+    "PEDI_02", 
+    "TOP"
+  ], 
+  "v82_controller_state": {
+    "balanced_localization_release_count": 0, 
+    "balanced_localization_release_last": {}, 
+    "balanced_postplastic_accepted_floor": null, 
+    "balanced_postplastic_trial_cap": null, 
+    "controlled_remesh_count": 0, 
+    "correction_needed_groups": [], 
+    "diagnostic_element_history": {
+      "accepted_source": {
+        "AZ_element_count_by_region": {
+          "AZ_01": 9, 
+          "AZ_02": 9, 
+          "AZ_03": 9, 
+          "AZ_04": 9, 
+          "AZ_05": 9, 
+          "AZ_06": 9, 
+          "AZ_07": 9, 
+          "AZ_08": 9, 
+          "AZ_09": 9, 
+          "AZ_10": 9, 
+          "AZ_11": 9, 
+          "AZ_12": 9, 
+          "AZ_13": 9, 
+          "AZ_14": 9, 
+          "AZ_15": 6
+        }, 
+        "converged_increment_ids_verified": true, 
+        "diagnostic_frame_index": 26, 
+        "diagnostic_frame_time": 1.0, 
+        "diagnostic_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\MT17-12\\run\\A31\\v31b_openL_noblend_PEDI2_groupLambda\\PEEQ_DIAGNOSTIC\\J3AZP_iter_002\\DIAG_J3AZP_iter_002_EP.inp", 
+        "diagnostic_input_sha256": "5e8488c0b6029eb9fac6387f78489c0c42ad190639ec6fa6a24282100618d860", 
+        "diagnostic_job": "DIAG_J3AZP_iter_002_EP", 
+        "diagnostic_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\MT17-12\\run\\A31\\v31b_openL_noblend_PEDI2_groupLambda\\PEEQ_DIAGNOSTIC\\J3AZP_iter_002\\DIAG_J3AZP_iter_002_EP.odb", 
+        "diagnostic_odb_sha256": "cbe564ecb2b30add6c442af21e5f08a902fff7106059e6ffa985130d0e4b59d5", 
+        "diagnostic_sta_sha256": "dad56b5ee32a6b1e83125f56a35e2f82081a6abc162ce3a440c0319e6fa64f07", 
+        "diagnostic_time_lag": 0.0, 
+        "frame_rule": "EXACT_CONVERGED_SAME_LOAD_NO_INTERPOLATION", 
+        "main_frame_time": 1.0, 
+        "main_input_sha256": "bf35774915060ac2c5e8cd72e7e7762a44556087089bf728d2a3aaf6127b60eb", 
+        "main_job": "J3AZP_iter_002", 
+        "main_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\MT17-12\\run\\A31\\v31b_openL_noblend_PEDI2_groupLambda\\J3AZP_iter_002.odb", 
+        "main_odb_sha256": "998c6de63b3514c5129c63440a77a520693c2c5b5c5be5c849b6eab579d80dc5", 
+        "main_sta_sha256": "3eb95826db5ae9f20edabf999bc821887c612727168e3d9ed82baa94e847602e", 
+        "manifest": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\MT17-12\\run\\A31\\v31b_openL_noblend_PEDI2_groupLambda\\DIAGNOSTIC_J3AZP_iter_002.json", 
+        "mesh_and_AZ_membership_verified": true, 
+        "pair_status": "COMPLETE", 
+        "policy": "DIAGNOSTIC_PEEQ_ONLY_MAIN_RESPONSE_AND_GEOMETRY_UNCHANGED", 
+        "required_peeq_elements": 132, 
+        "section_point_coverage_verified": true, 
+        "softened_no_peeq_allowed_groups": [], 
+        "step_name": "Step-1", 
+        "time_match_tolerance": 1e-08
+      }, 
+      "elements": {
+        "1076": {
+          "group": "AZ_01", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 844, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5070014763495833, 
+          "stretch": 1.0140030978669567
+        }, 
+        "1077": {
+          "group": "AZ_02", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 984, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0548041187242823, 
+          "stretch": 1.0563539053357465
+        }, 
+        "1078": {
+          "group": "AZ_03", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 995, 
+          "points": {
+            "1": 0.02106780931353569, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0640419781609232, 
+          "stretch": 1.0656044135783695
+        }, 
+        "1079": {
+          "group": "AZ_04", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 969, 
+          "points": {
+            "1": 0.027656281366944313, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0667993150098125, 
+          "stretch": 1.0683657992907802
+        }, 
+        "1080": {
+          "group": "AZ_05", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 826, 
+          "points": {
+            "1": 0.02756091021001339, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0671554075550371, 
+          "stretch": 1.0687233414809878
+        }, 
+        "1081": {
+          "group": "AZ_06", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 507, 
+          "points": {
+            "1": 0.026658298447728157, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.067265713473351, 
+          "stretch": 1.0688327406329574
+        }, 
+        "1082": {
+          "group": "AZ_07", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 817, 
+          "points": {
+            "1": 0.027757881209254265, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0678968381085232, 
+          "stretch": 1.069465861392383
+        }, 
+        "1083": {
+          "group": "AZ_08", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 956, 
+          "points": {
+            "1": 0.02614903263747692, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.067909191498139, 
+          "stretch": 1.0694782329323407
+        }, 
+        "1084": {
+          "group": "AZ_09", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 798, 
+          "points": {
+            "1": 0.025445664301514626, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0682449087736723, 
+          "stretch": 1.0698144434655246
+        }, 
+        "1085": {
+          "group": "AZ_10", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 489, 
+          "points": {
+            "1": 0.029104283079504967, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.069556358954826, 
+          "stretch": 1.0711268916692769
+        }, 
+        "1086": {
+          "group": "AZ_11", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 789, 
+          "points": {
+            "1": 0.020141471177339554, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0679945701025457, 
+          "stretch": 1.0695628094917968
+        }, 
+        "1087": {
+          "group": "AZ_12", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 939, 
+          "points": {
+            "1": 0.03690492734313011, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5361874830312946, 
+          "stretch": 1.0739496376095894
+        }, 
+        "1088": {
+          "group": "AZ_13", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 759, 
+          "points": {
+            "1": 0.01597224734723568, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5338683965658805, 
+          "stretch": 1.0693055812671017
+        }, 
+        "1089": {
+          "group": "AZ_14", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 471, 
+          "points": {
+            "1": 0.07081478834152222, 
+            "10": 0.0, 
+            "2": 0.022437648847699165, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5391355232280488, 
+          "stretch": 1.079855312199531
+        }, 
+        "1090": {
+          "group": "AZ_15", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 750, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5469749147198368, 
+          "stretch": 1.0426757809696265
+        }, 
+        "463": {
+          "group": "AZ_14", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 463, 
+          "points": {
+            "1": 0.026705030351877213, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0676512644986085, 
+          "stretch": 1.0692187998073972
+        }, 
+        "464": {
+          "group": "AZ_14", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 464, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0320802656746058, 
+          "stretch": 1.0335958246546955
+        }, 
+        "465": {
+          "group": "AZ_14", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 465, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0253051234063273, 
+          "stretch": 1.0268115125376527
+        }, 
+        "466": {
+          "group": "AZ_14", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 466, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.023628086664859, 
+          "stretch": 1.0251320674283702
+        }, 
+        "467": {
+          "group": "AZ_14", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 467, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0234421590959775, 
+          "stretch": 1.024943952940693
+        }, 
+        "468": {
+          "group": "AZ_14", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 468, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0242077998312953, 
+          "stretch": 1.0257126323469812
+        }, 
+        "469": {
+          "group": "AZ_14", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 469, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0266234258087172, 
+          "stretch": 1.0281318075187924
+        }, 
+        "470": {
+          "group": "AZ_14", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 470, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.034980163033491, 
+          "stretch": 1.0364988876867915
+        }, 
+        "471": {
+          "group": "AZ_14", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 471, 
+          "points": {
+            "1": 0.07081478834152222, 
+            "10": 0.0, 
+            "2": 0.022437648847699165, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5391355232280488, 
+          "stretch": 1.079855312199531
+        }, 
+        "481": {
+          "group": "AZ_10", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 481, 
+          "points": {
+            "1": 0.029517771676182747, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.534835703010371, 
+          "stretch": 1.071241036428433
+        }, 
+        "482": {
+          "group": "AZ_10", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 481, 
+          "points": {
+            "1": 0.029517771676182747, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.534835703010371, 
+          "stretch": 1.071241036428433
+        }, 
+        "483": {
+          "group": "AZ_10", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 482, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0335747292687751, 
+          "stretch": 1.035093324284602
+        }, 
+        "484": {
+          "group": "AZ_10", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 483, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0270021897623316, 
+          "stretch": 1.0285110722414976
+        }, 
+        "485": {
+          "group": "AZ_10", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 484, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0252523361072787, 
+          "stretch": 1.026756841852173
+        }, 
+        "486": {
+          "group": "AZ_10", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 485, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0248434431928517, 
+          "stretch": 1.0263491540187244
+        }, 
+        "487": {
+          "group": "AZ_10", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 486, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0252630378978391, 
+          "stretch": 1.0267685861150841
+        }, 
+        "488": {
+          "group": "AZ_10", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 487, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0270338917003725, 
+          "stretch": 1.0285417922125486
+        }, 
+        "489": {
+          "group": "AZ_10", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 488, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0336333601743732, 
+          "stretch": 1.0351520413345288
+        }, 
+        "499": {
+          "group": "AZ_06", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 499, 
+          "points": {
+            "1": 0.02906140126287937, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5339103080929977, 
+          "stretch": 1.069389527479603
+        }, 
+        "500": {
+          "group": "AZ_06", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 499, 
+          "points": {
+            "1": 0.02906140126287937, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5339103080929977, 
+          "stretch": 1.069389527479603
+        }, 
+        "501": {
+          "group": "AZ_06", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 500, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0315614865770706, 
+          "stretch": 1.0330751946818406
+        }, 
+        "502": {
+          "group": "AZ_06", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 501, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0246671031542556, 
+          "stretch": 1.0261726105081694
+        }, 
+        "503": {
+          "group": "AZ_06", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 502, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0228011922278064, 
+          "stretch": 1.0243039025569618
+        }, 
+        "504": {
+          "group": "AZ_06", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 503, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0223633445124303, 
+          "stretch": 1.0238636108088508
+        }, 
+        "505": {
+          "group": "AZ_06", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 504, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0227949725172938, 
+          "stretch": 1.0242976737083846
+        }, 
+        "506": {
+          "group": "AZ_06", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 505, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0246486752650983, 
+          "stretch": 1.026154155543619
+        }, 
+        "507": {
+          "group": "AZ_06", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 506, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.031517464994166, 
+          "stretch": 1.0330001185173556
+        }, 
+        "745": {
+          "group": "AZ_15", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 745, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0884006857757575, 
+          "stretch": 1.0373867288140557
+        }, 
+        "746": {
+          "group": "AZ_15", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 746, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0667590446930868, 
+          "stretch": 1.0167594437136978
+        }, 
+        "747": {
+          "group": "AZ_15", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 747, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0620071700799827, 
+          "stretch": 1.0122302921566964
+        }, 
+        "748": {
+          "group": "AZ_15", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 748, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0626074184299397, 
+          "stretch": 1.0128024065263193
+        }, 
+        "749": {
+          "group": "AZ_15", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 749, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0688432317132144, 
+          "stretch": 1.0187459437070396
+        }, 
+        "750": {
+          "group": "AZ_15", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 750, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5469749147198368, 
+          "stretch": 1.0426757809696265
+        }, 
+        "751": {
+          "group": "AZ_13", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 751, 
+          "points": {
+            "1": 0.01608796790242195, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0672746657963195, 
+          "stretch": 1.0688417061002937
+        }, 
+        "752": {
+          "group": "AZ_13", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 752, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0338891610574634, 
+          "stretch": 1.0354073201866192
+        }, 
+        "753": {
+          "group": "AZ_13", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 753, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0277416092701979, 
+          "stretch": 1.0292516338878661
+        }, 
+        "754": {
+          "group": "AZ_13", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 754, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0261151793104824, 
+          "stretch": 1.0276217309607616
+        }, 
+        "755": {
+          "group": "AZ_13", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 755, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0257775727229188, 
+          "stretch": 1.0272838765091836
+        }, 
+        "756": {
+          "group": "AZ_13", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 756, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0262474370456023, 
+          "stretch": 1.0277552106340928
+        }, 
+        "757": {
+          "group": "AZ_13", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 757, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0280184652898807, 
+          "stretch": 1.0295278671523687
+        }, 
+        "758": {
+          "group": "AZ_13", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 758, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.034339576414612, 
+          "stretch": 1.0358583969321187
+        }, 
+        "759": {
+          "group": "AZ_13", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 759, 
+          "points": {
+            "1": 0.01597224734723568, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5338683965658805, 
+          "stretch": 1.0693055812671017
+        }, 
+        "781": {
+          "group": "AZ_11", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 781, 
+          "points": {
+            "1": 0.026472600176930428, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5347587744769414, 
+          "stretch": 1.0710878824010541
+        }, 
+        "782": {
+          "group": "AZ_11", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 781, 
+          "points": {
+            "1": 0.026472600176930428, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5347587744769414, 
+          "stretch": 1.0710878824010541
+        }, 
+        "783": {
+          "group": "AZ_11", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 782, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0340255568730803, 
+          "stretch": 1.0355447581574857
+        }, 
+        "784": {
+          "group": "AZ_11", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 783, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.027607327052153, 
+          "stretch": 1.0291163177424283
+        }, 
+        "785": {
+          "group": "AZ_11", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 784, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0258908480397175, 
+          "stretch": 1.0273970703247823
+        }, 
+        "786": {
+          "group": "AZ_11", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 785, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0254853973739042, 
+          "stretch": 1.0269921070187473
+        }, 
+        "787": {
+          "group": "AZ_11", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 786, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0258889775846116, 
+          "stretch": 1.027395389273102
+        }, 
+        "788": {
+          "group": "AZ_11", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 787, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0275897500308542, 
+          "stretch": 1.0290995515271408
+        }, 
+        "789": {
+          "group": "AZ_11", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 788, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0338857339555463, 
+          "stretch": 1.0354037505137317
+        }, 
+        "790": {
+          "group": "AZ_09", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 790, 
+          "points": {
+            "1": 0.029787886887788773, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.534641499096243, 
+          "stretch": 1.0708531295049148
+        }, 
+        "791": {
+          "group": "AZ_09", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 790, 
+          "points": {
+            "1": 0.029787886887788773, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.534641499096243, 
+          "stretch": 1.0708531295049148
+        }, 
+        "792": {
+          "group": "AZ_09", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 791, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0330280517343509, 
+          "stretch": 1.0345448089891427
+        }, 
+        "793": {
+          "group": "AZ_09", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 792, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0263563729828873, 
+          "stretch": 1.027864306621209
+        }, 
+        "794": {
+          "group": "AZ_09", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 793, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0245715110152207, 
+          "stretch": 1.0260760437593366
+        }, 
+        "795": {
+          "group": "AZ_09", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 794, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0241496448997536, 
+          "stretch": 1.0256533107345125
+        }, 
+        "796": {
+          "group": "AZ_09", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 795, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0245630777178196, 
+          "stretch": 1.0260684322308165
+        }, 
+        "797": {
+          "group": "AZ_09", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 796, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0263346391116055, 
+          "stretch": 1.0278417052079392
+        }, 
+        "798": {
+          "group": "AZ_09", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 797, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0329437553570022, 
+          "stretch": 1.0344293559270614
+        }, 
+        "809": {
+          "group": "AZ_07", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 809, 
+          "points": {
+            "1": 0.029675114899873734, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5341613690030884, 
+          "stretch": 1.0698923870497845
+        }, 
+        "810": {
+          "group": "AZ_07", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 809, 
+          "points": {
+            "1": 0.029675114899873734, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5341613690030884, 
+          "stretch": 1.0698923870497845
+        }, 
+        "811": {
+          "group": "AZ_07", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 810, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0320017018696237, 
+          "stretch": 1.0335170894604901
+        }, 
+        "812": {
+          "group": "AZ_07", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 811, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0251658584075045, 
+          "stretch": 1.0266720985649773
+        }, 
+        "813": {
+          "group": "AZ_07", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 812, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.023324066176019, 
+          "stretch": 1.0248265198885778
+        }, 
+        "814": {
+          "group": "AZ_07", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 813, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.022893558301947, 
+          "stretch": 1.0243956270552401
+        }, 
+        "815": {
+          "group": "AZ_07", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 814, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0233240978112783, 
+          "stretch": 1.024827576398849
+        }, 
+        "816": {
+          "group": "AZ_07", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 815, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0251601151035061, 
+          "stretch": 1.0266653201550977
+        }, 
+        "817": {
+          "group": "AZ_07", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 816, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0319597580321804, 
+          "stretch": 1.0334750840328666
+        }, 
+        "818": {
+          "group": "AZ_05", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 818, 
+          "points": {
+            "1": 0.02823951095342636, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5336600699080619, 
+          "stretch": 1.0688883157775164
+        }, 
+        "819": {
+          "group": "AZ_05", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 818, 
+          "points": {
+            "1": 0.02823951095342636, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5336600699080619, 
+          "stretch": 1.0688883157775164
+        }, 
+        "820": {
+          "group": "AZ_05", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 819, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0311982968361826, 
+          "stretch": 1.0327133442802394
+        }, 
+        "821": {
+          "group": "AZ_05", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 820, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0242846327122264, 
+          "stretch": 1.0257569457087068
+        }, 
+        "822": {
+          "group": "AZ_05", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 821, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0223613466097303, 
+          "stretch": 1.0238623868486552
+        }, 
+        "823": {
+          "group": "AZ_05", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 822, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0219137261157814, 
+          "stretch": 1.0234151880296036
+        }, 
+        "824": {
+          "group": "AZ_05", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 823, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0223497261824661, 
+          "stretch": 1.0238509408469147
+        }, 
+        "825": {
+          "group": "AZ_05", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 824, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0242281780155278, 
+          "stretch": 1.0257320147380244
+        }, 
+        "826": {
+          "group": "AZ_05", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 825, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.031152386992879, 
+          "stretch": 1.0326665274528908
+        }, 
+        "836": {
+          "group": "AZ_01", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 836, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0080845541376002, 
+          "stretch": 1.0080838256189217
+        }, 
+        "837": {
+          "group": "AZ_01", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 837, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0095595180990007, 
+          "stretch": 1.009559662630539
+        }, 
+        "838": {
+          "group": "AZ_01", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 838, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0107991678003474, 
+          "stretch": 1.0107984373198837
+        }, 
+        "839": {
+          "group": "AZ_01", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 839, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.011819578646897, 
+          "stretch": 1.0118178370948279
+        }, 
+        "840": {
+          "group": "AZ_01", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 840, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.012632957776768, 
+          "stretch": 1.0126330479573673
+        }, 
+        "841": {
+          "group": "AZ_01", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 841, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0132541207697758, 
+          "stretch": 1.0132533885150596
+        }, 
+        "842": {
+          "group": "AZ_01", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 842, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.013684821977716, 
+          "stretch": 1.013684912251991
+        }, 
+        "843": {
+          "group": "AZ_01", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 843, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0139352646938227, 
+          "stretch": 1.01393453194686
+        }, 
+        "844": {
+          "group": "AZ_01", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 844, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5070014763495833, 
+          "stretch": 1.0140030978669567
+        }, 
+        "931": {
+          "group": "AZ_12", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 931, 
+          "points": {
+            "1": 0.033207230269908905, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.071393086307752, 
+          "stretch": 1.0729672465061244
+        }, 
+        "932": {
+          "group": "AZ_12", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 932, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0346945072117153, 
+          "stretch": 1.0362136551093444
+        }, 
+        "933": {
+          "group": "AZ_12", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 933, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0281768449841662, 
+          "stretch": 1.0296866719834428
+        }, 
+        "934": {
+          "group": "AZ_12", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 934, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0264673103303275, 
+          "stretch": 1.0279754069589748
+        }, 
+        "935": {
+          "group": "AZ_12", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 935, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0260870279456358, 
+          "stretch": 1.0275935939494063
+        }, 
+        "936": {
+          "group": "AZ_12", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 936, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0265301241508307, 
+          "stretch": 1.0280374772966352
+        }, 
+        "937": {
+          "group": "AZ_12", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 937, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0283260195550492, 
+          "stretch": 1.0298369028262635
+        }, 
+        "938": {
+          "group": "AZ_12", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 938, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0350659602830288, 
+          "stretch": 1.0365546130510723
+        }, 
+        "939": {
+          "group": "AZ_12", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 939, 
+          "points": {
+            "1": 0.03690492734313011, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5361874830312946, 
+          "stretch": 1.0739496376095894
+        }, 
+        "948": {
+          "group": "AZ_08", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 948, 
+          "points": {
+            "1": 0.028268147259950638, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5342042074715767, 
+          "stretch": 1.0699770619071196
+        }, 
+        "949": {
+          "group": "AZ_08", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 948, 
+          "points": {
+            "1": 0.028268147259950638, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5342042074715767, 
+          "stretch": 1.0699770619071196
+        }, 
+        "950": {
+          "group": "AZ_08", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 949, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0324188455073287, 
+          "stretch": 1.033934901675208
+        }, 
+        "951": {
+          "group": "AZ_08", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 950, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0257004369300171, 
+          "stretch": 1.027207406860154
+        }, 
+        "952": {
+          "group": "AZ_08", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 951, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0238960656637948, 
+          "stretch": 1.0253985811506794
+        }, 
+        "953": {
+          "group": "AZ_08", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 952, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0234711632001101, 
+          "stretch": 1.0249748578577038
+        }, 
+        "954": {
+          "group": "AZ_08", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 953, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0238944565915387, 
+          "stretch": 1.0253988287230176
+        }, 
+        "955": {
+          "group": "AZ_08", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 954, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0257021731946028, 
+          "stretch": 1.0272072833725687
+        }, 
+        "956": {
+          "group": "AZ_08", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 955, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.032383895473441, 
+          "stretch": 1.0339007408390934
+        }, 
+        "961": {
+          "group": "AZ_04", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 961, 
+          "points": {
+            "1": 0.030897796154022217, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.533885053691165, 
+          "stretch": 1.0693389444651282
+        }, 
+        "962": {
+          "group": "AZ_04", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 961, 
+          "points": {
+            "1": 0.030897796154022217, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.533885053691165, 
+          "stretch": 1.0693389444651282
+        }, 
+        "963": {
+          "group": "AZ_04", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 962, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.030977242416554, 
+          "stretch": 1.0324909885431348
+        }, 
+        "964": {
+          "group": "AZ_04", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 963, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0238408939935513, 
+          "stretch": 1.0253442982834555
+        }, 
+        "965": {
+          "group": "AZ_04", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 964, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.021880450876597, 
+          "stretch": 1.0233818639002785
+        }, 
+        "966": {
+          "group": "AZ_04", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 965, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0213994474658497, 
+          "stretch": 1.0228990754356924
+        }, 
+        "967": {
+          "group": "AZ_04", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 966, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0218228342611262, 
+          "stretch": 1.023323330708961
+        }, 
+        "968": {
+          "group": "AZ_04", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 967, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0237155589956108, 
+          "stretch": 1.025219612722092
+        }, 
+        "969": {
+          "group": "AZ_04", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 968, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0307130560711222, 
+          "stretch": 1.0322264143025675
+        }, 
+        "976": {
+          "group": "AZ_02", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 976, 
+          "points": {
+            "1": 0.07484593242406845, 
+            "10": 0.0, 
+            "2": 0.023053055629134178, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5374573078350566, 
+          "stretch": 1.0764919399371067
+        }, 
+        "977": {
+          "group": "AZ_02", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 976, 
+          "points": {
+            "1": 0.07484593242406845, 
+            "10": 0.0, 
+            "2": 0.023053055629134178, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5374573078350566, 
+          "stretch": 1.0764919399371067
+        }, 
+        "978": {
+          "group": "AZ_02", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 977, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0290364199588016, 
+          "stretch": 1.030548346996299
+        }, 
+        "979": {
+          "group": "AZ_02", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 978, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0186458338033535, 
+          "stretch": 1.020142439035963
+        }, 
+        "980": {
+          "group": "AZ_02", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 979, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.015362887351437, 
+          "stretch": 1.01685288083243
+        }, 
+        "981": {
+          "group": "AZ_02", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 980, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0142136623723543, 
+          "stretch": 1.0157037558118212
+        }, 
+        "982": {
+          "group": "AZ_02", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 981, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0142800698718957, 
+          "stretch": 1.0157703159229494
+        }, 
+        "983": {
+          "group": "AZ_02", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 982, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.016136073739665, 
+          "stretch": 1.0176271466717024
+        }, 
+        "984": {
+          "group": "AZ_02", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 983, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0233483676502089, 
+          "stretch": 1.0248519374324048
+        }, 
+        "987": {
+          "group": "AZ_03", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 987, 
+          "points": {
+            "1": 0.038189951330423355, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5344874927283799, 
+          "stretch": 1.0705435939404397
+        }, 
+        "988": {
+          "group": "AZ_03", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 987, 
+          "points": {
+            "1": 0.038189951330423355, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 0.5344874927283799, 
+          "stretch": 1.0705435939404397
+        }, 
+        "989": {
+          "group": "AZ_03", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 988, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0304607090265205, 
+          "stretch": 1.0319747287218746
+        }, 
+        "990": {
+          "group": "AZ_03", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 989, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.02272609217319, 
+          "stretch": 1.0242286921646688
+        }, 
+        "991": {
+          "group": "AZ_03", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 990, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0205265689675487, 
+          "stretch": 1.0220251619137148
+        }, 
+        "992": {
+          "group": "AZ_03", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 991, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.019918973633071, 
+          "stretch": 1.0214164279577524
+        }, 
+        "993": {
+          "group": "AZ_03", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 992, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0202702068437342, 
+          "stretch": 1.021768423334764
+        }, 
+        "994": {
+          "group": "AZ_03", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 993, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.022148630324853, 
+          "stretch": 1.0236503819031588
+        }, 
+        "995": {
+          "group": "AZ_03", 
+          "materials": {
+            "1": "CELLWALL", 
+            "10": "CUTICLE", 
+            "2": "CELLWALL", 
+            "3": "CELLWALL", 
+            "4": "CELLWALL", 
+            "5": "CELLWALL", 
+            "6": "CUTICLE", 
+            "7": "CUTICLE", 
+            "8": "CUTICLE", 
+            "9": "CUTICLE"
+          }, 
+          "physical_parent_element": 994, 
+          "points": {
+            "1": 0.0, 
+            "10": 0.0, 
+            "2": 0.0, 
+            "3": 0.0, 
+            "4": 0.0, 
+            "5": 0.0, 
+            "6": 0.0, 
+            "7": 0.0, 
+            "8": 0.0, 
+            "9": 0.0
+          }, 
+          "reference_length": 1.0291730496260099, 
+          "stretch": 1.0306841467223913
+        }
+      }, 
+      "format": "DIAGNOSTIC_ELEMENT_HISTORY_1", 
+      "generation": 1, 
+      "hardening_by_region": {
+        "AZ_01": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_02": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_03": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_04": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_05": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_06": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_07": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_08": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_09": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_10": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_11": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_12": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_13": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_14": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }, 
+        "AZ_15": {
+          "CELLWALL": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6530100000000001, 
+              0.1
+            ], 
+            [
+              3.26507, 
+              0.5
+            ], 
+            [
+              6.530140000000001, 
+              1.0
+            ]
+          ], 
+          "CUTICLE": [
+            [
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6350000000000016, 
+              0.1
+            ], 
+            [
+              13.1753, 
+              0.5
+            ], 
+            [
+              26.3507, 
+              1.0
+            ]
+          ]
+        }
+      }, 
+      "mesh_role": "BASELINE"
+    }, 
+    "equivalent_lambda_promotion_count": 0, 
+    "equivalent_lambda_promotion_policy": "CONVERGED_FINAL_EQUIVALENT_UP_TO_CONFIGURED_UPPER_CLAMP_TARGET", 
+    "equivalent_target_complete_by_region": {
+      "AZ_01": false, 
+      "AZ_02": false, 
+      "AZ_03": false, 
+      "AZ_04": false, 
+      "AZ_05": false, 
+      "AZ_06": false, 
+      "AZ_07": false, 
+      "AZ_08": false, 
+      "AZ_09": false, 
+      "AZ_10": false, 
+      "AZ_11": false, 
+      "AZ_12": false, 
+      "AZ_13": false, 
+      "AZ_14": false, 
+      "AZ_15": false
+    }, 
+    "first_plastic_detected": false, 
+    "first_plastic_region": null, 
+    "format": "V82_SERIAL_CONTROLLER_STATE_1", 
+    "global_postyield_sync_enabled": false, 
+    "global_postyield_transition_exempt_groups": [], 
+    "global_postyield_transition_groups": [], 
+    "global_postyield_transition_ready_groups": [], 
+    "global_postyield_transition_reason": null, 
+    "global_postyield_transition_requested": false, 
+    "global_postyield_transition_waiting_groups": [
+      "AZ_01", 
+      "AZ_02", 
+      "AZ_03", 
+      "AZ_04", 
+      "AZ_05", 
+      "AZ_06", 
+      "AZ_07", 
+      "AZ_08", 
+      "AZ_09", 
+      "AZ_10", 
+      "AZ_11", 
+      "AZ_12", 
+      "AZ_13", 
+      "AZ_14", 
+      "AZ_15"
+    ], 
+    "individual_completion_arrival_by_region": {}, 
+    "individual_completion_last_remesh": {
+      "Pbase_by_surface": {
+        "AZ_p_surface_01": 0.1217445474823, 
+        "AZ_p_surface_02": 0.1198469894205, 
+        "AZ_p_surface_03": 0.1194188038828, 
+        "AZ_p_surface_04": 0.1192597415595, 
+        "AZ_p_surface_05": 0.1191504200723, 
+        "AZ_p_surface_06": 0.1190697269697, 
+        "AZ_p_surface_07": 0.1189749283442, 
+        "AZ_p_surface_08": 0.118941602397, 
+        "AZ_p_surface_09": 0.1189182269404, 
+        "AZ_p_surface_10": 0.1188682263499, 
+        "AZ_p_surface_11": 0.119051134444, 
+        "AZ_p_surface_12": 0.118921931641, 
+        "AZ_p_surface_13": 0.1195136902985, 
+        "AZ_p_surface_14": 0.1193784147225, 
+        "AZ_p_surface_15": 0.1224355590859, 
+        "PEDI_p_surface_01": 0.0, 
+        "PEDI_p_surface_02": 0.0, 
+        "top_surface_p": 0.0
+      }, 
+      "completed_groups": [], 
+      "frame_index": 26, 
+      "frame_time": 1.0, 
+      "policy": "ACTUAL_ACCEPTED_PRESSURE_PROMOTED_ONCE_EXISTING_PBASE_AUDIT", 
+      "source_job": "J3AZP_iter_002"
+    }, 
+    "individual_completion_new_groups": [], 
+    "individual_completion_pending_remesh": false, 
+    "last_active_group": null, 
+    "last_equivalent_band_completion_groups": [], 
+    "last_equivalent_lambda_promotion_by_region": {}, 
+    "last_transition_reason": "CONTINUE_SAME_PHASE", 
+    "local_postyield_applied_groups": [], 
+    "local_postyield_last_material_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\MT17-12\\run\\A31\\v31b_openL_noblend_PEDI2_groupLambda\\Job-3new_INITIAL_MATERIALS.inp", 
+    "local_postyield_pending_groups": [], 
+    "overshoot_retry_count": 0, 
+    "parallel_isolation_failure_count_by_region": {
+      "AZ_01": 0, 
+      "AZ_02": 0, 
+      "AZ_03": 0, 
+      "AZ_04": 0, 
+      "AZ_05": 0, 
+      "AZ_06": 0, 
+      "AZ_07": 0, 
+      "AZ_08": 0, 
+      "AZ_09": 0, 
+      "AZ_10": 0, 
+      "AZ_11": 0, 
+      "AZ_12": 0, 
+      "AZ_13": 0, 
+      "AZ_14": 0, 
+      "AZ_15": 0
+    }, 
+    "parallel_peeq_localization_active": false, 
+    "parallel_peeq_localization_group": null, 
+    "parallel_peeq_localization_reason": null, 
+    "parallel_peeq_localization_trigger_missing_groups": [], 
+    "parallel_peeq_localization_trigger_success_count": 0, 
+    "phase": "COUPLED_PREPLASTIC", 
+    "plastic_started_by_region": {
+      "AZ_01": false, 
+      "AZ_02": false, 
+      "AZ_03": false, 
+      "AZ_04": false, 
+      "AZ_05": false, 
+      "AZ_06": false, 
+      "AZ_07": false, 
+      "AZ_08": false, 
+      "AZ_09": false, 
+      "AZ_10": false, 
+      "AZ_11": false, 
+      "AZ_12": false, 
+      "AZ_13": false, 
+      "AZ_14": false, 
+      "AZ_15": false
+    }, 
+    "resume_trial_on_next_stage": true, 
+    "serial_batch_last_active_group": null, 
+    "serial_batch_last_all_unfinished_zero_pressure_exempt": false, 
+    "serial_batch_last_applied_pressure_by_region": {}, 
+    "serial_batch_last_missing_plastic_progress_groups": [], 
+    "serial_batch_last_next_group": null, 
+    "serial_batch_last_plastic_progress_ready": true, 
+    "serial_batch_last_plastic_progress_required_groups": [], 
+    "serial_batch_last_preyield_continue_without_remesh": false, 
+    "serial_batch_last_preyield_zero_peeq_groups": [], 
+    "serial_batch_last_remesh_triggered": false, 
+    "serial_batch_last_required_incremental_peeq_by_region": {
+      "AZ_01": 0.0, 
+      "AZ_02": 0.0, 
+      "AZ_03": 0.0, 
+      "AZ_04": 0.0, 
+      "AZ_05": 0.0, 
+      "AZ_06": 0.0, 
+      "AZ_07": 0.0, 
+      "AZ_08": 0.0, 
+      "AZ_09": 0.0, 
+      "AZ_10": 0.0, 
+      "AZ_11": 0.0, 
+      "AZ_12": 0.0, 
+      "AZ_13": 0.0, 
+      "AZ_14": 0.0, 
+      "AZ_15": 0.0
+    }, 
+    "serial_batch_last_required_successes": 5, 
+    "serial_batch_last_success_count": 0, 
+    "serial_batch_last_target_complete_peeq_exempt_groups": [], 
+    "serial_batch_last_zero_applied_pressure_exempt_groups": [], 
+    "serial_continue_active_group": null, 
+    "serial_continue_same_active": false, 
+    "serial_identical_min_retry_count": 0, 
+    "serial_increment_by_region": {
+      "AZ_01": 0.1, 
+      "AZ_02": 0.1, 
+      "AZ_03": 0.1, 
+      "AZ_04": 0.1, 
+      "AZ_05": 0.1, 
+      "AZ_06": 0.1, 
+      "AZ_07": 0.1, 
+      "AZ_08": 0.1, 
+      "AZ_09": 0.1, 
+      "AZ_10": 0.1, 
+      "AZ_11": 0.1, 
+      "AZ_12": 0.1, 
+      "AZ_13": 0.1, 
+      "AZ_14": 0.1, 
+      "AZ_15": 0.1, 
+      "PEDI_01": 0.1, 
+      "PEDI_02": 0.1, 
+      "TOP": 0.1
+    }, 
+    "serial_increment_current": 0.1, 
+    "serial_last_min_retry_signature": null, 
+    "serial_preyield_command_floor_by_region": {
+      "AZ_01": 0.0, 
+      "AZ_02": 0.0, 
+      "AZ_03": 0.0, 
+      "AZ_04": 0.0, 
+      "AZ_05": 0.0, 
+      "AZ_06": 0.0, 
+      "AZ_07": 0.0, 
+      "AZ_08": 0.0, 
+      "AZ_09": 0.0, 
+      "AZ_10": 0.0, 
+      "AZ_11": 0.0, 
+      "AZ_12": 0.0, 
+      "AZ_13": 0.0, 
+      "AZ_14": 0.0, 
+      "AZ_15": 0.0
+    }, 
+    "serial_retry_active_group": null, 
+    "serial_retry_count_current": 0, 
+    "serial_retry_pending": false, 
+    "serial_retry_reason": null, 
+    "serial_retry_source_stage": null, 
+    "serial_round_robin_cursor": 2, 
+    "serial_success_count_by_region": {
+      "AZ_01": 0, 
+      "AZ_02": 0, 
+      "AZ_03": 0, 
+      "AZ_04": 0, 
+      "AZ_05": 0, 
+      "AZ_06": 0, 
+      "AZ_07": 0, 
+      "AZ_08": 0, 
+      "AZ_09": 0, 
+      "AZ_10": 0, 
+      "AZ_11": 0, 
+      "AZ_12": 0, 
+      "AZ_13": 0, 
+      "AZ_14": 0, 
+      "AZ_15": 0
+    }, 
+    "serial_success_step_recovery_last_changes": {}, 
+    "serial_success_step_recovery_streak": 0, 
+    "support_fractional_progress_count": 0, 
+    "support_fractional_progress_last": {}, 
+    "sync_accepted_pressure_reference": {
+      "applied_pressure_by_surface": {
+        "AZ_p_surface_01": 0.06174206139042805, 
+        "AZ_p_surface_02": 0.053930790726700886, 
+        "AZ_p_surface_03": 0.05226174372625393, 
+        "AZ_p_surface_04": 0.05183387985403304, 
+        "AZ_p_surface_05": 0.05177699756384593, 
+        "AZ_p_surface_06": 0.051664190220689354, 
+        "AZ_p_surface_07": 0.051506309955584376, 
+        "AZ_p_surface_08": 0.05133321083075579, 
+        "AZ_p_surface_09": 0.051047009703238055, 
+        "AZ_p_surface_10": 0.050748843743824976, 
+        "AZ_p_surface_11": 0.05045382200070689, 
+        "AZ_p_surface_12": 0.04997579152066424, 
+        "AZ_p_surface_13": 0.05003117683678733, 
+        "AZ_p_surface_14": 0.050220378914204014, 
+        "AZ_p_surface_15": 0.054954339157841606, 
+        "PEDI_p_surface_01": 0.0, 
+        "PEDI_p_surface_02": 0.0, 
+        "top_surface_p": 0.0
+      }, 
+      "base_pressure_by_surface": {
+        "AZ_p_surface_01": 0.1217445474823, 
+        "AZ_p_surface_02": 0.1198469894205, 
+        "AZ_p_surface_03": 0.1194188038828, 
+        "AZ_p_surface_04": 0.1192597415595, 
+        "AZ_p_surface_05": 0.1191504200723, 
+        "AZ_p_surface_06": 0.1190697269697, 
+        "AZ_p_surface_07": 0.1189749283442, 
+        "AZ_p_surface_08": 0.118941602397, 
+        "AZ_p_surface_09": 0.1189182269404, 
+        "AZ_p_surface_10": 0.1188682263499, 
+        "AZ_p_surface_11": 0.119051134444, 
+        "AZ_p_surface_12": 0.118921931641, 
+        "AZ_p_surface_13": 0.1195136902985, 
+        "AZ_p_surface_14": 0.1193784147225, 
+        "AZ_p_surface_15": 0.1224355590859, 
+        "PEDI_p_surface_01": 0.0, 
+        "PEDI_p_surface_02": 0.0, 
+        "top_surface_p": 0.0
+      }, 
+      "equivalent_lambda_by_region": {
+        "AZ_01": 0.15671093308164444, 
+        "AZ_02": 0.1606600604486757, 
+        "AZ_03": 0.16154788140988516, 
+        "AZ_04": 0.1617999468155375, 
+        "AZ_05": 0.1618580834112465, 
+        "AZ_06": 0.1619036320790552, 
+        "AZ_07": 0.16196713954996883, 
+        "AZ_08": 0.1620958634527703, 
+        "AZ_09": 0.1622294089590018, 
+        "AZ_10": 0.16238781295965962, 
+        "AZ_11": 0.1626494676445803, 
+        "AZ_12": 0.162728483023747, 
+        "AZ_13": 0.16302371252451484, 
+        "AZ_14": 0.1623108399265721, 
+        "AZ_15": 0.15987089310818964
+      }, 
+      "reference_input_sha256": "75f322590b63f03cfd91f94f41fc42699a55e01535525a59fbd4f04fcbc19231", 
+      "safe_anchor_equivalent_by_region": {
+        "AZ_01": 0.15671093308164444, 
+        "AZ_02": 0.1606600604486757, 
+        "AZ_03": 0.16154788140988516, 
+        "AZ_04": 0.1617999468155375, 
+        "AZ_05": 0.1618580834112465, 
+        "AZ_06": 0.1619036320790552, 
+        "AZ_07": 0.16196713954996883, 
+        "AZ_08": 0.1620958634527703, 
+        "AZ_09": 0.1622294089590018, 
+        "AZ_10": 0.16238781295965962, 
+        "AZ_11": 0.1626494676445803, 
+        "AZ_12": 0.162728483023747, 
+        "AZ_13": 0.16302371252451484, 
+        "AZ_14": 0.1623108399265721, 
+        "AZ_15": 0.15987089310818964
+      }, 
+      "source_job": "J3AZP_CASE_RB68_iter_002"
+    }, 
+    "sync_collective_complete": false, 
+    "synchronized_az_collective_complete": false, 
+    "synchronized_az_completion_audit": {
+      "all_groups_complete_together": false, 
+      "completion_lower_limit": 0.95, 
+      "completion_upper_epsilon": 0.0, 
+      "completion_upper_limit": 1.05, 
+      "effective_completion_upper_limit": 1.05, 
+      "eligible_safe_probe": true, 
+      "explicit_equivalent_lambda_by_region": {
+        "AZ_01": 0.15671093308164444, 
+        "AZ_02": 0.1606600604486757, 
+        "AZ_03": 0.16154788140988516, 
+        "AZ_04": 0.1617999468155375, 
+        "AZ_05": 0.1618580834112465, 
+        "AZ_06": 0.1619036320790552, 
+        "AZ_07": 0.16196713954996883, 
+        "AZ_08": 0.1620958634527703, 
+        "AZ_09": 0.1622294089590018, 
+        "AZ_10": 0.16238781295965962, 
+        "AZ_11": 0.1626494676445803, 
+        "AZ_12": 0.162728483023747, 
+        "AZ_13": 0.16302371252451484, 
+        "AZ_14": 0.1623108399265721, 
+        "AZ_15": 0.15987089310818964
+      }, 
+      "individual_completion_latched": true, 
+      "leader_hold_groups": [], 
+      "max_command_lambda_spread": 0.15, 
+      "missing_or_invalid_groups": [], 
+      "newly_completed_groups": [], 
+      "passive_pressure_acceptance_by_region": {}, 
+      "passive_pressure_exception_groups": []
+    }, 
+    "synchronized_az_leader_hold_events": [], 
+    "synchronized_az_leader_hold_groups": [], 
+    "trial_active_group": null, 
+    "trial_active_groups": [
+      "AZ_01", 
+      "AZ_02", 
+      "AZ_03", 
+      "AZ_04", 
+      "AZ_05", 
+      "AZ_06", 
+      "AZ_07", 
+      "AZ_08", 
+      "AZ_09", 
+      "AZ_10", 
+      "AZ_11", 
+      "AZ_12", 
+      "AZ_13", 
+      "AZ_14", 
+      "AZ_15"
+    ], 
+    "trial_balanced_support_groups": [], 
+    "trial_command_lambda": null, 
+    "trial_command_lambda_by_region": {
+      "AZ_01": 0.2, 
+      "AZ_02": 0.2, 
+      "AZ_03": 0.2, 
+      "AZ_04": 0.2, 
+      "AZ_05": 0.2, 
+      "AZ_06": 0.2, 
+      "AZ_07": 0.2, 
+      "AZ_08": 0.2, 
+      "AZ_09": 0.2, 
+      "AZ_10": 0.2, 
+      "AZ_11": 0.2, 
+      "AZ_12": 0.2, 
+      "AZ_13": 0.2, 
+      "AZ_14": 0.2, 
+      "AZ_15": 0.2
+    }, 
+    "trial_previous_lambda": null, 
+    "trial_previous_lambda_by_region": {
+      "AZ_01": 0.15335264198696985, 
+      "AZ_02": 0.15335264198696985, 
+      "AZ_03": 0.15335264198696985, 
+      "AZ_04": 0.15335264198696985, 
+      "AZ_05": 0.15335264198696985, 
+      "AZ_06": 0.15335264198696985, 
+      "AZ_07": 0.15335264198696985, 
+      "AZ_08": 0.15335264198696985, 
+      "AZ_09": 0.15335264198696985, 
+      "AZ_10": 0.15335264198696985, 
+      "AZ_11": 0.15335264198696985, 
+      "AZ_12": 0.15335264198696985, 
+      "AZ_13": 0.15335264198696985, 
+      "AZ_14": 0.15335264198696985, 
+      "AZ_15": 0.15335264198696985
+    }
+  }
+}

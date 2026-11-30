@@ -1,0 +1,802 @@
+{
+  "lineage": {
+    "regions": {
+      "AZ_01": {
+        "index": 1, 
+        "job3_element_labels": [
+          836, 
+          837, 
+          838, 
+          839, 
+          840, 
+          841, 
+          842, 
+          843, 
+          844
+        ], 
+        "length_set": "AZ_L_sur_01", 
+        "local_part_elset": "V81_AZ_SET_01", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ01_cell_wall", 
+          "cuticle": "V81_AZ01_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_01", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_02": {
+        "index": 2, 
+        "job3_element_labels": [
+          976, 
+          977, 
+          978, 
+          979, 
+          980, 
+          981, 
+          982, 
+          983, 
+          984
+        ], 
+        "length_set": "AZ_L_sur_02", 
+        "local_part_elset": "V81_AZ_SET_02", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ02_cell_wall", 
+          "cuticle": "V81_AZ02_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_02", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_03": {
+        "index": 3, 
+        "job3_element_labels": [
+          987, 
+          988, 
+          989, 
+          990, 
+          991, 
+          992, 
+          993, 
+          994, 
+          995
+        ], 
+        "length_set": "AZ_L_sur_03", 
+        "local_part_elset": "V81_AZ_SET_03", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ03_cell_wall", 
+          "cuticle": "V81_AZ03_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_03", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_04": {
+        "index": 4, 
+        "job3_element_labels": [
+          961, 
+          962, 
+          963, 
+          964, 
+          965, 
+          966, 
+          967, 
+          968, 
+          969
+        ], 
+        "length_set": "AZ_L_sur_04", 
+        "local_part_elset": "V81_AZ_SET_04", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ04_cell_wall", 
+          "cuticle": "V81_AZ04_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_04", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_05": {
+        "index": 5, 
+        "job3_element_labels": [
+          818, 
+          819, 
+          820, 
+          821, 
+          822, 
+          823, 
+          824, 
+          825, 
+          826
+        ], 
+        "length_set": "AZ_L_sur_05", 
+        "local_part_elset": "V81_AZ_SET_05", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ05_cell_wall", 
+          "cuticle": "V81_AZ05_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_05", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_06": {
+        "index": 6, 
+        "job3_element_labels": [
+          499, 
+          500, 
+          501, 
+          502, 
+          503, 
+          504, 
+          505, 
+          506, 
+          507
+        ], 
+        "length_set": "AZ_L_sur_06", 
+        "local_part_elset": "V81_AZ_SET_06", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ06_cell_wall", 
+          "cuticle": "V81_AZ06_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_06", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_07": {
+        "index": 7, 
+        "job3_element_labels": [
+          809, 
+          810, 
+          811, 
+          812, 
+          813, 
+          814, 
+          815, 
+          816, 
+          817
+        ], 
+        "length_set": "AZ_L_sur_07", 
+        "local_part_elset": "V81_AZ_SET_07", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ07_cell_wall", 
+          "cuticle": "V81_AZ07_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_07", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_08": {
+        "index": 8, 
+        "job3_element_labels": [
+          948, 
+          949, 
+          950, 
+          951, 
+          952, 
+          953, 
+          954, 
+          955, 
+          956
+        ], 
+        "length_set": "AZ_L_sur_08", 
+        "local_part_elset": "V81_AZ_SET_08", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ08_cell_wall", 
+          "cuticle": "V81_AZ08_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_08", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_09": {
+        "index": 9, 
+        "job3_element_labels": [
+          790, 
+          791, 
+          792, 
+          793, 
+          794, 
+          795, 
+          796, 
+          797, 
+          798
+        ], 
+        "length_set": "AZ_L_sur_09", 
+        "local_part_elset": "V81_AZ_SET_09", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ09_cell_wall", 
+          "cuticle": "V81_AZ09_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_09", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_10": {
+        "index": 10, 
+        "job3_element_labels": [
+          481, 
+          482, 
+          483, 
+          484, 
+          485, 
+          486, 
+          487, 
+          488, 
+          489
+        ], 
+        "length_set": "AZ_L_sur_10", 
+        "local_part_elset": "V81_AZ_SET_10", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ10_cell_wall", 
+          "cuticle": "V81_AZ10_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_10", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_11": {
+        "index": 11, 
+        "job3_element_labels": [
+          781, 
+          782, 
+          783, 
+          784, 
+          785, 
+          786, 
+          787, 
+          788, 
+          789
+        ], 
+        "length_set": "AZ_L_sur_11", 
+        "local_part_elset": "V81_AZ_SET_11", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ11_cell_wall", 
+          "cuticle": "V81_AZ11_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_11", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_12": {
+        "index": 12, 
+        "job3_element_labels": [
+          931, 
+          932, 
+          933, 
+          934, 
+          935, 
+          936, 
+          937, 
+          938, 
+          939
+        ], 
+        "length_set": "AZ_L_sur_12", 
+        "local_part_elset": "V81_AZ_SET_12", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ12_cell_wall", 
+          "cuticle": "V81_AZ12_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_12", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_13": {
+        "index": 13, 
+        "job3_element_labels": [
+          751, 
+          752, 
+          753, 
+          754, 
+          755, 
+          756, 
+          757, 
+          758, 
+          759
+        ], 
+        "length_set": "AZ_L_sur_13", 
+        "local_part_elset": "V81_AZ_SET_13", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ13_cell_wall", 
+          "cuticle": "V81_AZ13_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_13", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_14": {
+        "index": 14, 
+        "job3_element_labels": [
+          463, 
+          464, 
+          465, 
+          466, 
+          467, 
+          468, 
+          469, 
+          470, 
+          471
+        ], 
+        "length_set": "AZ_L_sur_14", 
+        "local_part_elset": "V81_AZ_SET_14", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ14_cell_wall", 
+          "cuticle": "V81_AZ14_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_14", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }, 
+      "AZ_15": {
+        "index": 15, 
+        "job3_element_labels": [
+          745, 
+          746, 
+          747, 
+          748, 
+          749, 
+          750
+        ], 
+        "length_set": "AZ_L_sur_15", 
+        "local_part_elset": "V81_AZ_SET_15", 
+        "material_clone_map": {
+          "cell_wall": "V81_AZ15_cell_wall", 
+          "cuticle": "V81_AZ15_cuticle"
+        }, 
+        "material_template_section_elset": "Set-81", 
+        "plastic_capable": false, 
+        "plastic_source_materials": [], 
+        "region": "AZ_15", 
+        "source_layers": [
+          {
+            "angle": "0.", 
+            "material": "cell_wall", 
+            "nsp": "5", 
+            "parts": [
+              "0.412", 
+              "5", 
+              "cell_wall", 
+              "0."
+            ], 
+            "thickness": 0.412
+          }, 
+          {
+            "angle": "0.", 
+            "material": "cuticle", 
+            "nsp": "5", 
+            "parts": [
+              "0.194", 
+              "5", 
+              "cuticle", 
+              "0."
+            ], 
+            "thickness": 0.194
+          }
+        ], 
+        "source_section_composite": true, 
+        "source_section_elset": "Set-81", 
+        "source_section_header": "*Shell Section, elset=Set-81, composite, controls=EC-1"
+      }
+    }, 
+    "target_instance": "Part-2-1", 
+    "target_part": "Part-2"
+  }, 
+  "mode": "ALREADY_SPLIT_VALIDATED", 
+  "status": "PASS"
+}

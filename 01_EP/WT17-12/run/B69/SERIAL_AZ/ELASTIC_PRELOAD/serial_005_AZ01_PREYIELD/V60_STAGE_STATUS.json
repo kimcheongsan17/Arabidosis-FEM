@@ -1,0 +1,35 @@
+{
+  "current_state": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_005_AZ01_PREYIELD\\rf\\V60_CURRENT_STATE.json", 
+  "failed_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_005_AZ01_PREYIELD\\rf\\J3AZP_CASE_RB68_iter_001.inp", 
+  "failed_job": "J3AZP_CASE_RB68_iter_001", 
+  "failed_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_005_AZ01_PREYIELD\\rf\\J3AZP_CASE_RB68_iter_001.odb", 
+  "serial_batch_active_group": "AZ_01", 
+  "serial_batch_all_unfinished_zero_pressure_exempt": false, 
+  "serial_batch_applied_pressure_by_region": {
+    "AZ_01": 0.04022131116799521, 
+    "AZ_02": 0.02249466230668795, 
+    "AZ_14": 0.023854184218089047, 
+    "AZ_15": 0.026916887545709867
+  }, 
+  "serial_batch_missing_plastic_progress_groups": [], 
+  "serial_batch_next_group": "AZ_01", 
+  "serial_batch_plastic_progress_ready": true, 
+  "serial_batch_plastic_progress_required_groups": [
+    "AZ_01", 
+    "AZ_02", 
+    "AZ_14", 
+    "AZ_15"
+  ], 
+  "serial_batch_remesh_triggered": false, 
+  "serial_batch_required_successes": 5, 
+  "serial_batch_same_az_continues": false, 
+  "serial_batch_success_count": 8, 
+  "serial_batch_target_complete_peeq_exempt_groups": [], 
+  "serial_batch_zero_applied_pressure_exempt_groups": [], 
+  "status": "controlled_remesh", 
+  "v82_overshoot_detected": false, 
+  "v82_phase_after": "SERIAL_PREYIELD_PRIORITY", 
+  "v82_selected_frame": 17, 
+  "v82_transition_reason": "INDIVIDUAL_AZ_TARGET_REACHED_REMESH", 
+  "work_dir": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_005_AZ01_PREYIELD\\rf"
+}

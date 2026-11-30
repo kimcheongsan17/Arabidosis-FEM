@@ -1,0 +1,919 @@
+{
+  "errors": [], 
+  "length_transfer": {
+    "AZ_L_sur_01": {
+      "failed_frame_length": 9.825213095261706, 
+      "relative_error": 1.8079575701588743e-16, 
+      "remeshed_input_length": 9.825213095261704, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_02": {
+      "failed_frame_length": 12.116641233841802, 
+      "relative_error": 2.932094472581861e-16, 
+      "remeshed_input_length": 12.116641233841799, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_03": {
+      "failed_frame_length": 12.182640257681763, 
+      "relative_error": 0.0, 
+      "remeshed_input_length": 12.182640257681763, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_04": {
+      "failed_frame_length": 12.120499598646981, 
+      "relative_error": 1.465580543889912e-16, 
+      "remeshed_input_length": 12.120499598646983, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_05": {
+      "failed_frame_length": 12.088924393969862, 
+      "relative_error": 0.0, 
+      "remeshed_input_length": 12.088924393969862, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_06": {
+      "failed_frame_length": 12.081851698560014, 
+      "relative_error": 0.0, 
+      "remeshed_input_length": 12.081851698560014, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_07": {
+      "failed_frame_length": 12.090627287818313, 
+      "relative_error": 0.0, 
+      "remeshed_input_length": 12.090627287818313, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_08": {
+      "failed_frame_length": 12.101955865968392, 
+      "relative_error": 0.0, 
+      "remeshed_input_length": 12.101955865968392, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_09": {
+      "failed_frame_length": 12.123334364762302, 
+      "relative_error": 1.4652378511999235e-16, 
+      "remeshed_input_length": 12.1233343647623, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_10": {
+      "failed_frame_length": 12.146808357636274, 
+      "relative_error": 1.4624062445864778e-16, 
+      "remeshed_input_length": 12.146808357636276, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_11": {
+      "failed_frame_length": 12.187602519372192, 
+      "relative_error": 0.0, 
+      "remeshed_input_length": 12.187602519372192, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_12": {
+      "failed_frame_length": 12.275324926516761, 
+      "relative_error": 1.4470955759085624e-16, 
+      "remeshed_input_length": 12.275324926516763, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_13": {
+      "failed_frame_length": 12.377379799993975, 
+      "relative_error": 0.0, 
+      "remeshed_input_length": 12.377379799993975, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_14": {
+      "failed_frame_length": 12.483896064313988, 
+      "relative_error": 0.0, 
+      "remeshed_input_length": 12.483896064313988, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_15": {
+      "failed_frame_length": 7.309669983337636, 
+      "relative_error": 0.0, 
+      "remeshed_input_length": 7.309669983337636, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "AZ_L_sur_TOTAL": {
+      "failed_frame_length": 175.512369447682, 
+      "relative_error": 0.0, 
+      "remeshed_input_length": 175.512369447682, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "PEDI_L_sur_01": {
+      "failed_frame_length": 216.80069761731644, 
+      "relative_error": 2.621920477449044e-16, 
+      "remeshed_input_length": 216.8006976173164, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "PEDI_L_sur_02": {
+      "failed_frame_length": 41.95730977384632, 
+      "relative_error": 1.6934897389513046e-16, 
+      "remeshed_input_length": 41.957309773846326, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }, 
+    "top_L_sur": {
+      "failed_frame_length": 164.7896864414215, 
+      "relative_error": 0.0, 
+      "remeshed_input_length": 164.7896864414215, 
+      "source": "assembly-set:exact-elset-total-wire-length"
+    }
+  }, 
+  "length_transfer_relative_tolerance": 2e-05, 
+  "material_lineage": {
+    "new": [
+      "Material-3", 
+      "cell_wall", 
+      "cell_wall-nopla", 
+      "cuticle", 
+      "cuticle-noplia", 
+      "V81_AZ01_cell_wall", 
+      "V81_AZ01_cuticle", 
+      "V81_AZ02_cell_wall", 
+      "V81_AZ02_cuticle", 
+      "V81_AZ03_cell_wall", 
+      "V81_AZ03_cuticle", 
+      "V81_AZ04_cell_wall", 
+      "V81_AZ04_cuticle", 
+      "V81_AZ05_cell_wall", 
+      "V81_AZ05_cuticle", 
+      "V81_AZ06_cell_wall", 
+      "V81_AZ06_cuticle", 
+      "V81_AZ07_cell_wall", 
+      "V81_AZ07_cuticle", 
+      "V81_AZ08_cell_wall", 
+      "V81_AZ08_cuticle", 
+      "V81_AZ09_cell_wall", 
+      "V81_AZ09_cuticle", 
+      "V81_AZ10_cell_wall", 
+      "V81_AZ10_cuticle", 
+      "V81_AZ11_cell_wall", 
+      "V81_AZ11_cuticle", 
+      "V81_AZ12_cell_wall", 
+      "V81_AZ12_cuticle", 
+      "V81_AZ13_cell_wall", 
+      "V81_AZ13_cuticle", 
+      "V81_AZ14_cell_wall", 
+      "V81_AZ14_cuticle", 
+      "V81_AZ15_cell_wall", 
+      "V81_AZ15_cuticle"
+    ], 
+    "old": [
+      "Material-3", 
+      "cell_wall", 
+      "cell_wall-nopla", 
+      "cuticle", 
+      "cuticle-noplia", 
+      "V81_AZ01_cell_wall", 
+      "V81_AZ01_cuticle", 
+      "V81_AZ02_cell_wall", 
+      "V81_AZ02_cuticle", 
+      "V81_AZ03_cell_wall", 
+      "V81_AZ03_cuticle", 
+      "V81_AZ04_cell_wall", 
+      "V81_AZ04_cuticle", 
+      "V81_AZ05_cell_wall", 
+      "V81_AZ05_cuticle", 
+      "V81_AZ06_cell_wall", 
+      "V81_AZ06_cuticle", 
+      "V81_AZ07_cell_wall", 
+      "V81_AZ07_cuticle", 
+      "V81_AZ08_cell_wall", 
+      "V81_AZ08_cuticle", 
+      "V81_AZ09_cell_wall", 
+      "V81_AZ09_cuticle", 
+      "V81_AZ10_cell_wall", 
+      "V81_AZ10_cuticle", 
+      "V81_AZ11_cell_wall", 
+      "V81_AZ11_cuticle", 
+      "V81_AZ12_cell_wall", 
+      "V81_AZ12_cuticle", 
+      "V81_AZ13_cell_wall", 
+      "V81_AZ13_cuticle", 
+      "V81_AZ14_cell_wall", 
+      "V81_AZ14_cuticle", 
+      "V81_AZ15_cell_wall", 
+      "V81_AZ15_cuticle"
+    ]
+  }, 
+  "remesh_direction_lineage": {
+    "checked_parent_count": 949, 
+    "checked_uniform_az_span_count": 15, 
+    "controlled_surfaces": {
+      "AZ_p_surface_01": {
+        "actual_child_count": 10, 
+        "expected_child_count": 10, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_01_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_02": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_02_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_03": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_03_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_04": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_04_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_05": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_05_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_06": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_06_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_07": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_07_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_08": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_08_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_09": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_09_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_10": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_10_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_11": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_11_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_12": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 10, 
+        "region_elset": "_AZ_p_surface_12_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_13": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 11, 
+        "region_elset": "_AZ_p_surface_13_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_14": {
+        "actual_child_count": 13, 
+        "expected_child_count": 13, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 11, 
+        "region_elset": "_AZ_p_surface_14_SNEG", 
+        "side": "SNEG"
+      }, 
+      "AZ_p_surface_15": {
+        "actual_child_count": 8, 
+        "expected_child_count": 8, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 7, 
+        "region_elset": "_AZ_p_surface_15_SNEG", 
+        "side": "SNEG"
+      }, 
+      "PEDI_p_surface_01": {
+        "actual_child_count": 213, 
+        "expected_child_count": 213, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 213, 
+        "region_elset": "_PEDI_p_surface_01_SNEG", 
+        "side": "SNEG"
+      }, 
+      "PEDI_p_surface_02": {
+        "actual_child_count": 41, 
+        "expected_child_count": 41, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 41, 
+        "region_elset": "_PEDI_p_surface_02_SNEG", 
+        "side": "SNEG"
+      }, 
+      "top_surface_p": {
+        "actual_child_count": 22, 
+        "expected_child_count": 22, 
+        "extra_children": [], 
+        "missing_children": [], 
+        "old_parent_count": 18, 
+        "region_elset": "_top_surface_p_SNEG", 
+        "side": "SNEG"
+      }
+    }, 
+    "direction_error_count": 0, 
+    "map_path": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\MT17-3\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_000_AZ01_PREYIELD\\rf\\V69_REMESH_RAW_S002_REMESH_MAP.json", 
+    "target_instance": "Part-2-1", 
+    "target_part": "Part-2"
+  }, 
+  "section_lineage": {
+    "SET-74": {
+      "composite": false, 
+      "exact_elset": "Set-74", 
+      "header_signature": [
+        [
+          "controls", 
+          "EC-1"
+        ], 
+        [
+          "material", 
+          "cell_wall-nopla"
+        ]
+      ], 
+      "referenced_materials": [
+        "cell_wall-nopla"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5"
+        ]
+      ]
+    }, 
+    "SET-79": {
+      "composite": false, 
+      "exact_elset": "Set-79", 
+      "header_signature": [
+        [
+          "controls", 
+          "EC-1"
+        ], 
+        [
+          "material", 
+          "cell_wall-nopla"
+        ]
+      ], 
+      "referenced_materials": [
+        "cell_wall-nopla"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "3"
+        ]
+      ]
+    }, 
+    "SET-82": {
+      "composite": true, 
+      "exact_elset": "Set-82", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "cell_wall-nopla", 
+        "cuticle-noplia"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "cell_wall-nopla", 
+          "0."
+        ], 
+        [
+          "5", 
+          "cuticle-noplia", 
+          "0."
+        ]
+      ]
+    }, 
+    "SET-83": {
+      "composite": false, 
+      "exact_elset": "Set-83", 
+      "header_signature": [
+        [
+          "controls", 
+          "EC-1"
+        ], 
+        [
+          "material", 
+          "Material-3"
+        ]
+      ], 
+      "referenced_materials": [
+        "Material-3"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "3"
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_01": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_01", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ01_cell_wall", 
+        "V81_AZ01_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ01_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ01_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_02": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_02", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ02_cell_wall", 
+        "V81_AZ02_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ02_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ02_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_03": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_03", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ03_cell_wall", 
+        "V81_AZ03_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ03_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ03_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_04": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_04", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ04_cell_wall", 
+        "V81_AZ04_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ04_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ04_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_05": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_05", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ05_cell_wall", 
+        "V81_AZ05_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ05_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ05_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_06": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_06", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ06_cell_wall", 
+        "V81_AZ06_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ06_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ06_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_07": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_07", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ07_cell_wall", 
+        "V81_AZ07_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ07_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ07_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_08": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_08", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ08_cell_wall", 
+        "V81_AZ08_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ08_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ08_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_09": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_09", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ09_cell_wall", 
+        "V81_AZ09_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ09_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ09_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_10": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_10", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ10_cell_wall", 
+        "V81_AZ10_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ10_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ10_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_11": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_11", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ11_cell_wall", 
+        "V81_AZ11_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ11_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ11_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_12": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_12", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ12_cell_wall", 
+        "V81_AZ12_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ12_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ12_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_13": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_13", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ13_cell_wall", 
+        "V81_AZ13_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ13_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ13_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_14": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_14", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ14_cell_wall", 
+        "V81_AZ14_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ14_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ14_cuticle", 
+          "0."
+        ]
+      ]
+    }, 
+    "V81_AZ_SET_15": {
+      "composite": true, 
+      "exact_elset": "V81_AZ_SET_15", 
+      "header_signature": [
+        [
+          "composite", 
+          true
+        ], 
+        [
+          "controls", 
+          "EC-1"
+        ]
+      ], 
+      "referenced_materials": [
+        "V81_AZ15_cell_wall", 
+        "V81_AZ15_cuticle"
+      ], 
+      "structure_rows_without_thickness": [
+        [
+          "5", 
+          "V81_AZ15_cell_wall", 
+          "0."
+        ], 
+        [
+          "5", 
+          "V81_AZ15_cuticle", 
+          "0."
+        ]
+      ]
+    }
+  }, 
+  "status": "PASS", 
+  "surface_lineage_count": 18, 
+  "warnings": []
+}

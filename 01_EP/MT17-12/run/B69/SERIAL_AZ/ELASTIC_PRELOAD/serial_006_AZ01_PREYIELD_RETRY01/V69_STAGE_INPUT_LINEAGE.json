@@ -1,0 +1,29 @@
+{
+  "accepted_microstep_preserved": false, 
+  "accepted_microstep_source_job": null, 
+  "canonical_stage_filename": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\MT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_006_AZ01_PREYIELD_RETRY01\\Job-3new.inp", 
+  "canonical_stage_sha256": "fde9607f054e5a2114f885773e628d7515c779b5cbf0f4ba745d02ba42f61ad9", 
+  "failed_trial_committed": false, 
+  "immutable_job3_allowed_roles": [
+    "original_L0", 
+    "materials", 
+    "plastic_reference", 
+    "thickness_reference"
+  ], 
+  "immutable_job3_geometry_role": "FORBIDDEN", 
+  "retry_active_group": "AZ_01", 
+  "retry_count": 1, 
+  "retry_parent_stage": 7, 
+  "retry_reason": "EQUIVALENT_LAMBDA_OVERSHOOT", 
+  "source_failed_job": null, 
+  "source_failed_odb": null, 
+  "source_frame_index": null, 
+  "source_frame_time": null, 
+  "source_handoff": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\MT17-12\\run\\B69\\chain\\continuation_states\\V83_SERIAL_RETRY_HANDOFF_G007_R01.json", 
+  "source_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\MT17-12\\run\\B69\\chain\\continuation_states\\Job-3new_AFTER_REMESH_S007.inp", 
+  "source_input_sha256": "fde9607f054e5a2114f885773e628d7515c779b5cbf0f4ba745d02ba42f61ad9", 
+  "source_stage": 6, 
+  "source_step": null, 
+  "source_type": "SERIAL_RETRY_SAME_START", 
+  "stage_index": 8
+}

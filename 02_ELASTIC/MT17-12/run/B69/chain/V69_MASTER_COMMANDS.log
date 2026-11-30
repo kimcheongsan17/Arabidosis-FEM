@@ -1,0 +1,84 @@
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\V58_FEEDBACK.py" stage
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" probe "J3AZP_CASE_RB68_iter_007" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\J3AZP_CASE_RB68_iter_007.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V60_CURRENT_STATE.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V82_PROBE_J3AZP_CASE_RB68_iter_007.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" report_failed "J3AZP_CASE_RB68_iter_007" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" pbase_audit "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\J3AZP_CASE_RB68_iter_007.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V77_PBASE_HANDOFF_AUDIT.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" remesh "J3AZP_CASE_RB68_iter_007" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\J3AZP_CASE_RB68_iter_007.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V69_REMESH_RAW_S001" 2 RESET_ONLY "Part-2-1"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V69_REMESH_RAW_S001.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V80_LOCAL_SECTION_AUDIT_S001.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\J3AZP_CASE_RB68_iter_007.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S001.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S001.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" apply_plastic "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V60_MATERIAL_TRANSFER.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001_MATERIALS.inp"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" apply_thickness "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001_MATERIALS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V60_JOB3_BASED_THICKNESS.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001.inp" STRICT
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" audit_remesh "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S001.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V48_GROUP_LENGTH_LAST_CONVERGED.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V77_FAILED_FRAME_TO_NEXT_STAGE_START_LENGTH_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V69_REMESH_RAW_S001_REMESH_MAP.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\V58_FEEDBACK.py" stage
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" probe "J3AZP_CASE_RB68_iter_011" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\J3AZP_CASE_RB68_iter_011.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V60_CURRENT_STATE.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V82_PROBE_J3AZP_CASE_RB68_iter_011.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" report_failed "J3AZP_CASE_RB68_iter_011" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" pbase_audit "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\J3AZP_CASE_RB68_iter_011.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V77_PBASE_HANDOFF_AUDIT.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" remesh "J3AZP_CASE_RB68_iter_011" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\J3AZP_CASE_RB68_iter_011.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V69_REMESH_RAW_S002" 2 RESET_ONLY "Part-2-1"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V69_REMESH_RAW_S002.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V80_LOCAL_SECTION_AUDIT_S002.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\J3AZP_CASE_RB68_iter_011.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S002.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S002.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" apply_plastic "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V60_MATERIAL_TRANSFER.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002_MATERIALS.inp"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" apply_thickness "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002_MATERIALS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V60_JOB3_BASED_THICKNESS.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002.inp" STRICT
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" audit_remesh "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S002.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V48_GROUP_LENGTH_LAST_CONVERGED.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V77_FAILED_FRAME_TO_NEXT_STAGE_START_LENGTH_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V69_REMESH_RAW_S002_REMESH_MAP.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_002\V58_FEEDBACK.py" stage
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_002
+RETURN CODE: 0
+

@@ -1,0 +1,1429 @@
+{
+  "current_az_element_count": 187, 
+  "global_element_length_statistics_diagnostic_only": {
+    "count": 187, 
+    "maximum": 1.3802294894879827, 
+    "maximum_over_minimum": 2.5133614664593122, 
+    "mean": 0.9385688205758388, 
+    "minimum": 0.549156779837313
+  }, 
+  "maximum_allowed_within_span_element_length_ratio": 1.05, 
+  "mode": "UNIFORM_ARC_LENGTH_REFERENCE_SIZE", 
+  "preserved_span_count": 15, 
+  "quality_policy": "SOURCE_POLYLINE_VERTICES_PRESERVED_SPLIT_ONLY", 
+  "reference": {
+    "reference_element_count": 132, 
+    "reference_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\MT17-3\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_000_AZ01_PREYIELD\\rf\\Job-3.inp", 
+    "reference_mean_element_length": 1.000936363797119, 
+    "reference_region_elsets": [
+      "_AZ_p_surface_01_SNEG", 
+      "_AZ_p_surface_02_SNEG", 
+      "_AZ_p_surface_03_SNEG", 
+      "_AZ_p_surface_04_SNEG", 
+      "_AZ_p_surface_05_SNEG", 
+      "_AZ_p_surface_06_SNEG", 
+      "_AZ_p_surface_07_SNEG", 
+      "_AZ_p_surface_08_SNEG", 
+      "_AZ_p_surface_09_SNEG", 
+      "_AZ_p_surface_10_SNEG", 
+      "_AZ_p_surface_11_SNEG", 
+      "_AZ_p_surface_12_SNEG", 
+      "_AZ_p_surface_13_SNEG", 
+      "_AZ_p_surface_14_SNEG", 
+      "_AZ_p_surface_15_SNEG"
+    ], 
+    "reference_total_length": 132.1236000212197
+  }, 
+  "source_polyline_vertices_preserved": true, 
+  "span_element_length_statistics": [
+    {
+      "source_anchor_nodes": [
+        214, 
+        213
+      ], 
+      "span_index": 0, 
+      "statistics": {
+        "count": 10, 
+        "maximum": 1.0974458582669182, 
+        "maximum_over_minimum": 1.9984199386412658, 
+        "mean": 0.9825213095261704, 
+        "minimum": 0.549156779837313
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        213, 
+        229
+      ], 
+      "span_index": 1, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.3406741479379531, 
+        "maximum_over_minimum": 1.9907314054298961, 
+        "mean": 0.9320493256801383, 
+        "minimum": 0.6734580789156919
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        229, 
+        227
+      ], 
+      "span_index": 2, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.347751746339005, 
+        "maximum_over_minimum": 1.9936916702746459, 
+        "mean": 0.9371261736678279, 
+        "minimum": 0.676008114210229
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        227, 
+        206
+      ], 
+      "span_index": 3, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.340988680447941, 
+        "maximum_over_minimum": 1.9935719987789864, 
+        "mean": 0.9323461229728449, 
+        "minimum": 0.6726562578473531
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        206, 
+        143
+      ], 
+      "span_index": 4, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.3372473590299845, 
+        "maximum_over_minimum": 1.9943861060263275, 
+        "mean": 0.9299172610746047, 
+        "minimum": 0.6705057536197716
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        143, 
+        142
+      ], 
+      "span_index": 5, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.3365284389777525, 
+        "maximum_over_minimum": 1.9937130427487764, 
+        "mean": 0.9293732075815395, 
+        "minimum": 0.6703715180270131
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        142, 
+        205
+      ], 
+      "span_index": 6, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.3374338567810211, 
+        "maximum_over_minimum": 1.9938728543428992, 
+        "mean": 0.930048252909101, 
+        "minimum": 0.6707718869174263
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        205, 
+        200
+      ], 
+      "span_index": 7, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.3387410235492765, 
+        "maximum_over_minimum": 1.9938185710154746, 
+        "mean": 0.9309196819975687, 
+        "minimum": 0.6714457589124774
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        200, 
+        133
+      ], 
+      "span_index": 8, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.341099947596279, 
+        "maximum_over_minimum": 1.9938705192391442, 
+        "mean": 0.9325641819047923, 
+        "minimum": 0.6726113529719269
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        133, 
+        132
+      ], 
+      "span_index": 9, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.3438318750730505, 
+        "maximum_over_minimum": 1.9943889442699905, 
+        "mean": 0.9343698736643289, 
+        "minimum": 0.6738063199427409
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        132, 
+        199
+      ], 
+      "span_index": 10, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.3482458016500185, 
+        "maximum_over_minimum": 1.9939712410029726, 
+        "mean": 0.9375078861055532, 
+        "minimum": 0.6761611070036534
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        199, 
+        191
+      ], 
+      "span_index": 11, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.3585575954792242, 
+        "maximum_over_minimum": 1.9941914138553667, 
+        "mean": 0.9442557635782125, 
+        "minimum": 0.6812573687962717
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        191, 
+        123
+      ], 
+      "span_index": 12, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.3669324257411635, 
+        "maximum_over_minimum": 1.993059952428033, 
+        "mean": 0.952106138461075, 
+        "minimum": 0.6858461152038635
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        123, 
+        122
+      ], 
+      "span_index": 13, 
+      "statistics": {
+        "count": 13, 
+        "maximum": 1.3802294894879827, 
+        "maximum_over_minimum": 1.9932459003289367, 
+        "mean": 0.9602996972549221, 
+        "minimum": 0.6924531936878483
+      }
+    }, 
+    {
+      "source_anchor_nodes": [
+        122, 
+        190
+      ], 
+      "span_index": 14, 
+      "statistics": {
+        "count": 8, 
+        "maximum": 1.2134784498838835, 
+        "maximum_over_minimum": 1.9713495227245754, 
+        "mean": 0.9137087479172045, 
+        "minimum": 0.6155572291446072
+      }
+    }
+  ], 
+  "spans": [
+    {
+      "added_node_labels": [], 
+      "children": [
+        836, 
+        837, 
+        838, 
+        839, 
+        840, 
+        841, 
+        842, 
+        843, 
+        844, 
+        1082
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_01", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-35", 
+        "SET-72", 
+        "V81_AZ_SET_01", 
+        "_AZ_P_SURFACE_01_SNEG"
+      ], 
+      "new_element_count": 10, 
+      "new_node_labels": [
+        214, 
+        729, 
+        730, 
+        731, 
+        732, 
+        733, 
+        734, 
+        918, 
+        735, 
+        736, 
+        213
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 836, 
+      "source_anchor_nodes": [
+        214, 
+        213
+      ], 
+      "source_arc_length": 9.825213095261704, 
+      "source_node_labels": [
+        214, 
+        729, 
+        730, 
+        731, 
+        732, 
+        733, 
+        734, 
+        918, 
+        735, 
+        736, 
+        213
+      ], 
+      "source_parent_elements": [
+        836, 
+        837, 
+        838, 
+        839, 
+        840, 
+        841, 
+        842, 
+        843, 
+        844, 
+        1082
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 0
+    }, 
+    {
+      "added_node_labels": [
+        1016, 
+        1017, 
+        1018
+      ], 
+      "children": [
+        976, 
+        977, 
+        978, 
+        979, 
+        980, 
+        981, 
+        982, 
+        983, 
+        984, 
+        1083, 
+        1180, 
+        1181, 
+        1182
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_02", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_02", 
+        "_AZ_P_SURFACE_02_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        213, 
+        919, 
+        817, 
+        818, 
+        1016, 
+        819, 
+        820, 
+        821, 
+        822, 
+        1017, 
+        823, 
+        824, 
+        1018, 
+        229
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 976, 
+      "source_anchor_nodes": [
+        213, 
+        229
+      ], 
+      "source_arc_length": 12.1166412338418, 
+      "source_node_labels": [
+        213, 
+        919, 
+        817, 
+        818, 
+        819, 
+        820, 
+        821, 
+        822, 
+        823, 
+        824, 
+        229
+      ], 
+      "source_parent_elements": [
+        976, 
+        977, 
+        978, 
+        979, 
+        980, 
+        981, 
+        982, 
+        983, 
+        984, 
+        1083
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 1
+    }, 
+    {
+      "added_node_labels": [
+        1019, 
+        1020, 
+        1021
+      ], 
+      "children": [
+        987, 
+        988, 
+        989, 
+        990, 
+        991, 
+        992, 
+        993, 
+        994, 
+        995, 
+        1084, 
+        1183, 
+        1184, 
+        1185
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_03", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_03", 
+        "_AZ_P_SURFACE_03_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        229, 
+        920, 
+        825, 
+        826, 
+        1019, 
+        827, 
+        828, 
+        829, 
+        830, 
+        1020, 
+        831, 
+        832, 
+        1021, 
+        227
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 987, 
+      "source_anchor_nodes": [
+        229, 
+        227
+      ], 
+      "source_arc_length": 12.182640257681763, 
+      "source_node_labels": [
+        229, 
+        920, 
+        825, 
+        826, 
+        827, 
+        828, 
+        829, 
+        830, 
+        831, 
+        832, 
+        227
+      ], 
+      "source_parent_elements": [
+        987, 
+        988, 
+        989, 
+        990, 
+        991, 
+        992, 
+        993, 
+        994, 
+        995, 
+        1084
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 2
+    }, 
+    {
+      "added_node_labels": [
+        1022, 
+        1023, 
+        1024
+      ], 
+      "children": [
+        961, 
+        962, 
+        963, 
+        964, 
+        965, 
+        966, 
+        967, 
+        968, 
+        969, 
+        1085, 
+        1186, 
+        1187, 
+        1188
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_04", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_04", 
+        "_AZ_P_SURFACE_04_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        227, 
+        921, 
+        809, 
+        810, 
+        1022, 
+        811, 
+        812, 
+        813, 
+        814, 
+        1023, 
+        815, 
+        816, 
+        1024, 
+        206
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 961, 
+      "source_anchor_nodes": [
+        227, 
+        206
+      ], 
+      "source_arc_length": 12.120499598646981, 
+      "source_node_labels": [
+        227, 
+        921, 
+        809, 
+        810, 
+        811, 
+        812, 
+        813, 
+        814, 
+        815, 
+        816, 
+        206
+      ], 
+      "source_parent_elements": [
+        961, 
+        962, 
+        963, 
+        964, 
+        965, 
+        966, 
+        967, 
+        968, 
+        969, 
+        1085
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 3
+    }, 
+    {
+      "added_node_labels": [
+        1025, 
+        1026, 
+        1027
+      ], 
+      "children": [
+        818, 
+        819, 
+        820, 
+        821, 
+        822, 
+        823, 
+        824, 
+        825, 
+        826, 
+        1086, 
+        1189, 
+        1190, 
+        1191
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_05", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_05", 
+        "_AZ_P_SURFACE_05_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        206, 
+        1025, 
+        721, 
+        722, 
+        1026, 
+        723, 
+        724, 
+        725, 
+        726, 
+        1027, 
+        727, 
+        728, 
+        922, 
+        143
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 818, 
+      "source_anchor_nodes": [
+        206, 
+        143
+      ], 
+      "source_arc_length": 12.088924393969862, 
+      "source_node_labels": [
+        206, 
+        721, 
+        722, 
+        723, 
+        724, 
+        725, 
+        726, 
+        727, 
+        728, 
+        922, 
+        143
+      ], 
+      "source_parent_elements": [
+        818, 
+        819, 
+        820, 
+        821, 
+        822, 
+        823, 
+        824, 
+        825, 
+        826, 
+        1086
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 4
+    }, 
+    {
+      "added_node_labels": [
+        1028, 
+        1029, 
+        1030
+      ], 
+      "children": [
+        499, 
+        500, 
+        501, 
+        502, 
+        503, 
+        504, 
+        505, 
+        506, 
+        507, 
+        1087, 
+        1192, 
+        1193, 
+        1194
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_06", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_06", 
+        "_AZ_P_SURFACE_06_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        143, 
+        923, 
+        511, 
+        512, 
+        1028, 
+        513, 
+        514, 
+        515, 
+        516, 
+        1029, 
+        517, 
+        518, 
+        1030, 
+        142
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 499, 
+      "source_anchor_nodes": [
+        143, 
+        142
+      ], 
+      "source_arc_length": 12.081851698560012, 
+      "source_node_labels": [
+        143, 
+        923, 
+        511, 
+        512, 
+        513, 
+        514, 
+        515, 
+        516, 
+        517, 
+        518, 
+        142
+      ], 
+      "source_parent_elements": [
+        499, 
+        500, 
+        501, 
+        502, 
+        503, 
+        504, 
+        505, 
+        506, 
+        507, 
+        1087
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 5
+    }, 
+    {
+      "added_node_labels": [
+        1031, 
+        1032, 
+        1033
+      ], 
+      "children": [
+        809, 
+        810, 
+        811, 
+        812, 
+        813, 
+        814, 
+        815, 
+        816, 
+        817, 
+        1088, 
+        1195, 
+        1196, 
+        1197
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_07", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_07", 
+        "_AZ_P_SURFACE_07_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        142, 
+        924, 
+        713, 
+        714, 
+        1031, 
+        715, 
+        716, 
+        717, 
+        718, 
+        1032, 
+        719, 
+        720, 
+        1033, 
+        205
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 809, 
+      "source_anchor_nodes": [
+        142, 
+        205
+      ], 
+      "source_arc_length": 12.090627287818313, 
+      "source_node_labels": [
+        142, 
+        924, 
+        713, 
+        714, 
+        715, 
+        716, 
+        717, 
+        718, 
+        719, 
+        720, 
+        205
+      ], 
+      "source_parent_elements": [
+        809, 
+        810, 
+        811, 
+        812, 
+        813, 
+        814, 
+        815, 
+        816, 
+        817, 
+        1088
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 6
+    }, 
+    {
+      "added_node_labels": [
+        1034, 
+        1035, 
+        1036
+      ], 
+      "children": [
+        948, 
+        949, 
+        950, 
+        951, 
+        952, 
+        953, 
+        954, 
+        955, 
+        956, 
+        1089, 
+        1198, 
+        1199, 
+        1200
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_08", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_08", 
+        "_AZ_P_SURFACE_08_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        205, 
+        925, 
+        801, 
+        802, 
+        1034, 
+        803, 
+        804, 
+        805, 
+        806, 
+        1035, 
+        807, 
+        808, 
+        1036, 
+        200
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 948, 
+      "source_anchor_nodes": [
+        205, 
+        200
+      ], 
+      "source_arc_length": 12.101955865968392, 
+      "source_node_labels": [
+        205, 
+        925, 
+        801, 
+        802, 
+        803, 
+        804, 
+        805, 
+        806, 
+        807, 
+        808, 
+        200
+      ], 
+      "source_parent_elements": [
+        948, 
+        949, 
+        950, 
+        951, 
+        952, 
+        953, 
+        954, 
+        955, 
+        956, 
+        1089
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 7
+    }, 
+    {
+      "added_node_labels": [
+        1037, 
+        1038, 
+        1039
+      ], 
+      "children": [
+        790, 
+        791, 
+        792, 
+        793, 
+        794, 
+        795, 
+        796, 
+        797, 
+        798, 
+        1090, 
+        1201, 
+        1202, 
+        1203
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_09", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_09", 
+        "_AZ_P_SURFACE_09_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        200, 
+        926, 
+        705, 
+        706, 
+        1037, 
+        707, 
+        708, 
+        709, 
+        710, 
+        1038, 
+        711, 
+        712, 
+        1039, 
+        133
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 790, 
+      "source_anchor_nodes": [
+        200, 
+        133
+      ], 
+      "source_arc_length": 12.123334364762302, 
+      "source_node_labels": [
+        200, 
+        926, 
+        705, 
+        706, 
+        707, 
+        708, 
+        709, 
+        710, 
+        711, 
+        712, 
+        133
+      ], 
+      "source_parent_elements": [
+        790, 
+        791, 
+        792, 
+        793, 
+        794, 
+        795, 
+        796, 
+        797, 
+        798, 
+        1090
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 8
+    }, 
+    {
+      "added_node_labels": [
+        1040, 
+        1041, 
+        1042
+      ], 
+      "children": [
+        481, 
+        482, 
+        483, 
+        484, 
+        485, 
+        486, 
+        487, 
+        488, 
+        489, 
+        1091, 
+        1204, 
+        1205, 
+        1206
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_10", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_10", 
+        "_AZ_P_SURFACE_10_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        133, 
+        1040, 
+        503, 
+        504, 
+        1041, 
+        505, 
+        506, 
+        507, 
+        508, 
+        1042, 
+        509, 
+        510, 
+        927, 
+        132
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 481, 
+      "source_anchor_nodes": [
+        133, 
+        132
+      ], 
+      "source_arc_length": 12.146808357636274, 
+      "source_node_labels": [
+        133, 
+        503, 
+        504, 
+        505, 
+        506, 
+        507, 
+        508, 
+        509, 
+        510, 
+        927, 
+        132
+      ], 
+      "source_parent_elements": [
+        481, 
+        482, 
+        483, 
+        484, 
+        485, 
+        486, 
+        487, 
+        488, 
+        489, 
+        1091
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 9
+    }, 
+    {
+      "added_node_labels": [
+        1043, 
+        1044, 
+        1045
+      ], 
+      "children": [
+        781, 
+        782, 
+        783, 
+        784, 
+        785, 
+        786, 
+        787, 
+        788, 
+        789, 
+        1092, 
+        1207, 
+        1208, 
+        1209
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_11", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_11", 
+        "_AZ_P_SURFACE_11_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        132, 
+        928, 
+        697, 
+        698, 
+        1043, 
+        699, 
+        700, 
+        701, 
+        702, 
+        1044, 
+        703, 
+        704, 
+        1045, 
+        199
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 781, 
+      "source_anchor_nodes": [
+        132, 
+        199
+      ], 
+      "source_arc_length": 12.187602519372192, 
+      "source_node_labels": [
+        132, 
+        928, 
+        697, 
+        698, 
+        699, 
+        700, 
+        701, 
+        702, 
+        703, 
+        704, 
+        199
+      ], 
+      "source_parent_elements": [
+        781, 
+        782, 
+        783, 
+        784, 
+        785, 
+        786, 
+        787, 
+        788, 
+        789, 
+        1092
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 10
+    }, 
+    {
+      "added_node_labels": [
+        1046, 
+        1047, 
+        1048
+      ], 
+      "children": [
+        931, 
+        932, 
+        933, 
+        934, 
+        935, 
+        936, 
+        937, 
+        938, 
+        939, 
+        1093, 
+        1210, 
+        1211, 
+        1212
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_12", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_12", 
+        "_AZ_P_SURFACE_12_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        199, 
+        1046, 
+        791, 
+        792, 
+        1047, 
+        793, 
+        794, 
+        795, 
+        796, 
+        1048, 
+        797, 
+        798, 
+        929, 
+        191
+      ], 
+      "old_element_count": 10, 
+      "representative_parent": 931, 
+      "source_anchor_nodes": [
+        199, 
+        191
+      ], 
+      "source_arc_length": 12.275324926516763, 
+      "source_node_labels": [
+        199, 
+        791, 
+        792, 
+        793, 
+        794, 
+        795, 
+        796, 
+        797, 
+        798, 
+        929, 
+        191
+      ], 
+      "source_parent_elements": [
+        931, 
+        932, 
+        933, 
+        934, 
+        935, 
+        936, 
+        937, 
+        938, 
+        939, 
+        1093
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 11
+    }, 
+    {
+      "added_node_labels": [
+        1049, 
+        1050
+      ], 
+      "children": [
+        751, 
+        752, 
+        753, 
+        754, 
+        755, 
+        756, 
+        757, 
+        758, 
+        759, 
+        1094, 
+        1095, 
+        1213, 
+        1214
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_13", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_13", 
+        "_AZ_P_SURFACE_13_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        191, 
+        930, 
+        686, 
+        687, 
+        1049, 
+        688, 
+        689, 
+        690, 
+        691, 
+        1050, 
+        692, 
+        693, 
+        931, 
+        123
+      ], 
+      "old_element_count": 11, 
+      "representative_parent": 751, 
+      "source_anchor_nodes": [
+        191, 
+        123
+      ], 
+      "source_arc_length": 12.377379799993975, 
+      "source_node_labels": [
+        191, 
+        930, 
+        686, 
+        687, 
+        688, 
+        689, 
+        690, 
+        691, 
+        692, 
+        693, 
+        931, 
+        123
+      ], 
+      "source_parent_elements": [
+        751, 
+        752, 
+        753, 
+        754, 
+        755, 
+        756, 
+        757, 
+        758, 
+        759, 
+        1094, 
+        1095
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 12
+    }, 
+    {
+      "added_node_labels": [
+        1051, 
+        1052
+      ], 
+      "children": [
+        463, 
+        464, 
+        465, 
+        466, 
+        467, 
+        468, 
+        469, 
+        470, 
+        471, 
+        1096, 
+        1097, 
+        1215, 
+        1216
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_14", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_14", 
+        "_AZ_P_SURFACE_14_SNEG"
+      ], 
+      "new_element_count": 13, 
+      "new_node_labels": [
+        123, 
+        932, 
+        495, 
+        496, 
+        1051, 
+        497, 
+        498, 
+        499, 
+        500, 
+        1052, 
+        501, 
+        502, 
+        933, 
+        122
+      ], 
+      "old_element_count": 11, 
+      "representative_parent": 463, 
+      "source_anchor_nodes": [
+        123, 
+        122
+      ], 
+      "source_arc_length": 12.483896064313987, 
+      "source_node_labels": [
+        123, 
+        932, 
+        495, 
+        496, 
+        497, 
+        498, 
+        499, 
+        500, 
+        501, 
+        502, 
+        933, 
+        122
+      ], 
+      "source_parent_elements": [
+        463, 
+        464, 
+        465, 
+        466, 
+        467, 
+        468, 
+        469, 
+        470, 
+        471, 
+        1096, 
+        1097
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 13
+    }, 
+    {
+      "added_node_labels": [
+        1053
+      ], 
+      "children": [
+        745, 
+        746, 
+        747, 
+        748, 
+        749, 
+        750, 
+        1098, 
+        1217
+      ], 
+      "element_set_signature": [
+        "AZ_L_SUR_15", 
+        "AZ_L_SUR_TOTAL", 
+        "SET-73", 
+        "V81_AZ_SET_15", 
+        "_AZ_P_SURFACE_15_SNEG"
+      ], 
+      "new_element_count": 8, 
+      "new_node_labels": [
+        122, 
+        1053, 
+        681, 
+        682, 
+        683, 
+        684, 
+        685, 
+        934, 
+        190
+      ], 
+      "old_element_count": 7, 
+      "representative_parent": 745, 
+      "source_anchor_nodes": [
+        122, 
+        190
+      ], 
+      "source_arc_length": 7.309669983337636, 
+      "source_node_labels": [
+        122, 
+        681, 
+        682, 
+        683, 
+        684, 
+        685, 
+        934, 
+        190
+      ], 
+      "source_parent_elements": [
+        745, 
+        746, 
+        747, 
+        748, 
+        749, 
+        750, 
+        1098
+      ], 
+      "source_polyline_vertices_preserved": true, 
+      "span_index": 14
+    }
+  ], 
+  "status": "PASS", 
+  "worst_within_span_maximum_over_minimum": 1.9984199386412658
+}

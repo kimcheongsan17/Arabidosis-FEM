@@ -1,0 +1,193 @@
+{
+  "applied_groups": [
+    "AZ_03", 
+    "AZ_04", 
+    "AZ_05", 
+    "AZ_06", 
+    "AZ_07", 
+    "AZ_08", 
+    "AZ_09", 
+    "AZ_10", 
+    "AZ_11", 
+    "AZ_12", 
+    "AZ_13", 
+    "AZ_14", 
+    "AZ_15"
+  ], 
+  "diagnostic_constitutive_role": "PEEQ_CLASSIFICATION_ONLY", 
+  "diagnostic_folder": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_006_AZ01_PREYIELD\\rf\\PEEQ_DIAGNOSTIC\\J3AZP_CASE_RB68_iter_001", 
+  "diagnostic_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_006_AZ01_PREYIELD\\rf\\PEEQ_DIAGNOSTIC\\J3AZP_CASE_RB68_iter_001\\DIAG_J3AZP_CASE_RB68_iter_001_EP.inp", 
+  "diagnostic_input_sha256": "fd0c1eada2c4eebf965b1a39f8df812c2ebae953ac08eedc4f9cc21a05f16223", 
+  "diagnostic_job": "DIAG_J3AZP_CASE_RB68_iter_001_EP", 
+  "diagnostic_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_006_AZ01_PREYIELD\\rf\\PEEQ_DIAGNOSTIC\\J3AZP_CASE_RB68_iter_001\\DIAG_J3AZP_CASE_RB68_iter_001_EP.odb", 
+  "diagnostic_odb_sha256": "2a83aab6d47d5058eeeed92ee311f24ec8ec0d5db70e21058c1cd4105f50e47c", 
+  "diagnostic_peeq_all_section_points": true, 
+  "diagnostic_response_committed_to_main": false, 
+  "diagnostic_return_code": 0, 
+  "diagnostic_sta": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_006_AZ01_PREYIELD\\rf\\PEEQ_DIAGNOSTIC\\J3AZP_CASE_RB68_iter_001\\DIAG_J3AZP_CASE_RB68_iter_001_EP.sta", 
+  "diagnostic_sta_sha256": "cfbad2027976eda0df2eafc6e147c9df1507822d73d66e19caa703dfc34fd312", 
+  "diagnostic_status_evidence": {
+    "completed": true, 
+    "converged_increments": {
+      "1:1": [
+        0.001, 
+        5.000010000000001e-06
+      ], 
+      "1:10": [
+        0.0759, 
+        5.00001e-05
+      ], 
+      "1:11": [
+        0.114, 
+        0.000500001
+      ], 
+      "1:12": [
+        0.172, 
+        0.000500001
+      ], 
+      "1:13": [
+        0.258, 
+        0.000500001
+      ], 
+      "1:14": [
+        0.388, 
+        0.000500001
+      ], 
+      "1:15": [
+        0.583, 
+        0.000500001
+      ], 
+      "1:16": [
+        0.875, 
+        0.000500001
+      ], 
+      "1:17": [
+        1.0, 
+        0.00500001
+      ], 
+      "1:2": [
+        0.002, 
+        5.000010000000001e-06
+      ], 
+      "1:3": [
+        0.0035, 
+        5.000010000000001e-06
+      ], 
+      "1:4": [
+        0.00575, 
+        5.000010000000001e-06
+      ], 
+      "1:5": [
+        0.00913, 
+        5.000010000000001e-06
+      ], 
+      "1:6": [
+        0.0142, 
+        5.00001e-05
+      ], 
+      "1:7": [
+        0.0218, 
+        5.00001e-05
+      ], 
+      "1:8": [
+        0.0332, 
+        5.00001e-05
+      ], 
+      "1:9": [
+        0.0503, 
+        5.00001e-05
+      ]
+    }, 
+    "failed": false
+  }, 
+  "format": "ELASTIC_MAIN_DIAGNOSTIC_PEEQ_PAIR_1", 
+  "geometry_pressure_bc_step_identical": true, 
+  "main_constitutive_role": "LINEAR_ELASTIC_ONLY", 
+  "main_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_006_AZ01_PREYIELD\\rf\\J3AZP_CASE_RB68_iter_001.inp", 
+  "main_input_sha256": "afd81b6706dd54a5aa807feaeca1a32aba370030ebfb94541daeb309389ae6cd", 
+  "main_job": "J3AZP_CASE_RB68_iter_001", 
+  "main_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_006_AZ01_PREYIELD\\rf\\J3AZP_CASE_RB68_iter_001.odb", 
+  "main_odb_sha256": "6c2b37e4afe80325a79f57223a30d8a638ecd3b1f741b2ec7a06d914f4184155", 
+  "main_sta": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_006_AZ01_PREYIELD\\rf\\J3AZP_CASE_RB68_iter_001.sta", 
+  "main_sta_sha256": "de6a261ff63e6be3bb77bebaa329e4632399f18ac5c8b7cbe163642a08f2b0b0", 
+  "main_status_evidence": {
+    "completed": true, 
+    "converged_increments": {
+      "1:1": [
+        0.001, 
+        5.000010000000001e-06
+      ], 
+      "1:10": [
+        0.0759, 
+        5.00001e-05
+      ], 
+      "1:11": [
+        0.114, 
+        0.000500001
+      ], 
+      "1:12": [
+        0.172, 
+        0.000500001
+      ], 
+      "1:13": [
+        0.258, 
+        0.000500001
+      ], 
+      "1:14": [
+        0.388, 
+        0.000500001
+      ], 
+      "1:15": [
+        0.583, 
+        0.000500001
+      ], 
+      "1:16": [
+        0.875, 
+        0.000500001
+      ], 
+      "1:17": [
+        1.0, 
+        0.00500001
+      ], 
+      "1:2": [
+        0.002, 
+        5.000010000000001e-06
+      ], 
+      "1:3": [
+        0.0035, 
+        5.000010000000001e-06
+      ], 
+      "1:4": [
+        0.00575, 
+        5.000010000000001e-06
+      ], 
+      "1:5": [
+        0.00913, 
+        5.000010000000001e-06
+      ], 
+      "1:6": [
+        0.0142, 
+        5.00001e-05
+      ], 
+      "1:7": [
+        0.0218, 
+        5.00001e-05
+      ], 
+      "1:8": [
+        0.0332, 
+        5.00001e-05
+      ], 
+      "1:9": [
+        0.0503, 
+        5.00001e-05
+      ]
+    }, 
+    "failed": false
+  }, 
+  "only_input_difference": "VERIFIED_ELEMENT_HISTORY_SECTIONS_MATERIALS_AND_PEEQ_OUTPUT", 
+  "pretrial_state": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_006_AZ01_PREYIELD\\rf\\PEEQ_DIAGNOSTIC\\J3AZP_CASE_RB68_iter_001\\MAIN_PRETRIAL_STATE.json", 
+  "pretrial_state_sha256": "619825669fc0753b845128464c9219cc3d1120cc4e90452a3b8340bfb315fd14", 
+  "pretrial_state_source": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\WT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_006_AZ01_PREYIELD\\rf\\V48_STATE_J3AZP_CASE_RB68_iter_001.json", 
+  "recovery_rule": "EXACT_CONVERGED_SAME_LOAD_PAIR_OR_PRIOR_ACCEPTED_COMPLETE_PAIR", 
+  "status": "COMPLETE"
+}

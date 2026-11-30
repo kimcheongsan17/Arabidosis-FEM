@@ -1,0 +1,659 @@
+1
+
+   Abaqus 2023                                  Date 30-Nov-2026   Time 05:56:08
+   For use by SEOUL NATIONAL UNIVERSITY under license from Dassault Systemes or its subsidiary.
+
+
+
+                         The Abaqus Software is a product of:
+
+                           Dassault Systemes SIMULIA Corp.
+                           1301 Atwood Avenue, Suite 101W
+                              Johnston, RI 02919, USA
+ 
+
+
+                   The Abaqus Software is available only under license
+                   from Dassault Systemes or its subsidiary and may be
+                   used or reproduced only in accordance with the terms
+                   of such license.
+ 
+                          On machine DESKTOP-28FCS63 
+                          you are authorized to run
+                          Abaqus/Standard until 06-Jul-2027
+
+                          Your site id is: SIT00007745 
+
+
+ 
+                    For assistance or any other information you may
+                    obtain contact information for your local office
+                    from the world wide web at:
+
+                      http://www.3ds.com/products/simulia/locations/
+
+ 
+                * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
+                *                                                         * 
+                *                   *****************                     * 
+                *                   *  N O T I C E  *                     * 
+                *                   *****************                     * 
+                *                                                         * 
+                *                                                         * 
+                *                       Abaqus 2023                       * 
+                *                                                         * 
+                *          BUILD ID: 2022_09_29-03.11.55 183150           * 
+                *                                                         * 
+                *                                                         * 
+                *  Please make sure you are using                         * 
+                *  release Abaqus 2023 manuals                            * 
+                *  plus the notes accompanying this release.              * 
+                *                                                         * 
+                *                                                         * 
+                *                                                         * 
+                *                                                         * 
+                *                                                         * 
+                *   This program may not be used for commercial purposes  * 
+                *           without payment of a commercial fee.          * 
+                *                                                         * 
+                * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
+
+
+ 
+
+
+
+     PROCESSING PART, INSTANCE, AND ASSEMBLY INFORMATION
+   *******************************************************
+
+
+     END PROCESSING PART, INSTANCE, AND ASSEMBLY INFORMATION
+   ***********************************************************
+
+
+
+
+     OPTIONS BEING PROCESSED
+   ***************************
+
+
+  *Heading
+  *Node
+  *Element, type=SAX1
+  *Nset, nset=ASSEMBLY_PART-2-1_SET-70
+  *Nset, nset=ASSEMBLY_PART-2-1_SET-71
+  *Nset, nset=ASSEMBLY_PART-2-1_SET-72
+  *Nset, nset=ASSEMBLY_PART-2-1_SET-73
+  *Nset, nset=ASSEMBLY_PART-2-1_SET-74
+  *Nset, nset=ASSEMBLY_PART-2-1_SET-78
+  *Nset, nset=ASSEMBLY_PART-2-1_SET-79
+  *Nset, nset=ASSEMBLY_PART-2-1_SET-80
+  *Nset, nset=ASSEMBLY_PART-2-1_SET-81
+  *Nset, nset=ASSEMBLY_PART-2-1_SET-82
+  *Nset, nset=ASSEMBLY_PART-2-1_SET-83
+  *Elset, elset=ASSEMBLY_PART-2-1_SET-70
+  *Elset, elset=ASSEMBLY_PART-2-1_SET-71
+  *Elset, elset=ASSEMBLY_PART-2-1_SET-72
+  *Elset, elset=ASSEMBLY_PART-2-1_SET-73
+  *Elset, elset=ASSEMBLY_PART-2-1_SET-74
+  *Elset, elset=ASSEMBLY_PART-2-1_SET-78
+  *Elset, elset=ASSEMBLY_PART-2-1_SET-79
+  *Elset, elset=ASSEMBLY_PART-2-1_SET-80
+  *Elset, elset=ASSEMBLY_PART-2-1_SET-82
+  *Elset, elset=ASSEMBLY_PART-2-1_SET-83
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_01
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_02
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_03
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_04
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_05
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_06
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_07
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_08
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_09
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_10
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_11
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_12
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_13
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_14
+  *Elset, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_15
+  *Node
+  *Element, type=MASS
+  *Element, type=ROTARYI
+  *Element, type=CONN2D2
+  *Nset, nset=ASSEMBLY_AZ_CONNEC
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_01
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_02
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_03
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_04
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_05
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_06
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_07
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_08
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_09
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_10
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_11
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_12
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_13
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_14
+  *Nset, nset=ASSEMBLY_AZ_L_SUR_15
+  *Nset, nset=ASSEMBLY_AZ_RP
+  *Nset, nset=ASSEMBLY_PEDI_L_SUR_01
+  *Nset, nset=ASSEMBLY_PEDI_L_SUR_02
+  *Nset, nset=ASSEMBLY_RIGIDTOP_CON
+  *Nset, nset=ASSEMBLY_RIGIDTOP_MASTER
+  *Nset, nset=ASSEMBLY_SET-19
+  *Nset, nset=ASSEMBLY_SET-20
+  *Nset, nset=ASSEMBLY_SET-21
+  *Nset, nset=ASSEMBLY_SET-22
+  *Nset, nset=ASSEMBLY_SET-28
+  *Nset, nset=ASSEMBLY_SET-30
+  *Nset, nset=ASSEMBLY_SET-31
+  *Nset, nset=ASSEMBLY_SET-32
+  *Nset, nset=ASSEMBLY_SET-33
+  *Nset, nset=ASSEMBLY_SET-34
+  *Nset, nset=ASSEMBLY_SET-35
+  *Nset, nset=ASSEMBLY_TOP_L_SUR
+  *Nset, nset=ASSEMBLY_WIRE-1-SET-1
+  *Nset, nset=ASSEMBLY_WIRE-2-SET-1
+  *Elset, elset=ASSEMBLY_AZ_CONNEC
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_01
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_02
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_03
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_04
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_05
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_06
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_07
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_08
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_09
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_10
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_11
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_12
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_13
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_14
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_15
+  *Elset, elset=ASSEMBLY_AZ_L_SUR_TOTAL
+  *Elset, elset=ASSEMBLY_PEDI_L_SUR_01
+  *Elset, elset=ASSEMBLY_PEDI_L_SUR_02
+  *Elset, elset=ASSEMBLY_RIGIDTOP_CON
+  *Elset, elset=ASSEMBLY_SET-19
+  *Elset, elset=ASSEMBLY_SET-21
+  *Elset, elset=ASSEMBLY_SET-28
+  *Elset, elset=ASSEMBLY_SET-30
+  *Elset, elset=ASSEMBLY_SET-33_INERTIA-1_MASS_
+  *Elset, elset=ASSEMBLY_SET-33_INERTIA-1_ROTI_
+  *Elset, elset=ASSEMBLY_SET-34
+  *Elset, elset=ASSEMBLY_SET-35
+  *Elset, elset=ASSEMBLY_TOP_L_SUR
+  *Elset, elset=ASSEMBLY_WIRE-1-SET-1
+  *Elset, elset=ASSEMBLY_WIRE-2-SET-1
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_01_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_02_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_03_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_04_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_05_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_06_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_07_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_08_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_09_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_10_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_11_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_12_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_13_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_14_SNEG
+  *Elset, elset=ASSEMBLY__AZ_P_SURFACE_15_SNEG
+  *Elset, elset=ASSEMBLY__PEDI_P_SURFACE_01_SNEG
+  *Elset, elset=ASSEMBLY__PEDI_P_SURFACE_02_SNEG
+  *Elset, elset=ASSEMBLY__TOP_SURFACE_P_SNEG
+  *material, name=MATERIAL-3
+  *density
+  *elastic
+  *material, name=CELL_WALL
+  *density
+  *elastic
+  *material, name=CELL_WALL-NOPLA
+  *density
+  *elastic
+  *material, name=CUTICLE
+  *density
+  *elastic
+  *material, name=CUTICLE-NOPLIA
+  *density
+  *elastic
+  *material, name=V81_AZ01_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ01_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ02_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ02_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ03_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ03_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ04_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ04_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ05_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ05_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ06_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ06_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ07_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ07_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ08_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ08_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ09_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ09_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ10_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ10_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ11_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ11_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ12_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ12_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ13_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ13_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ14_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ14_CUTICLE
+  *density
+  *elastic
+  *material, name=V81_AZ15_CELL_WALL
+  *density
+  *elastic
+  *material, name=V81_AZ15_CUTICLE
+  *density
+  *elastic
+  *mass, elset=ASSEMBLY_SET-33_INERTIA-1_MASS_
+  *rotaryinertia, elset=ASSEMBLY_SET-33_INERTIA-1_ROTI_
+  *connectorsection, elset=ASSEMBLY_SET-28, behavior=CONNPROP-2_R33_NODE214_U2_NONNEGATIVE
+  *connectorsection, elset=ASSEMBLY_SET-30, behavior=CONNPROP-1_R55_AZCON_U1_POS0P5
+  *connectorbehavior, name=CONNPROP-2_R33_NODE214_U2_NONNEGATIVE, extrapolation=LINEAR
+  *connectorelasticity, nonlinear, component=2
+  *connectorbehavior, name=CONNPROP-1_R55_AZCON_U1_POS0P5, extrapolation=LINEAR
+  *connectorelasticity, nonlinear, component=1
+  *orientation, name="ASSEMBLY_Datum csys-1"
+  *shellsection, elset=ASSEMBLY_PART-2-1_SET-79, material=CELL_WALL-NOPLA, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_SET-83, material=MATERIAL-3, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_SET-82, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_SET-74, material=CELL_WALL-NOPLA, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_01, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_02, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_03, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_04, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_05, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_06, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_07, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_08, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_09, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_10, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_11, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_12, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_13, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_14, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_15, composite, controls=EC-1
+  *sectioncontrols, name=EC-1, secondorderaccuracy=YES
+  *shellsection, elset=ASSEMBLY_PART-2-1_SET-79, material=CELL_WALL-NOPLA, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_SET-83, material=MATERIAL-3, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_SET-82, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_SET-74, material=CELL_WALL-NOPLA, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_01, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_02, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_03, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_04, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_05, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_06, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_07, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_08, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_09, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_10, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_11, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_12, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_13, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_14, composite, controls=EC-1
+  *shellsection, elset=ASSEMBLY_PART-2-1_V81_AZ_SET_15, composite, controls=EC-1
+  *mass, elset=ASSEMBLY_SET-33_INERTIA-1_MASS_
+  *rotaryinertia, elset=ASSEMBLY_SET-33_INERTIA-1_ROTI_
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_01
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_02
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_03
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_04
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_05
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_06
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_07
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_08
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_09
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_10
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_11
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_12
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_13
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_14
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_15
+  *surface, type=ELEMENT, name=ASSEMBLY_PEDI_P_SURFACE_01
+  *surface, type=ELEMENT, name=ASSEMBLY_PEDI_P_SURFACE_02
+  *surface, type=ELEMENT, name=ASSEMBLY_TOP_SURFACE_P
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_01
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_02
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_03
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_04
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_05
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_06
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_07
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_08
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_09
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_10
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_11
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_12
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_13
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_14
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_15
+  *surface, type=ELEMENT, name=ASSEMBLY_PEDI_P_SURFACE_01
+  *surface, type=ELEMENT, name=ASSEMBLY_PEDI_P_SURFACE_02
+  *surface, type=ELEMENT, name=ASSEMBLY_TOP_SURFACE_P
+  *connectorsection, elset=ASSEMBLY_SET-28, behavior=CONNPROP-2_R33_NODE214_U2_NONNEGATIVE
+  *connectorsection, elset=ASSEMBLY_SET-30, behavior=CONNPROP-1_R55_AZCON_U1_POS0P5
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *boundary
+  *equation
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_01
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_02
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_03
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_04
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_05
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_06
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_07
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_08
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_09
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_10
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_11
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_12
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_13
+  *surface, type=ELEMENT, name=ASSEMBLY_AZ_P_SURFACE_14
+
+ ***NOTE: DUE TO EXCESSIVE REPORTING, THE ECHO OF THE *SURFACE OPTION IS BEING 
+          SUPPRESSED.
+  *connectorsection, elset=ASSEMBLY_SET-28, behavior=CONNPROP-2_R33_NODE214_U2_NONNEGATIVE
+  *connectorsection, elset=ASSEMBLY_SET-30, behavior=CONNPROP-1_R55_AZCON_U1_POS0P5
+  *output, field, variable=PRESELECT, frequency=1
+  *output, history, variable=PRESELECT, frequency=1
+  *output, field, variable=PRESELECT, frequency=1
+  *output, history, variable=PRESELECT, frequency=1
+  *output, field, variable=PRESELECT, frequency=1
+  *output, history, variable=PRESELECT, frequency=1
+  *Step, name=Step-1, nlgeom=YES, inc=1000, unsymm=YES, amplitude=RAMP
+  *output, field, variable=PRESELECT, frequency=1
+  *output, history, variable=PRESELECT, frequency=1
+  *Step, name=Step-1, nlgeom=YES, inc=1000, unsymm=YES, amplitude=RAMP
+  *Step, name=Step-1, nlgeom=YES, inc=1000, unsymm=YES, amplitude=RAMP
+  *dynamic, application=QUASI-STATIC
+  *boundary
+  *boundary
+  *boundary
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *dsload
+  *controls, reset
+  *controls, parameters=FIELD, field=DISPLACEMENT
+  *controls, parameters=FIELD, field=ROTATION
+  *output, field, variable=PRESELECT, frequency=1
+  *output, history, variable=PRESELECT, frequency=1
+  *controls, parameters=LINESEARCH
+  *endstep
+  *boundary
+  *boundary
+  *Step, name=Step-1, nlgeom=YES, inc=1000, unsymm=YES, amplitude=RAMP
+  *dynamic, application=QUASI-STATIC
+  *boundary
+  *boundary
+  *boundary
+  *endstep
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+     - (RAMP) OR (STEP) - INDICATE USE OF DEFAULT AMPLITUDES ASSOCIATED WITH THE STEP
+
+
+
+                            P R O B L E M   S I Z E
+
+
+          NUMBER OF ELEMENTS IS                                  1266
+          NUMBER OF NODES IS                                     1166
+          NUMBER OF NODES DEFINED BY THE USER                    1078
+          NUMBER OF INTERNAL NODES GENERATED BY THE PROGRAM        88
+          TOTAL NUMBER OF VARIABLES IN THE MODEL                 3284
+          (DEGREES OF FREEDOM PLUS MAX NO. OF ANY LAGRANGE MULTIPLIER
+           VARIABLES. INCLUDE *PRINT,SOLVE=YES TO GET THE ACTUAL NUMBER.)
+
+
+
+                              END OF USER INPUT PROCESSING
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =     0.50    
+       SYSTEM TIME (SEC)    =      0.0    
+       TOTAL CPU TIME (SEC) =     0.50    
+       WALLCLOCK TIME (SEC) =            1
+1
+
+   Abaqus 2023                                  Date 30-Nov-2026   Time 05:56:12
+   For use by SEOUL NATIONAL UNIVERSITY under license from Dassault Systemes or its subsidiary.
+
+                                                                                               STEP    1  INCREMENT    1
+                                                                                          TIME COMPLETED IN THIS STEP   0.00    
+
+
+                        S T E P       1     D Y N A M I C   A N A L Y S I S - I M P L I C I T  I N T E G R A T I O N
+
+
+                                                                                          
+
+          DYNAMIC APPLICATION PACKED SCHEME IS                 QUASI-STATIC        
+          BACKWARD EULER (BWE) TIME INTEGRATOR IS USED
+
+     AUTOMATIC TIME CONTROL WITH -
+          A SUGGESTED INITIAL TIME INCREMENT OF                1.000E-03
+          AND A TOTAL TIME PERIOD OF                            1.00    
+          THE MINIMUM TIME INCREMENT ALLOWED IS                1.000E-08
+          THE MAXIMUM TIME INCREMENT ALLOWED IS                 1.00    
+
+          THE HALF-INCREMENT RESIDUALS WILL NOT BE CALCULATED
+
+          INITIAL ACCELERATIONS WILL NOT BE CALCULATED
+          AGGRESSIVE   TIME INCREMENTATION IS USED
+          STEP AMPLITUDE IS                                    RAMP
+
+          LARGE DISPLACEMENT THEORY WILL BE USED
+
+          UNSYMMETRIC MATRIX STORAGE AND SOLUTION WILL BE USED
+
+
+
+                    TOTAL MASS OF MODEL
+
+                      2.0623264E-09
+
+
+                    LOCATION OF THE CENTER OF MASS OF THE MODEL
+
+                      2.4244465E-02       399.4502          2.4244465E-02
+
+
+                    MOMENTS OF INERTIA ABOUT THE ORIGIN
+                           I(XX)               I(YY)               I(ZZ)
+
+                      3.7621506E-04      4.3387703E-05      3.7621506E-04
+
+
+                    PRODUCTS OF INERTIA ABOUT THE ORIGIN
+                           I(XY)               I(XZ)               I(YZ)
+
+                     -7.5000000E-09       0.000000           0.000000    
+
+
+                    MOMENTS OF INERTIA ABOUT THE CENTER OF MASS
+                           I(XX)               I(YY)               I(ZZ)
+
+                      4.7149258E-05      4.3387700E-05      4.7149258E-05
+
+
+                    PRODUCTS OF INERTIA ABOUT THE CENTER OF MASS
+                           I(XY)               I(XZ)               I(YZ)
+
+                      1.2472512E-08      1.2122233E-12      1.9972512E-08
+  
+                   M E M O R Y   E S T I M A T E
+  
+ PROCESS      FLOATING PT       MINIMUM MEMORY        MEMORY TO
+              OPERATIONS           REQUIRED          MINIMIZE I/O
+             PER ITERATION           (MB)               (MB)
+  
+     1          1.31E+06               18                 27
+  
+ NOTE:
+      (1) SINCE ABAQUS DOES NOT PRE-ALLOCATE MEMORY AND ONLY ALLOCATES MEMORY AS NEEDED DURING THE ANALYSIS,
+          THE MEMORY REQUIREMENT PRINTED HERE CAN ONLY BE VIEWED AS A GENERAL GUIDELINE BASED ON THE BEST
+          KNOWLEDGE AVAILABLE AT THE BEGINNING OF A STEP BEFORE THE SOLUTION PROCESS HAS BEGUN.
+      (2) THE ESTIMATE IS NORMALLY UPDATED AT THE BEGINNING OF EVERY STEP. IT IS THE MAXIMUM VALUE OF THE
+          ESTIMATE FROM THE CURRENT STEP TO THE LAST STEP OF THE ANALYSIS, WITH UNSYMMETRIC SOLUTION TAKEN
+          INTO ACCOUNT IF APPLICABLE. 
+      (3) SINCE THE ESTIMATE IS BASED ON THE ACTIVE DEGREES OF FREEDOM IN THE FIRST ITERATION OF THE 
+          CURRENT STEP, THE MEMORY ESTIMATE MIGHT BE SIGNIFICANTLY DIFFERENT THAN ACTUAL USAGE FOR 
+          PROBLEMS WITH SUBSTANTIAL CHANGES IN ACTIVE DEGREES OF FREEDOM BETWEEN STEPS (OR EVEN WITHIN
+          THE SAME STEP). EXAMPLES ARE: PROBLEMS WITH SIGNIFICANT CONTACT CHANGES, PROBLEMS WITH MODEL
+          CHANGE, PROBLEMS WITH BOTH STATIC STEP AND STEADY STATE DYNAMIC PROCEDURES WHERE ACOUSTIC 
+          ELEMENTS WILL ONLY BE ACTIVATED IN THE STEADY STATE DYNAMIC STEPS.
+      (4) FOR MULTI-PROCESS EXECUTION, THE ESTIMATED VALUE OF FLOATING POINT OPERATIONS FOR EACH PROCESS
+          IS BASED ON AN INITIAL SCHEDULING OF OPERATIONS AND MIGHT NOT REFLECT THE ACTUAL FLOATING 
+          POINT OPERATIONS COMPLETED ON EACH PROCESS. OPERATIONS ARE DYNAMICALLY BALANCED DURING EXECUTION, 
+          SO THE ACTUAL BALANCE OF OPERATIONS BETWEEN PROCESSES IS EXPECTED TO BE BETTER THAN THE ESTIMATE
+          PRINTED HERE.
+      (5) THE UPPER LIMIT OF MEMORY THAT CAN BE ALLOCATED BY ABAQUS WILL IN GENERAL DEPEND ON THE VALUE OF
+          THE "MEMORY" PARAMETER AND THE AMOUNT OF PHYSICAL MEMORY AVAILABLE ON THE MACHINE. PLEASE SEE
+          THE "ABAQUS ANALYSIS USER'S MANUAL" FOR MORE DETAILS. THE ACTUAL USAGE OF MEMORY AND OF DISK
+          SPACE FOR SCRATCH DATA WILL DEPEND ON THIS UPPER LIMIT AS WELL AS THE MEMORY REQUIRED TO MINIMIZE
+          I/O. IF THE MEMORY UPPER LIMIT IS GREATER THAN THE MEMORY REQUIRED TO MINIMIZE I/O, THEN THE ACTUAL
+          MEMORY USAGE WILL BE CLOSE TO THE ESTIMATED "MEMORY TO MINIMIZE I/O" VALUE, AND THE SCRATCH DISK
+          USAGE WILL BE CLOSE-TO-ZERO; OTHERWISE, THE ACTUAL MEMORY USED WILL BE CLOSE TO THE PREVIOUSLY
+          MENTIONED MEMORY LIMIT, AND THE SCRATCH DISK USAGE WILL BE ROUGHLY PROPORTIONAL TO THE DIFFERENCE
+          BETWEEN THE ESTIMATED "MEMORY TO MINIMIZE I/O" AND THE MEMORY UPPER LIMIT. HOWEVER ACCURATE
+          ESTIMATE OF THE SCRATCH DISK SPACE IS NOT POSSIBLE.
+      (6) USING "*RESTART, WRITE" CAN GENERATE A LARGE AMOUNT OF DATA WRITTEN IN THE WORK DIRECTORY.
+
+
+          THE ANALYSIS HAS BEEN COMPLETED
+
+
+
+                              ANALYSIS COMPLETE
+                              WITH      1 WARNING MESSAGES ON THE MSG FILE
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =      9.1    
+       SYSTEM TIME (SEC)    =      1.0    
+       TOTAL CPU TIME (SEC) =      10.    
+       WALLCLOCK TIME (SEC) =            7

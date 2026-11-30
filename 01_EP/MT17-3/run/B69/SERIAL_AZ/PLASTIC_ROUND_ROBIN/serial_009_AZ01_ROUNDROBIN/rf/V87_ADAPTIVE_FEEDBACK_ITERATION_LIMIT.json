@@ -1,0 +1,26 @@
+{
+  "active_group": "AZ_01", 
+  "base_limit": 60, 
+  "cap": 800, 
+  "cap_reached": false, 
+  "enabled": true, 
+  "groups": {
+    "AZ_02": {
+      "current_command_lambda": 0.954965171559762, 
+      "microstep": 0.012500000000000011, 
+      "remaining_lambda": 0.045034828440237984, 
+      "required_microsteps": 4, 
+      "required_with_margin": 34
+    }, 
+    "AZ_03": {
+      "current_command_lambda": 0.954965171559762, 
+      "microstep": 0.012500000000000011, 
+      "remaining_lambda": 0.045034828440237984, 
+      "required_microsteps": 4, 
+      "required_with_margin": 34
+    }
+  }, 
+  "margin": 30, 
+  "phase": "SERIAL_ALL_PLASTIC_ROUND_ROBIN", 
+  "selected_limit": 60
+}

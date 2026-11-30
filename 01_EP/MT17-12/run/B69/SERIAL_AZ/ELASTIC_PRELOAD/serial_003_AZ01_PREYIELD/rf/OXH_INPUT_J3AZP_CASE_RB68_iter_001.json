@@ -1,0 +1,427 @@
+{
+  "absolute_y_ground_added": false, 
+  "candidate_node_count": 16, 
+  "candidate_owners": {
+    "122": [
+      "AZ_14", 
+      "AZ_15"
+    ], 
+    "123": [
+      "AZ_13", 
+      "AZ_14"
+    ], 
+    "132": [
+      "AZ_10", 
+      "AZ_11"
+    ], 
+    "133": [
+      "AZ_09", 
+      "AZ_10"
+    ], 
+    "142": [
+      "AZ_06", 
+      "AZ_07"
+    ], 
+    "143": [
+      "AZ_05", 
+      "AZ_06"
+    ], 
+    "190": [
+      "AZ_15"
+    ], 
+    "191": [
+      "AZ_12", 
+      "AZ_13"
+    ], 
+    "199": [
+      "AZ_11", 
+      "AZ_12"
+    ], 
+    "200": [
+      "AZ_08", 
+      "AZ_09"
+    ], 
+    "205": [
+      "AZ_07", 
+      "AZ_08"
+    ], 
+    "206": [
+      "AZ_04", 
+      "AZ_05"
+    ], 
+    "213": [
+      "AZ_01", 
+      "AZ_02"
+    ], 
+    "214": [
+      "AZ_01"
+    ], 
+    "227": [
+      "AZ_03", 
+      "AZ_04"
+    ], 
+    "229": [
+      "AZ_02", 
+      "AZ_03"
+    ]
+  }, 
+  "enabled": true, 
+  "enforcement": "FIXED_X_PLUS_RELATIVE_Y_EQUATIONS", 
+  "equations": [
+    {
+      "dependent": 122, 
+      "dof": 2, 
+      "master": 191
+    }, 
+    {
+      "dependent": 123, 
+      "dof": 2, 
+      "master": 191
+    }, 
+    {
+      "dependent": 190, 
+      "dof": 2, 
+      "master": 191
+    }, 
+    {
+      "dependent": 132, 
+      "dof": 2, 
+      "master": 229
+    }, 
+    {
+      "dependent": 133, 
+      "dof": 2, 
+      "master": 229
+    }, 
+    {
+      "dependent": 142, 
+      "dof": 2, 
+      "master": 229
+    }, 
+    {
+      "dependent": 143, 
+      "dof": 2, 
+      "master": 229
+    }, 
+    {
+      "dependent": 199, 
+      "dof": 2, 
+      "master": 229
+    }, 
+    {
+      "dependent": 200, 
+      "dof": 2, 
+      "master": 229
+    }, 
+    {
+      "dependent": 205, 
+      "dof": 2, 
+      "master": 229
+    }, 
+    {
+      "dependent": 206, 
+      "dof": 2, 
+      "master": 229
+    }, 
+    {
+      "dependent": 227, 
+      "dof": 2, 
+      "master": 229
+    }
+  ], 
+  "format": "OXH_INPUT_AUDIT_4", 
+  "nodes": [
+    {
+      "instance": "Part-2-1", 
+      "node": 122, 
+      "owners": [
+        "AZ_14", 
+        "AZ_15"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 181.56296223402023, 
+      "stage_y": 463.7852592468262, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 123, 
+      "owners": [
+        "AZ_13", 
+        "AZ_14"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 184.7224360704422, 
+      "stage_y": 475.0229768753052, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 132, 
+      "owners": [
+        "AZ_10", 
+        "AZ_11"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 186.60375702381134, 
+      "stage_y": 509.28255558013916, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 133, 
+      "owners": [
+        "AZ_09", 
+        "AZ_10"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 187.53842556476593, 
+      "stage_y": 520.7819957733154, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 142, 
+      "owners": [
+        "AZ_06", 
+        "AZ_07"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 187.29356932640076, 
+      "stage_y": 552.5357875823975, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 143, 
+      "owners": [
+        "AZ_05", 
+        "AZ_06"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 186.47553086280823, 
+      "stage_y": 563.1593446731567, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 190, 
+      "owners": [
+        "AZ_15"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 178.49181705713272, 
+      "stage_y": 456.41254138946533, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 191, 
+      "owners": [
+        "AZ_12", 
+        "AZ_13"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 186.11754715442657, 
+      "stage_y": 486.42508840560913, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 199, 
+      "owners": [
+        "AZ_11", 
+        "AZ_12"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 186.34481179714203, 
+      "stage_y": 497.52262115478516, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 200, 
+      "owners": [
+        "AZ_08", 
+        "AZ_09"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 188.0536413192749, 
+      "stage_y": 531.3217687606812, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 205, 
+      "owners": [
+        "AZ_07", 
+        "AZ_08"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 187.82636833190918, 
+      "stage_y": 541.9305725097656, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 206, 
+      "owners": [
+        "AZ_04", 
+        "AZ_05"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 185.2829225063324, 
+      "stage_y": 573.8334074020386, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 227, 
+      "owners": [
+        "AZ_03", 
+        "AZ_04"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 183.52333414554596, 
+      "stage_y": 584.5456218719482, 
+      "x_enforced": true
+    }, 
+    {
+      "instance": "Part-2-1", 
+      "node": 229, 
+      "owners": [
+        "AZ_02", 
+        "AZ_03"
+      ], 
+      "relative_y_enforced": true, 
+      "stage_x": 181.03686344623566, 
+      "stage_y": 595.1817808151245, 
+      "x_enforced": true
+    }
+  ], 
+  "original_model_preserved": true, 
+  "overshoot_release_groups": [], 
+  "overshoot_release_policy": "DISABLED_TRIAL_REJECT_AND_STEP_REDUCTION", 
+  "ownership_rule": "BOTH_ENDPOINTS_OF_EACH_ZERO_PRESSURE_AZ", 
+  "policy": "B69_ZERO_PRESSURE_FIXED_X_RELATIVE_Y_NO_Y_GROUND", 
+  "relative_y_pairs": [
+    {
+      "bottom": 227, 
+      "group": "AZ_03", 
+      "stage_height": 10.63615894317627, 
+      "top": 229
+    }, 
+    {
+      "bottom": 206, 
+      "group": "AZ_04", 
+      "stage_height": 10.712214469909668, 
+      "top": 227
+    }, 
+    {
+      "bottom": 143, 
+      "group": "AZ_05", 
+      "stage_height": 10.674062728881836, 
+      "top": 206
+    }, 
+    {
+      "bottom": 142, 
+      "group": "AZ_06", 
+      "stage_height": 10.623557090759277, 
+      "top": 143
+    }, 
+    {
+      "bottom": 205, 
+      "group": "AZ_07", 
+      "stage_height": 10.605215072631836, 
+      "top": 142
+    }, 
+    {
+      "bottom": 200, 
+      "group": "AZ_08", 
+      "stage_height": 10.608803749084473, 
+      "top": 205
+    }, 
+    {
+      "bottom": 133, 
+      "group": "AZ_09", 
+      "stage_height": 10.539772987365723, 
+      "top": 200
+    }, 
+    {
+      "bottom": 132, 
+      "group": "AZ_10", 
+      "stage_height": 11.49944019317627, 
+      "top": 133
+    }, 
+    {
+      "bottom": 199, 
+      "group": "AZ_11", 
+      "stage_height": 11.759934425354004, 
+      "top": 132
+    }, 
+    {
+      "bottom": 123, 
+      "group": "AZ_13", 
+      "stage_height": 11.402111530303955, 
+      "top": 191
+    }, 
+    {
+      "bottom": 122, 
+      "group": "AZ_14", 
+      "stage_height": 11.237717628479004, 
+      "top": 123
+    }, 
+    {
+      "bottom": 190, 
+      "group": "AZ_15", 
+      "stage_height": 7.37271785736084, 
+      "top": 122
+    }
+  ], 
+  "selected_groups": [
+    "AZ_03", 
+    "AZ_04", 
+    "AZ_05", 
+    "AZ_06", 
+    "AZ_07", 
+    "AZ_08", 
+    "AZ_09", 
+    "AZ_10", 
+    "AZ_11", 
+    "AZ_13", 
+    "AZ_14", 
+    "AZ_15"
+  ], 
+  "x_protected_nodes": [
+    122, 
+    123, 
+    132, 
+    133, 
+    142, 
+    143, 
+    190, 
+    191, 
+    199, 
+    200, 
+    205, 
+    206, 
+    227, 
+    229
+  ], 
+  "y_protected_nodes": [
+    122, 
+    123, 
+    132, 
+    133, 
+    142, 
+    143, 
+    190, 
+    191, 
+    199, 
+    200, 
+    205, 
+    206, 
+    227, 
+    229
+  ]
+}

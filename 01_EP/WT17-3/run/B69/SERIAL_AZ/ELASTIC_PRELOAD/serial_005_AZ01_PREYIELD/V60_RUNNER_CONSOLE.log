@@ -1,0 +1,307 @@
+
+=== V60 runner start 2026-11-30T04:30:14 ===
+V69 STRICT GEOMETRY LINEAGE CHECK: PASS
+  stage index       : 7
+  actual source     : D:\kcs_arabidosis\Final_261129\Distribution_R2\01_EP\WT17-3\run\B69\chain\continuation_states\Job-3new_AFTER_REMESH_S007.inp
+  source type       : PREVIOUS_STAGE_LAST_CONVERGED_REMESH
+  canonical alias   : D:\kcs_arabidosis\Final_261129\Distribution_R2\01_EP\WT17-3\run\B69\SERIAL_AZ\ELASTIC_PRELOAD\serial_005_AZ01_PREYIELD\Job-3new.inp
+  parent failed job : J3AZP_CASE_RB68_iter_003
+  selected ODB frame: step=Step-1, frame=17, time=1.0000000000000000e+00
+WARNING: nonzero placeholder pressures will be overwritten, not added: [('AZ_p_surface_01', 0.1145413702563), ('AZ_p_surface_02', 0.05120523574939), ('AZ_p_surface_03', 0.001197795217859), ('AZ_p_surface_04', 0.006016511142975), ('AZ_p_surface_05', 0.009997517844376), ('AZ_p_surface_06', 0.01381079559435), ('AZ_p_surface_07', 0.01505386687955), ('AZ_p_surface_08', 0.01718797281889), ('AZ_p_surface_09', 0.01856711085586), ('AZ_p_surface_10', 0.02578943251784), ('AZ_p_surface_11', 0.02383105926722), ('AZ_p_surface_12', 0.009640739827539), ('AZ_p_surface_14', 0.0008351587631781), ('AZ_p_surface_15', 0.001312015467271)]
+WARNING: original shell-section elsets not present after rebuild: [u'Set-81']
+IMMUTABLE L0 loaded from PREPARED_SOURCE_Job-3.inp
+  AZ_01: L0=9.0000041474809223e+00
+  AZ_02: L0=8.9868016639114696e+00
+  AZ_03: L0=8.9868025297919854e+00
+  AZ_04: L0=8.9868016639139565e+00
+  AZ_05: L0=8.9868316199388651e+00
+  AZ_06: L0=8.9868326184706344e+00
+  AZ_07: L0=8.9868006653788850e+00
+  AZ_08: L0=8.9868016638972428e+00
+  AZ_09: L0=8.9868316199640876e+00
+  AZ_10: L0=8.9868025297912304e+00
+  AZ_11: L0=8.9868016639138997e+00
+  AZ_12: L0=8.9868316199640859e+00
+  AZ_13: L0=8.9868016639138997e+00
+  AZ_14: L0=8.9868016639121677e+00
+  AZ_15: L0=6.2950526869763754e+00
+  PEDI_01: L0=2.1366239646027094e+02
+  PEDI_02: L0=4.1059998000000007e+01
+  TOP: L0=1.6339999400000002e+02
+
+V60 INITIAL GEOMETRY MEASUREMENT - EXACT ASSEMBLY ELSET TOTAL WIRE LENGTH
+  no Standard analysis and no ODB are used
+Job-3new CURRENT exact Assembly-Elset total wire lengths:
+  AZ_L_sur_01         : 9.771577714682e+00  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_02         : 1.125371139124e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_03         : 1.210354339460e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_04         : 1.212866652968e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_05         : 1.208851686661e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_06         : 1.207367891098e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_07         : 1.208597388750e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_08         : 1.214153545827e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_09         : 1.222029358327e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_10         : 1.237378914212e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_11         : 1.247934188548e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_12         : 1.282857117702e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_13         : 1.244337899623e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_14         : 1.293889570802e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  AZ_L_sur_15         : 8.454854523967e+00  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  PEDI_L_sur_01       : 2.327037781267e+02  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  PEDI_L_sur_02       : 4.738154579905e+01  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+  top_L_sur           : 1.698386110765e+02  [source=assembly-set:exact-elset-total-wire-length, instance=Part-2-1, ordering=assembly_elset_total_wire_length, components=1]
+Adaptive feedback iteration limit: 60 (base=60)
+SYNC AZ command next 0.903649..0.953649; local pressures separately audited
+
+V68 EMBEDDED-PBASE HISTORY + APPLIED INITIALIZATION
+  L0 reference       : immutable original Job-3 L0
+  Job-3new geometry  : stress-free remesh associated with remembered Pbase history
+  lambda base        : inherited accepted command only; Pbase-equivalent is diagnostic
+  V82 controller phase: SERIAL_PREYIELD_PRIORITY
+  active controls     : [u'AZ_01', u'AZ_03', u'AZ_04', u'AZ_05', u'AZ_06', u'AZ_07', u'AZ_13', u'PEDI_01', u'PEDI_02', u'TOP']
+  first job lambda    : phase-planned command lambdas; failed trials resume without another increment
+  first job pressure : nonnegative Papplied <= +1.00000000e-01 MPa at that sequential lambda
+  history identity   : Phistory = Pbase_memory + Papplied; Abaqus receives Papplied only
+  seed-equivalent lambda is diagnostic only and never changes control lambda
+  negative BC        : forbidden; Papplied=max(0,Ptarget_history-Pbase_memory)
+  later jobs         : phase-specific coupled/support progression; serial phases remesh after the configured accepted batch or target completion
+  target completion  : no positive pressure deficit and existing length tolerance; no unloading, relaxation, or consecutive-pass rule
+
+  lambda AZ_01   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.20947442e-01, used command=9.03649183e-01, seed-physical-equivalent=9.53649183e-01
+  lambda AZ_02   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.76427747e-01, used command=9.03649183e-01, seed-physical-equivalent=9.76427747e-01
+  lambda AZ_03   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.47226642e-01, used command=9.03649183e-01, seed-physical-equivalent=9.53649183e-01
+  lambda AZ_04   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.43536886e-01, used command=9.03649183e-01, seed-physical-equivalent=9.53649183e-01
+  lambda AZ_05   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.42223399e-01, used command=9.03649183e-01, seed-physical-equivalent=9.53649183e-01
+  lambda AZ_06   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.47641411e-01, used command=9.03649183e-01, seed-physical-equivalent=9.53649183e-01
+  lambda AZ_07   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.49789296e-01, used command=9.03649183e-01, seed-physical-equivalent=9.53649183e-01
+  lambda AZ_08   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.59256398e-01, used command=9.03649183e-01, seed-physical-equivalent=9.59256398e-01
+  lambda AZ_09   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.65959228e-01, used command=9.03649183e-01, seed-physical-equivalent=9.65959228e-01
+  lambda AZ_10   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.82115269e-01, used command=9.03649183e-01, seed-physical-equivalent=9.82115269e-01
+  lambda AZ_11   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.84301080e-01, used command=9.03649183e-01, seed-physical-equivalent=9.84301080e-01
+  lambda AZ_12   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.95142160e-01, used command=9.03649183e-01, seed-physical-equivalent=9.95142160e-01
+  lambda AZ_13   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.30870531e-01, used command=9.03649183e-01, seed-physical-equivalent=9.53649183e-01
+  lambda AZ_14   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=1.00684503e+00, used command=9.03649183e-01, seed-physical-equivalent=1.00684503e+00
+  lambda AZ_15   : handoff=9.03649183e-01, Pbase-equivalent diagnostic=9.85296164e-01, used command=9.03649183e-01, seed-physical-equivalent=9.85296164e-01
+  lambda PEDI_01 : handoff=1.00000000e+00, Pbase-equivalent diagnostic=0.00000000e+00, used command=1.00000000e+00, seed-physical-equivalent=0.00000000e+00
+  lambda PEDI_02 : handoff=1.00000000e+00, Pbase-equivalent diagnostic=0.00000000e+00, used command=1.00000000e+00, seed-physical-equivalent=0.00000000e+00
+  lambda TOP     : handoff=1.00000000e+00, Pbase-equivalent diagnostic=0.00000000e+00, used command=1.00000000e+00, seed-physical-equivalent=0.00000000e+00
+
+============================================================
+V82 PHASED SERIAL LOCAL-AZ PRESSURE ITERATION 1/60
+Initialization positive seed job? True
+Pressure representation: remembered embedded Pbase history + nonnegative Abaqus delta only
+History identity: Phistory = Pbase_memory + Papplied; actual *Dsload = Papplied
+Independent control lambdas currently used:
+  AZ_01   : 9.53649183e-01
+  AZ_02   : 9.03649183e-01
+  AZ_03   : 9.53649183e-01
+  AZ_04   : 9.53649183e-01
+  AZ_05   : 9.53649183e-01
+  AZ_06   : 9.53649183e-01
+  AZ_07   : 9.53649183e-01
+  AZ_08   : 9.03649183e-01
+  AZ_09   : 9.03649183e-01
+  AZ_10   : 9.03649183e-01
+  AZ_11   : 9.03649183e-01
+  AZ_12   : 9.03649183e-01
+  AZ_13   : 9.53649183e-01
+  AZ_14   : 9.03649183e-01
+  AZ_15   : 9.03649183e-01
+  PEDI_01 : 1.00000000e+00
+  PEDI_02 : 1.00000000e+00
+  TOP     : 1.00000000e+00
+Embedded Pbase history tied to the stage-start remesh geometry (not an Abaqus load):
+  AZ_01   : 8.92258283e-01 ~ 8.92258283e-01 MPa
+  AZ_02   : 6.16580732e-01 ~ 6.16580732e-01 MPa
+  AZ_03   : 4.80787969e-01 ~ 4.80787969e-01 MPa
+  AZ_04   : 4.75945114e-01 ~ 4.75945114e-01 MPa
+  AZ_05   : 4.80038779e-01 ~ 4.80038779e-01 MPa
+  AZ_06   : 4.84581477e-01 ~ 4.84581477e-01 MPa
+  AZ_07   : 4.84193916e-01 ~ 4.84193916e-01 MPa
+  AZ_08   : 4.82337495e-01 ~ 4.82337495e-01 MPa
+  AZ_09   : 4.76382036e-01 ~ 4.76382036e-01 MPa
+  AZ_10   : 4.66542929e-01 ~ 4.66542929e-01 MPa
+  AZ_11   : 4.55816529e-01 ~ 4.55816529e-01 MPa
+  AZ_12   : 4.24220607e-01 ~ 4.24220607e-01 MPa
+  AZ_13   : 4.34821942e-01 ~ 4.34821942e-01 MPa
+  AZ_14   : 4.18319540e-01 ~ 4.18319540e-01 MPa
+  AZ_15   : 5.04275846e-01 ~ 5.04275846e-01 MPa
+  PEDI_01 : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  PEDI_02 : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  TOP     : 0.00000000e+00 ~ 0.00000000e+00 MPa
+Actual Abaqus applied delta pressure in this job:
+  AZ_01   : 3.16830238e-02 ~ 3.16830238e-02 MPa
+  AZ_02   : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  AZ_03   : 3.25991717e-03 ~ 3.25991717e-03 MPa
+  AZ_04   : 5.10091146e-03 ~ 5.10091146e-03 MPa
+  AZ_05   : 5.82114537e-03 ~ 5.82114537e-03 MPa
+  AZ_06   : 3.07210593e-03 ~ 3.07210593e-03 MPa
+  AZ_07   : 1.96773503e-03 ~ 1.96773503e-03 MPa
+  AZ_08   : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  AZ_09   : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  AZ_10   : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  AZ_11   : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  AZ_12   : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  AZ_13   : 1.06402098e-02 ~ 1.06402098e-02 MPa
+  AZ_14   : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  AZ_15   : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  PEDI_01 : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  PEDI_02 : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  TOP     : 0.00000000e+00 ~ 0.00000000e+00 MPa
+Cumulative pressure-history value used for lambda bookkeeping: Pbase_memory + Papplied:
+  AZ_01   : 9.23941307e-01 ~ 9.23941307e-01 MPa
+  AZ_02   : 6.16580732e-01 ~ 6.16580732e-01 MPa
+  AZ_03   : 4.84047886e-01 ~ 4.84047886e-01 MPa
+  AZ_04   : 4.81046025e-01 ~ 4.81046025e-01 MPa
+  AZ_05   : 4.85859924e-01 ~ 4.85859924e-01 MPa
+  AZ_06   : 4.87653583e-01 ~ 4.87653583e-01 MPa
+  AZ_07   : 4.86161651e-01 ~ 4.86161651e-01 MPa
+  AZ_08   : 4.82337495e-01 ~ 4.82337495e-01 MPa
+  AZ_09   : 4.76382036e-01 ~ 4.76382036e-01 MPa
+  AZ_10   : 4.66542929e-01 ~ 4.66542929e-01 MPa
+  AZ_11   : 4.55816529e-01 ~ 4.55816529e-01 MPa
+  AZ_12   : 4.24220607e-01 ~ 4.24220607e-01 MPa
+  AZ_13   : 4.45462152e-01 ~ 4.45462152e-01 MPa
+  AZ_14   : 4.18319540e-01 ~ 4.18319540e-01 MPa
+  AZ_15   : 5.04275846e-01 ~ 5.04275846e-01 MPa
+  PEDI_01 : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  PEDI_02 : 0.00000000e+00 ~ 0.00000000e+00 MPa
+  TOP     : 0.00000000e+00 ~ 0.00000000e+00 MPa
+============================================================
+Post-yield solver maximum increments: 300
+Outer AZ fixed X / relative Y: groups=AZ_02,AZ_08,AZ_09,AZ_10,AZ_11,AZ_12,AZ_14,AZ_15 nodes=11; no OXH Y ground
+Controlled pressure path in this job:
+  normal Step RAMP: 0 -> nonnegative applied delta pressure at step end
+  AZ_p_surface_01           : final applied delta pressure=3.16830238e-02
+  AZ_p_surface_02           : final applied delta pressure=0.00000000e+00
+  AZ_p_surface_03           : final applied delta pressure=3.25991717e-03
+  AZ_p_surface_04           : final applied delta pressure=5.10091146e-03
+  AZ_p_surface_05           : final applied delta pressure=5.82114537e-03
+  AZ_p_surface_06           : final applied delta pressure=3.07210593e-03
+  AZ_p_surface_07           : final applied delta pressure=1.96773503e-03
+  AZ_p_surface_08           : final applied delta pressure=0.00000000e+00
+  AZ_p_surface_09           : final applied delta pressure=0.00000000e+00
+  AZ_p_surface_10           : final applied delta pressure=0.00000000e+00
+  AZ_p_surface_11           : final applied delta pressure=0.00000000e+00
+  AZ_p_surface_12           : final applied delta pressure=0.00000000e+00
+  AZ_p_surface_13           : final applied delta pressure=1.06402098e-02
+  AZ_p_surface_14           : final applied delta pressure=0.00000000e+00
+  AZ_p_surface_15           : final applied delta pressure=0.00000000e+00
+  PEDI_p_surface_01         : final applied delta pressure=0.00000000e+00
+  PEDI_p_surface_02         : final applied delta pressure=0.00000000e+00
+  top_surface_p             : final applied delta pressure=0.00000000e+00
+GUI INPUT SUBMISSION: D:\kcs_arabidosis\Final_261129\Distribution_R2\01_EP\WT17-3\run\B69\SERIAL_AZ\ELASTIC_PRELOAD\serial_005_AZ01_PREYIELD\rf\J3AZP_CASE_RB68_iter_001.inp SHA256=1146683caadcee49b3d15a88cf70e1278b846f6cAnalysis initiated from SIMULIA established products
+Abaqus JOB J3AZP_CASE_RB68_iter_001
+Abaqus 2023
+Abaqus License Manager checked out the following licenses:
+Abaqus/Standard checked out 6 tokens from Flexnet server 192.168.50.248.
+<10 out of 16 licenses remain available>.
+Begin Analysis Input File Processor
+11/30/2026 4:30:18 AM
+Run pre.exe
+11/30/2026 4:30:23 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+11/30/2026 4:30:23 AM
+Run standard.exe
+11/30/2026 4:30:33 AM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+11/30/2026 4:30:35 AM
+Run SMASimUtility.exe
+11/30/2026 4:30:35 AM
+End SIM Wrap-up
+Abaqus JOB J3AZP_CASE_RB68_iter_001 COMPLETED
+Analysis initiated from SIMULIA established products
+Abaqus JOB DIAG_J3AZP_CASE_RB68_iter_001_EP
+Abaqus 2023
+Abaqus License Manager checked out the following licenses:
+Abaqus/Standard checked out 6 tokens from Flexnet server 192.168.50.248.
+<10 out of 16 licenses remain available>.
+Begin Analysis Input File Processor
+11/30/2026 4:30:38 AM
+Run pre.exe
+11/30/2026 4:30:43 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+11/30/2026 4:30:43 AM
+Run standard.exe
+11/30/2026 4:30:53 AM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+11/30/2026 4:30:55 AM
+Run SMASimUtility.exe
+11/30/2026 4:30:55 AM
+End SIM Wrap-up
+Abaqus JOB DIAG_J3AZP_CASE_RB68_iter_001_EP COMPLETED
+d2f597b7124e6824fd33a4b5
+RUN: abaqus job=J3AZP_CASE_RB68_iter_001 input=J3AZP_CASE_RB68_iter_001.inp interactive cpus=2 mp_mode=threads
+RETURN CODE: 0
+RUN: abaqus job=DIAG_J3AZP_CASE_RB68_iter_001_EP input="DIAG_J3AZP_CASE_RB68_iter_001_EP.inp" interactive cpus=2 gpus=0 mp_mode=threads
+RETURN CODE: 0
+ Abaqus/Standard 2023                  DATE 30-Nov-2026 TIME 04:30:26
+ SUMMARY OF JOB INFORMATION:
+ STEP  INC ATT SEVERE EQUIL TOTAL  TOTAL      STEP       INC OF       DOF    IF
+               DISCON ITERS ITERS  TIME/    TIME/LPF    TIME/LPF    MONITOR RIKS
+               ITERS               FREQ
+   1     1   1     0     3     3  0.00100    0.00100    0.001000  
+   1     2   1     0     1     1  0.00200    0.00200    0.001000  
+   1     3   1     0     1     1  0.00350    0.00350    0.001500  
+   1     4   1     0     1     1  0.00575    0.00575    0.002250  
+   1     5   1     0     2     2  0.00913    0.00913    0.003375  
+   1     6   1     0     2     2  0.0142     0.0142     0.005063  
+   1     7   1     0     2     2  0.0218     0.0218     0.007594  
+   1     8   1     0     2     2  0.0332     0.0332     0.01139   
+   1     9   1     0     2     2  0.0503     0.0503     0.01709   
+   1    10   1     0     3     3  0.0759     0.0759     0.02563   
+   1    11   1     0     3     3  0.114      0.114      0.03844   
+   1    12   1     0     3     3  0.172      0.172      0.05767   
+   1    13   1     0     3     3  0.258      0.258      0.08650   
+   1    14   1     0     3     3  0.388      0.388      0.1297    
+   1    15   1     0     3     3  0.583      0.583      0.1946    
+   1    16   1     0     3     3  0.875      0.875      0.2919    
+   1    17   1     0     2     2  1.00       1.00       0.1252    
+                          
+ THE ANALYSIS HAS COMPLETED SUCCESSFULLY
+
+RUN: abaqus python V58_REMESH.py extract60 J3AZP_CASE_RB68_iter_001.odb measure_sets.txt V68_measures_iter_001.csv > V68_measure_iter_001.log 2>&1
+RETURN CODE: 0
+RUN: abaqus python V58_REMESH.py probe J3AZP_CASE_RB68_iter_001 J3AZP_CASE_RV82 ODB probe: phase=SERIAL_PREYIELD_PRIORITY overshoot=False selected_frame=17/17
+  AZ_02 plastic_started_after=True fraction=8.33333333e-01
+  AZ_03 plastic_started_after=True fraction=6.15384615e-01
+  AZ_04 plastic_started_after=True fraction=8.46153846e-01
+  AZ_05 plastic_started_after=True fraction=8.46153846e-01
+  AZ_06 plastic_started_after=True fraction=8.46153846e-01
+  AZ_07 plastic_started_after=True fraction=8.46153846e-01
+  AZ_08 plastic_started_after=True fraction=8.46153846e-01
+  AZ_09 plastic_started_after=True fraction=8.46153846e-01
+  AZ_10 plastic_started_after=True fraction=6.15384615e-01
+  AZ_11 plastic_started_after=True fraction=8.46153846e-01
+  AZ_12 plastic_started_after=True fraction=6.15384615e-01
+  AZ_13 plastic_started_after=True fraction=7.69230769e-01
+  AZ_14 plastic_started_after=True fraction=8.46153846e-01
+  AZ_15 plastic_started_after=True fraction=4.44444444e-01
+B68_iter_001.inp V60_STATE_J3AZP_CASE_RB68_iter_001.json V82_PROBE_J3AZP_CASE_RB68_iter_001.json V58_CONFIG.json
+RETURN CODE: 0
+First-job equivalent lambda diagnostic (NO CONTROL MERGE):
+  AZ_01   : control=9.53649183e-01, diagnostic-equivalent=9.65523474e-01
+  AZ_02   : control=9.03649183e-01, diagnostic-equivalent=9.76687009e-01
+  AZ_03   : control=9.53649183e-01, diagnostic-equivalent=9.98921553e-01
+  AZ_04   : control=9.53649183e-01, diagnostic-equivalent=9.98316244e-01
+  AZ_05   : control=9.53649183e-01, diagnostic-equivalent=9.99066881e-01
+  AZ_06   : control=9.53649183e-01, diagnostic-equivalent=9.96778035e-01
+  AZ_07   : control=9.53649183e-01, diagnostic-equivalent=1.00034066e+00
+  AZ_08   : control=9.03649183e-01, diagnostic-equivalent=9.58470167e-01
+  AZ_09   : control=9.03649183e-01, diagnostic-equivalent=9.65821933e-01
+  AZ_10   : control=9.03649183e-01, diagnostic-equivalent=9.82350783e-01
+  AZ_11   : control=9.03649183e-01, diagnostic-equivalent=9.84351608e-01
+  AZ_12   : control=9.03649183e-01, diagnostic-equivalent=9.95171990e-01
+  AZ_13   : control=9.53649183e-01, diagnostic-equivalent=1.02287364e+00
+  AZ_14   : control=9.03649183e-01, diagnostic-equivalent=1.00797862e+00
+  AZ_15   : control=9.03649183e-01, diagnostic-equivalent=9.86309338e-01
+  PEDI_01 : control=1.00000000e+00, diagnostic-equivalent=0.00000000e+00
+  PEDI_02 : control=1.00000000e+00, diagnostic-equivalent=0.00000000e+00
+  TOP     : control=1.00000000e+00, diagnostic-equivalent=0.00000000e+00
+V82 controlled remesh requested: INDIVIDUAL_AZ_TARGET_REACHED_REMESH
+  next phase: SERIAL_PREYIELD_PRIORITY
+  selected safe frame: 17

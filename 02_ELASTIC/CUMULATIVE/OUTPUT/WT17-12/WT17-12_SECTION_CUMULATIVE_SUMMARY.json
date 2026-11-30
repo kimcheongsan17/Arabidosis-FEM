@@ -1,0 +1,3947 @@
+{
+  "approximate_strain_semantics": "LE_ACC_APPROX sums saved LE components per reset segment in matching SAX1 material directions and saved section points; it is not exact finite-strain composition.", 
+  "case": "WT17-12", 
+  "fields_added": {
+    "ACPEEQ": "PEEQ disabled for pure linear elasticity; zero is not a diagnostic measurement", 
+    "ENGCUM": "Cumulative engineering strain from final boundary length Lfinal/L0-1", 
+    "LECURMAX": "Final current maximum absolute logarithmic-strain component", 
+    "LNCUM": "Cumulative true strain from final boundary length ln(Lfinal/L0)", 
+    "PAPP": "Pressure applied in the final accepted stage in MPa", 
+    "PBASE": "Retained remesh base-pressure memory in MPa; not material stress", 
+    "P_TOT": "Total physical pressure history PBASE+PAPP in MPa; not material stress", 
+    "SVM_CUR": "Final current von Mises stress; not summed across stress-free remeshes"
+  }, 
+  "output_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\CUMULATIVE\\OUTPUT\\WT17-12\\WT17-12_FINAL_CUMULATIVE.odb", 
+  "output_odb_sha256": "20e4352399a405e90db9c43b8a0f570303b6d49cd9d88bc350f403adedc048dc", 
+  "peeq_semantics": "PEEQ disabled for pure linear elasticity; zero is not a diagnostic measurement", 
+  "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+  "peeq_source_provenance": {}, 
+  "peeq_summary_semantics": "Prior is the median of element baseline maxima; final-stage values are pointwise cumulative-minus-baseline before element maximum. Neither regional summary is added to ACPEEQ.", 
+  "pressure_semantics": "PBASE/PAPP/P_TOT are retained pressure-loading memory, not material stress.", 
+  "rows": [
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.05467708680856043, 
+      "cumulative_true_strain": 0.053234641221891706, 
+      "element_count": 10, 
+      "final_boundary_length": 9.49209815553014, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 9.000004147480922, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_01", 
+      "retained_base_pressure_MPa": 1.0259842799457795, 
+      "total_physical_pressure_MPa": 1.0259842799457795
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.21452009345040834, 
+      "cumulative_true_strain": 0.1943490139509842, 
+      "element_count": 11, 
+      "final_boundary_length": 10.914651196674043, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.98680166391147, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_02", 
+      "retained_base_pressure_MPa": 0.6767635055624621, 
+      "total_physical_pressure_MPa": 0.6767635055624621
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.2779537718297094, 
+      "cumulative_true_strain": 0.24526018302388775, 
+      "element_count": 12, 
+      "final_boundary_length": 11.484718189636443, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.986802529791985, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_03", 
+      "retained_base_pressure_MPa": 0.5889567173546757, 
+      "total_physical_pressure_MPa": 0.5889567173546757
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.28429405973335187, 
+      "cumulative_true_strain": 0.2502091975309586, 
+      "element_count": 12, 
+      "final_boundary_length": 11.541695992966497, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.986801663913957, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_04", 
+      "retained_base_pressure_MPa": 0.5574364358401818, 
+      "total_physical_pressure_MPa": 0.5574364358401818
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.29227782462664, 
+      "cumulative_true_strain": 0.2564064167845401, 
+      "element_count": 12, 
+      "final_boundary_length": 11.6134832161005, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.986831619938865, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_05", 
+      "retained_base_pressure_MPa": 0.5482304467143995, 
+      "total_physical_pressure_MPa": 0.5482304467143995
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.29587193041030035, 
+      "cumulative_true_strain": 0.2591837739192966, 
+      "element_count": 12, 
+      "final_boundary_length": 11.645784133571796, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.986832618470634, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_06", 
+      "retained_base_pressure_MPa": 0.544125927109498, 
+      "total_physical_pressure_MPa": 0.544125927109498
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.2983266387103438, 
+      "cumulative_true_strain": 0.2610762343206486, 
+      "element_count": 12, 
+      "final_boundary_length": 11.667802700641248, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.986800665378885, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_07", 
+      "retained_base_pressure_MPa": 0.5410684457970301, 
+      "total_physical_pressure_MPa": 0.5410684457970301
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.30085449117636887, 
+      "cumulative_true_strain": 0.2630213494447648, 
+      "element_count": 12, 
+      "final_boundary_length": 11.690521305791993, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.986801663897243, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_08", 
+      "retained_base_pressure_MPa": 0.5377257188349788, 
+      "total_physical_pressure_MPa": 0.5377257188349788
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.3043555413883894, 
+      "cumulative_true_strain": 0.2657090807799436, 
+      "element_count": 12, 
+      "final_boundary_length": 11.722023623024555, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.986831619964088, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_09", 
+      "retained_base_pressure_MPa": 0.5331798753784581, 
+      "total_physical_pressure_MPa": 0.5331798753784581
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.30852834078788316, 
+      "cumulative_true_strain": 0.2689031017431045, 
+      "element_count": 12, 
+      "final_boundary_length": 11.75948580329607, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.98680252979123, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_10", 
+      "retained_base_pressure_MPa": 0.5277980524475072, 
+      "total_physical_pressure_MPa": 0.5277980524475072
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.31260039789187344, 
+      "cumulative_true_strain": 0.27201020619005667, 
+      "element_count": 12, 
+      "final_boundary_length": 11.796079439828734, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.9868016639139, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_11", 
+      "retained_base_pressure_MPa": 0.5225601872855524, 
+      "total_physical_pressure_MPa": 0.5225601872855524
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.31668450416233096, 
+      "cumulative_true_strain": 0.2751168376182162, 
+      "element_count": 12, 
+      "final_boundary_length": 11.83282193552277, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.986831619964086, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_12", 
+      "retained_base_pressure_MPa": 0.517521907770599, 
+      "total_physical_pressure_MPa": 0.517521907770599
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.3134638436852579, 
+      "cumulative_true_strain": 0.2726678030689367, 
+      "element_count": 12, 
+      "final_boundary_length": 11.803839055921422, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.9868016639139, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_13", 
+      "retained_base_pressure_MPa": 0.5212320943932109, 
+      "total_physical_pressure_MPa": 0.5212320943932109
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.31806407171370155, 
+      "cumulative_true_strain": 0.27616404773160397, 
+      "element_count": 12, 
+      "final_boundary_length": 11.84518039281954, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 8.986801663912168, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_14", 
+      "retained_base_pressure_MPa": 0.5386045162812407, 
+      "total_physical_pressure_MPa": 0.5386045162812407
+    }, 
+    {
+      "accumulated_peeq_max": 0.0, 
+      "accumulated_peeq_median": 0.0, 
+      "case": "WT17-12", 
+      "cumulative_engineering_strain": 0.2364085055042804, 
+      "cumulative_true_strain": 0.2122108105018229, 
+      "element_count": 8, 
+      "final_boundary_length": 7.783256684775165, 
+      "final_current_LE_abs_median_element_max": 0.0, 
+      "final_current_S_mises_max_MPa": 0.0, 
+      "final_current_S_mises_median_element_max_MPa": 0.0, 
+      "final_stage_applied_pressure_MPa": 0.0, 
+      "final_stage_peeq_median_element_max": 0.0, 
+      "immutable_L0": 6.295052686976375, 
+      "peeq_source_mode": "DISABLED_PURE_ELASTIC", 
+      "prior_cumulative_peeq": 0.0, 
+      "region": "AZ_15", 
+      "retained_base_pressure_MPa": 0.6445837536071519, 
+      "total_physical_pressure_MPa": 0.6445837536071519
+    }
+  ], 
+  "source_final_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_003\\rf\\J3AZP_CASE_RB68_iter_001.odb", 
+  "source_final_status": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\FINAL\\FINAL_STATUS.json", 
+  "source_handoff": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_003\\rf\\V48_HANDOFF.json", 
+  "source_measures": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_003\\rf\\V68_measures_iter_001.csv", 
+  "source_odb_sha256": "7fc140596f95ada4f7473298570d0ac1eee2f329c25552515316e8aa84542304", 
+  "source_odb_unchanged": true, 
+  "source_state": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_003\\rf\\SYNC_ACCEPTED_STATE.json", 
+  "strain_semantics": "LNCUM/ENGCUM use immutable L0 and final measured boundary length for each AZ region.", 
+  "stress_semantics": "Original S and SVM_CUR remain final-segment stress. S_ACC_APPROX sums one accepted endpoint per stress-reset segment; SVM_ACC_APPROX is Mises of that tensor sum, not a sum of Mises.", 
+  "summary_csv": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\CUMULATIVE\\OUTPUT\\WT17-12\\WT17-12_SECTION_CUMULATIVE_SUMMARY.csv", 
+  "verified_field_output_keys": [
+    "A", 
+    "ACPEEQ", 
+    "AR", 
+    "ENGCUM", 
+    "ENGCUM_ALL", 
+    "LE", 
+    "LE11_ACC_APPROX", 
+    "LE22_ACC_APPROX", 
+    "LECURMAX", 
+    "LE_ACC_APPROX", 
+    "LNCUM", 
+    "LNCUM_ALL", 
+    "LNHOOP_ALL", 
+    "ORIG_ELEM", 
+    "PAPP", 
+    "PBASE", 
+    "PEEQ_HSUM", 
+    "P_TOT", 
+    "RF", 
+    "RM", 
+    "S", 
+    "SVM_ACC_APPROX", 
+    "SVM_CUR", 
+    "SVM_PATHMAX", 
+    "SVM_PRE_RESET", 
+    "S_ACC_APPROX", 
+    "U", 
+    "UCUM", 
+    "UR", 
+    "V", 
+    "VR"
+  ], 
+  "whole_structure_history": {
+    "UCUM_nodes": 1336, 
+    "approximate_sum": {
+      "basis": "Corotating SAX1 material 1=meridional, 2=hoop. No fixed-global-axis stress summation.", 
+      "element_count": 1500, 
+      "fields": {
+        "LE11_ACC_APPROX": "Approximate cumulative meridional logarithmic strain; dimensionless, signed", 
+        "LE22_ACC_APPROX": "Approximate cumulative hoop logarithmic strain; dimensionless, signed", 
+        "LE_ACC_APPROX": "Approximate reset-segment logarithmic strain component sum; not exact finite-strain composition", 
+        "SVM_ACC_APPROX": "Mises calculated from the summed stress tensor at each saved section point", 
+        "S_ACC_APPROX": "Approximate reset-segment stress sum in corotating SAX1 material directions"
+      }, 
+      "limitations": "Approximate tensor-component sum, not continuous-analysis equilibrium stress or exact finite-strain composition. Only saved section points; no invented internal ply values.", 
+      "method": "One accepted endpoint per RESET_ONLY segment plus final endpoint. Same layer and relative section location. Parent IP values copied to children.", 
+      "points_per_field": 3000, 
+      "segment_count": 5, 
+      "selected_endpoints": [
+        {
+          "frame": 40, 
+          "initial_tensor_max": {
+            "LE": 1.1102230246251565e-16, 
+            "S": 0.0
+          }, 
+          "odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\A31\\v31b_openL_noblend_PEDI2_groupLambda\\J3AZP_iter_004.odb", 
+          "step": "Step-1", 
+          "time": 0.7884461283683777
+        }, 
+        {
+          "frame": 39, 
+          "initial_tensor_max": {
+            "LE": 1.1102230246251565e-16, 
+            "S": 0.0
+          }, 
+          "odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_000\\rf\\J3AZP_CASE_RB68_iter_006.odb", 
+          "step": "Step-1", 
+          "time": 0.8837721943855286
+        }, 
+        {
+          "frame": 22, 
+          "initial_tensor_max": {
+            "LE": 1.1102230246251565e-16, 
+            "S": 0.0
+          }, 
+          "odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_001\\rf\\J3AZP_CASE_RB68_iter_010.odb", 
+          "step": "Step-1", 
+          "time": 1.0
+        }, 
+        {
+          "frame": 17, 
+          "initial_tensor_max": {
+            "LE": 1.1102230246251565e-16, 
+            "S": 0.0
+          }, 
+          "odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_002\\rf\\J3AZP_CASE_RB68_iter_001.odb", 
+          "step": "Step-1", 
+          "time": 1.0
+        }, 
+        {
+          "frame": 17, 
+          "initial_tensor_max": {
+            "LE": 1.1102230246251565e-16, 
+            "S": 0.0
+          }, 
+          "odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_003\\rf\\J3AZP_CASE_RB68_iter_001.odb", 
+          "step": "Step-1", 
+          "time": 1.0
+        }
+      ], 
+      "verified_samples": [
+        {
+          "LE_contributions": [
+            [
+              0.17691566050052643, 
+              0.02512630634009838, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.20471793413162231, 
+              0.032934535294771194, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1814298927783966, 
+              0.03350478783249855, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.0023223580792546272, 
+              0.0002815390471369028, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -1.1102230246251565e-16, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.5607411293312906, 
+            0.09184716851450503, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              3.875324249267578, 
+              2.2878873348236084, 
+              0.0, 
+              0.0
+            ], 
+            [
+              4.509627342224121, 
+              2.7194712162017822, 
+              0.0, 
+              0.0
+            ], 
+            [
+              3.9437415599823, 
+              2.450383424758911, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.04515308514237404, 
+              -0.01777595840394497, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            12.283540066331625, 
+            7.439966017380357, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            462, 
+            462, 
+            462, 
+            462, 
+            462
+          ], 
+          "final_element": 462, 
+          "layer": 0, 
+          "section": "Section-ASSEMBLY_PART-2-1_SET-74", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.17020978033542633, 
+              0.025403829291462898, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1990155428647995, 
+              0.03314455598592758, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.20020176470279694, 
+              0.033726561814546585, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.005191602278500795, 
+              0.00029053573962301016, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -1.1102230246251565e-16, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.5746186901815235, 
+            0.09256548283156008, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              3.700453758239746, 
+              2.2064502239227295, 
+              0.0, 
+              0.0
+            ], 
+            [
+              4.374213695526123, 
+              2.6565139293670654, 
+              0.0, 
+              0.0
+            ], 
+            [
+              4.503226280212402, 
+              2.7293713092803955, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.10960064083337784, 
+              0.05821098014712334, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            12.68749437481165, 
+            7.650546442717314, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            462, 
+            462, 
+            462, 
+            462, 
+            462
+          ], 
+          "final_element": 462, 
+          "layer": 0, 
+          "section": "Section-ASSEMBLY_PART-2-1_SET-74", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.028864560648798943, 
+              -0.002457006834447384, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.05525843799114227, 
+              -0.004177743103355169, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.09603223949670792, 
+              -0.007827017456293106, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0067321788519620895, 
+              -0.0006670472212135792, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.18688741698861122, 
+            -0.015128814615309238, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              0.5629509091377258, 
+              0.23655514419078827, 
+              0.0, 
+              0.0
+            ], 
+            [
+              1.084211826324463, 
+              0.46417301893234253, 
+              0.0, 
+              0.0
+            ], 
+            [
+              1.8775207996368408, 
+              0.7946151494979858, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1304122358560562, 
+              0.05327829346060753, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            3.6550957709550858, 
+            1.5486216060817242, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            1, 
+            1, 
+            1, 
+            1, 
+            1
+          ], 
+          "final_element": 1, 
+          "layer": 0, 
+          "section": "Section-ASSEMBLY_PART-2-1_SET-79", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.027814166620373726, 
+              -0.0026200071442872286, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.05246921628713608, 
+              -0.0044939592480659485, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.09583093225955963, 
+              -0.008382005617022514, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.006823349744081497, 
+              -0.0007071103900671005, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.18293766491115093, 
+            -0.016203082399442792, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              0.5409842133522034, 
+              0.22578096389770508, 
+              0.0, 
+              0.0
+            ], 
+            [
+              1.0237905979156494, 
+              0.43451064825057983, 
+              0.0, 
+              0.0
+            ], 
+            [
+              1.869125485420227, 
+              0.7903270721435547, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.13201220333576202, 
+              0.054037731140851974, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            3.565912500023842, 
+            1.5046564154326916, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            1, 
+            1, 
+            1, 
+            1, 
+            1
+          ], 
+          "final_element": 1, 
+          "layer": 0, 
+          "section": "Section-ASSEMBLY_PART-2-1_SET-79", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.0010702760191634297, 
+              -0.008005653508007526, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.00762806786224246, 
+              -0.018481004983186722, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.029179904609918594, 
+              -0.04061169549822807, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.002872385550290346, 
+              -0.003416224382817745, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.03861008200328797, 
+            -0.07051457837224007, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -0.1022682636976242, 
+              -0.17387357354164124, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.034724220633506775, 
+              -0.3027384281158447, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.16145597398281097, 
+              -0.5488408803939819, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.02229892648756504, 
+              -0.041896503418684006, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            0.04676241613924503, 
+            -1.067349385470152, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            60, 
+            60, 
+            60, 
+            60, 
+            60
+          ], 
+          "final_element": 60, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_SET-82", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.01730758510529995, 
+              -0.007979349233210087, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.032261528074741364, 
+              -0.01842946745455265, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.06814759224653244, 
+              -0.04049542918801308, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.005513233132660389, 
+              -0.003406648291274905, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.12322993855923414, 
+            -0.07031089416705072, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              1.0933350324630737, 
+              0.04434715956449509, 
+              0.0, 
+              0.0
+            ], 
+            [
+              1.9148222208023071, 
+              -0.1965879648923874, 
+              0.0, 
+              0.0
+            ], 
+            [
+              4.049720764160156, 
+              -0.5089395642280579, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.31964126229286194, 
+              -0.053123705089092255, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            7.377519279718399, 
+            -0.7143040746450424, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            60, 
+            60, 
+            60, 
+            60, 
+            60
+          ], 
+          "final_element": 60, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_SET-82", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.003077580826357007, 
+              -0.001684670802205801, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.004148995038121939, 
+              -0.004232469946146011, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.009399519301950932, 
+              -0.011471140198409557, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.0006355025107041001, 
+              -0.0008990773349069059, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            -0.017261597677133977, 
+            -0.018287358281668276, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -0.30768072605133057, 
+              -0.2518438398838043, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.4906458258628845, 
+              -0.494364857673645, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -1.1843982934951782, 
+              -1.2686229944229126, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.0849623829126358, 
+              -0.095576211810112, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            -2.067687228322029, 
+            -2.110407903790474, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            34, 
+            34, 
+            34, 
+            34, 
+            34
+          ], 
+          "final_element": 34, 
+          "layer": 0, 
+          "section": "Section-ASSEMBLY_PART-2-1_SET-83", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.0007982655079104006, 
+              -0.0016872104024514556, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.0016187690198421478, 
+              -0.004232699517160654, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.006723000667989254, 
+              -0.011471395380795002, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.0006343225250020623, 
+              -0.0008992679649963975, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            -0.008177826704923064, 
+            -0.01829057326540351, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -0.002448091981932521, 
+              -0.10243216156959534, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.29214900732040405, 
+              -0.39711475372314453, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.9760887622833252, 
+              -1.1665676832199097, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.0848768800497055, 
+              -0.09554574638605118, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            -1.3555627416353673, 
+            -1.7616603448987007, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            34, 
+            34, 
+            34, 
+            34, 
+            34
+          ], 
+          "final_element": 34, 
+          "layer": 0, 
+          "section": "Section-ASSEMBLY_PART-2-1_SET-83", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.0025092207361012697, 
+              0.012438624165952206, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0004929992137476802, 
+              0.020483558997511864, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.07221022993326187, 
+              0.02748032845556736, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.011519660241901875, 
+              0.0019526814576238394, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.08171366865281016, 
+            0.06235519307665527, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              0.07263713330030441, 
+              0.227510467171669, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.21121977269649506, 
+              0.41956809163093567, 
+              0.0, 
+              0.0
+            ], 
+            [
+              1.6964657306671143, 
+              1.2549723386764526, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.2500527501106262, 
+              0.15278540551662445, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            2.23037538677454, 
+            2.0548363029956818, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            836, 
+            836, 
+            836, 
+            836, 
+            836
+          ], 
+          "final_element": 836, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_01", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.0025095599703490734, 
+              0.012357018887996674, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.002054406562820077, 
+              0.020352426916360855, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.06067908927798271, 
+              0.027261819690465927, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.01106491219252348, 
+              0.0019568228162825108, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.06718003493733704, 
+            0.06192808831110597, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              0.28855329751968384, 
+              0.9038571119308472, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.6540290117263794, 
+              1.5761802196502686, 
+              0.0, 
+              0.0
+            ], 
+            [
+              6.18867301940918, 
+              4.715770244598389, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.989422082901001, 
+              0.6050340533256531, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            8.120677411556244, 
+            7.8008416295051575, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            836, 
+            836, 
+            836, 
+            836, 
+            836
+          ], 
+          "final_element": 836, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_01", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.2550617456436157, 
+              0.023405052721500397, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.2618212103843689, 
+              0.03480243682861328, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.18717271089553833, 
+              0.04119233787059784, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.005521407816559076, 
+              0.002674379851669073, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.6985342591069639, 
+            0.10207420727238059, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              6.100114822387695, 
+              3.347836494445801, 
+              0.0, 
+              0.0
+            ], 
+            [
+              6.361095905303955, 
+              3.652190685272217, 
+              0.0, 
+              0.0
+            ], 
+            [
+              4.621959686279297, 
+              2.8998794555664062, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.08216173946857452, 
+              0.0010514067253097892, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            17.001008674502373, 
+            9.900958042009734, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            976, 
+            976, 
+            976, 
+            976, 
+            976
+          ], 
+          "final_element": 976, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_02", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.10732109844684601, 
+              0.022659776732325554, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.06722776591777802, 
+              0.03396669402718544, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.07668846100568771, 
+              0.04064248129725456, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.01760011538863182, 
+              0.002702757716178894, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            -0.08026028797030449, 
+            0.09997170977294445, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -7.808746814727783, 
+              -2.418677568435669, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -4.615246772766113, 
+              -0.15865732729434967, 
+              0.0, 
+              0.0
+            ], 
+            [
+              6.484173774719238, 
+              5.686841011047363, 
+              0.0, 
+              0.0
+            ], 
+            [
+              1.5280230045318604, 
+              0.9153034687042236, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            -4.411796808242798, 
+            4.024809584021568, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            976, 
+            976, 
+            976, 
+            976, 
+            976
+          ], 
+          "final_element": 976, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_02", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.17873737215995789, 
+              0.03680719807744026, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.10921179503202438, 
+              0.048072416335344315, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1183277890086174, 
+              0.04922892525792122, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.022034909576177597, 
+              0.0008902285480871797, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.3842420466244221, 
+            0.13499876821879297, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              4.382065773010254, 
+              2.713193655014038, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.8164491653442383, 
+              2.1205804347991943, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.854419469833374, 
+              2.157377004623413, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.437883585691452, 
+              -0.20084695518016815, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            9.615050822496414, 
+            6.790304139256477, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            987, 
+            987, 
+            987, 
+            987, 
+            987
+          ], 
+          "final_element": 987, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_03", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.04493291676044464, 
+              0.03613847494125366, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.05256013944745064, 
+              0.04726811498403549, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.143819198012352, 
+              0.04866565391421318, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.027893459424376488, 
+              0.001070721191354096, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.17933988012373447, 
+            0.13314296503085643, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -2.6774911880493164, 
+              0.9256201982498169, 
+              0.0, 
+              0.0
+            ], 
+            [
+              5.748800277709961, 
+              5.738358020782471, 
+              0.0, 
+              0.0
+            ], 
+            [
+              13.770803451538086, 
+              9.753947257995605, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.3419930934906006, 
+              1.2136836051940918, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            19.18410563468933, 
+            17.631609082221985, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            987, 
+            987, 
+            987, 
+            987, 
+            987
+          ], 
+          "final_element": 987, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_03", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.16664814949035645, 
+              0.041211288422346115, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.10550500452518463, 
+              0.055846232920885086, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.12185396254062653, 
+              0.05637988820672035, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.022081825882196426, 
+              0.00017726674559526145, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.3719252906739712, 
+            0.15361467629554681, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              4.145153522491455, 
+              2.665123462677002, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.8123679161071777, 
+              2.2384121417999268, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.9628331661224365, 
+              2.320570230484009, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.44204947352409363, 
+              -0.21380393207073212, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            9.478305131196976, 
+            7.010301902890205, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            961, 
+            961, 
+            961, 
+            961, 
+            961
+          ], 
+          "final_element": 961, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_04", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.03522154316306114, 
+              0.04057722166180611, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.06165419518947601, 
+              0.05515194311738014, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.15614961087703705, 
+              0.05580105632543564, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.01194680668413639, 
+              7.625195576110855e-05, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.1945290695875883, 
+            0.151606473060383, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -1.7650285959243774, 
+              1.6463367938995361, 
+              0.0, 
+              0.0
+            ], 
+            [
+              6.795900344848633, 
+              6.738293647766113, 
+              0.0, 
+              0.0
+            ], 
+            [
+              15.200517654418945, 
+              10.895817756652832, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.969441294670105, 
+              0.47949257493019104, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            21.200830698013306, 
+            19.759940773248672, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            961, 
+            961, 
+            961, 
+            961, 
+            961
+          ], 
+          "final_element": 961, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_04", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.1603439301252365, 
+              0.042720746248960495, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.10481695085763931, 
+              0.06030121073126793, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.12456571310758591, 
+              0.061646901071071625, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.002598549472168088, 
+              2.179118018830195e-05, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.38712804461829364, 
+            0.16469064923148835, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              4.014397144317627, 
+              2.6243906021118164, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.8422563076019287, 
+              2.3217883110046387, 
+              0.0, 
+              0.0
+            ], 
+            [
+              3.0568268299102783, 
+              2.4478321075439453, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.05248623713850975, 
+              -0.025374097749590874, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            9.860994044691324, 
+            7.3686369229108095, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            818, 
+            818, 
+            818, 
+            818, 
+            818
+          ], 
+          "final_element": 818, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_05", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.03072437457740307, 
+              0.0420948825776577, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0636623352766037, 
+              0.059653375297784805, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.15974083542823792, 
+              0.06106586009263992, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0014572384534403682, 
+              1.2481603334890679e-05, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.1941360345808789, 
+            0.16282659957141732, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -1.357350468635559, 
+              1.939547061920166, 
+              0.0, 
+              0.0
+            ], 
+            [
+              7.1345295906066895, 
+              7.181973934173584, 
+              0.0, 
+              0.0
+            ], 
+            [
+              15.756056785583496, 
+              11.49311637878418, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1178446114063263, 
+              0.05848434194922447, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            21.651080518960953, 
+            20.673121716827154, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            818, 
+            818, 
+            818, 
+            818, 
+            818
+          ], 
+          "final_element": 818, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_05", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.16203159093856812, 
+              0.0431714728474617, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.10546453297138214, 
+              0.06262347102165222, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.12657424807548523, 
+              0.06514435261487961, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.00018194307631347328, 
+              -3.868309249810409e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.39425231506174896, 
+            0.17093542817474372, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              4.058382511138916, 
+              2.6528923511505127, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.882265567779541, 
+              2.377228260040283, 
+              0.0, 
+              0.0
+            ], 
+            [
+              3.133829355239868, 
+              2.5395126342773438, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.003651818260550499, 
+              0.0017288513481616974, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            10.078129252418876, 
+            7.571362096816301, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            499, 
+            499, 
+            499, 
+            499, 
+            499
+          ], 
+          "final_element": 499, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_06", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.03129034861922264, 
+              0.04255363717675209, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0636909082531929, 
+              0.061993394047021866, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1608704775571823, 
+              0.0645652711391449, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -6.827696051914245e-05, 
+              -2.461644271534169e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.19320276023063343, 
+            0.16910984071864732, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -1.387779712677002, 
+              1.9529626369476318, 
+              0.0, 
+              0.0
+            ], 
+            [
+              7.216225624084473, 
+              7.366360664367676, 
+              0.0, 
+              0.0
+            ], 
+            [
+              15.980331420898438, 
+              11.818981170654297, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.005558758042752743, 
+              -0.0028725676238536835, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            21.803218574263155, 
+            21.13543190434575, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            499, 
+            499, 
+            499, 
+            499, 
+            499
+          ], 
+          "final_element": 499, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_06", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.1626080721616745, 
+              0.04322090372443199, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.10505348443984985, 
+              0.06364363431930542, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.12738381326198578, 
+              0.06707121431827545, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0005276735173538327, 
+              -6.7943597059638705e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.39557304338086396, 
+            0.1739289580023069, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              4.072292804718018, 
+              2.6604692935943604, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.8836607933044434, 
+              2.3936638832092285, 
+              0.0, 
+              0.0
+            ], 
+            [
+              3.167841672897339, 
+              2.585907220840454, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.01064643356949091, 
+              0.005109985359013081, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            10.13444170448929, 
+            7.645150383003056, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            809, 
+            809, 
+            809, 
+            809, 
+            809
+          ], 
+          "final_element": 809, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_07", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.03091397136449814, 
+              0.042608290910720825, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.06429213285446167, 
+              0.06302529573440552, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1612287014722824, 
+              0.0664994865655899, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.00026316021103411913, 
+              -4.633273874787847e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.19434370275121182, 
+            0.17212843993684146, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -1.3602393865585327, 
+              1.9698363542556763, 
+              0.0, 
+              0.0
+            ], 
+            [
+              7.305759429931641, 
+              7.473850727081299, 
+              0.0, 
+              0.0
+            ], 
+            [
+              16.092205047607422, 
+              11.993144035339355, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.021329892799258232, 
+              -0.010730274952948093, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            22.01639519818127, 
+            21.426100841723382, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            809, 
+            809, 
+            809, 
+            809, 
+            809
+          ], 
+          "final_element": 809, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_07", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.16117610037326813, 
+              0.04311292618513107, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.10693614929914474, 
+              0.06376266479492188, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.12631267309188843, 
+              0.0676032081246376, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0004980219528079033, 
+              -6.187936378410086e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.3949229447171092, 
+            0.17447261116831214, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              4.035813331604004, 
+              2.640939712524414, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.926117420196533, 
+              2.4162909984588623, 
+              0.0, 
+              0.0
+            ], 
+            [
+              3.1521339416503906, 
+              2.5864107608795166, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.010050974786281586, 
+              0.004827696364372969, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            10.12411566823721, 
+            7.648469168227166, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            948, 
+            948, 
+            948, 
+            948, 
+            948
+          ], 
+          "final_element": 948, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_08", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.029050137847661972, 
+              0.042502615600824356, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.06429615616798401, 
+              0.06315943598747253, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1621408611536026, 
+              0.06703970581293106, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.0002513873332645744, 
+              -4.433103640621994e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.19713549214066006, 
+            0.17269732429758733, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -1.2143436670303345, 
+              2.034759044647217, 
+              0.0, 
+              0.0
+            ], 
+            [
+              7.302982330322266, 
+              7.48081636428833, 
+              0.0, 
+              0.0
+            ], 
+            [
+              16.187063217163086, 
+              12.072985649108887, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.020380472764372826, 
+              -0.010253138840198517, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            22.255321407690644, 
+            21.578307919204235, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            948, 
+            948, 
+            948, 
+            948, 
+            948
+          ], 
+          "final_element": 948, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_08", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.1641024798154831, 
+              0.042891133576631546, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1058780625462532, 
+              0.06325916945934296, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.12567588686943054, 
+              0.06686896085739136, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0004262321745045483, 
+              -5.210293238633312e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -1.1102230246251565e-16, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.3960826614056713, 
+            0.17301405360012723, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              4.1020283699035645, 
+              2.669938087463379, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.8941330909729004, 
+              2.392843246459961, 
+              0.0, 
+              0.0
+            ], 
+            [
+              3.124549627304077, 
+              2.5615432262420654, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.008602340705692768, 
+              0.00413321889936924, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            10.129313428886235, 
+            7.6284577790647745, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            790, 
+            790, 
+            790, 
+            790, 
+            790
+          ], 
+          "final_element": 790, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_09", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.0295064989477396, 
+              0.042286891490221024, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.06637416034936905, 
+              0.06266281008720398, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1627451330423355, 
+              0.06631745398044586, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.0002164617326343432, 
+              -3.894019300787477e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -1.1102230246251565e-16, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.1993963327113305, 
+            0.17126326153857008, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -1.2686673402786255, 
+              1.994927167892456, 
+              0.0, 
+              0.0
+            ], 
+            [
+              7.4677205085754395, 
+              7.530921936035156, 
+              0.0, 
+              0.0
+            ], 
+            [
+              16.238094329833984, 
+              12.05351448059082, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.017551572993397713, 
+              -0.008834696374833584, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            22.4195959251374, 
+            21.5705288881436, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            790, 
+            790, 
+            790, 
+            790, 
+            790
+          ], 
+          "final_element": 790, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_09", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.1620347946882248, 
+              0.042626626789569855, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.10757091641426086, 
+              0.062143102288246155, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.12818114459514618, 
+              0.06496979296207428, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.00033140822779387236, 
+              -4.244532647135202e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.3981182639254257, 
+            0.16973527750724315, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              4.050249099731445, 
+              2.6404924392700195, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.9168033599853516, 
+              2.3866941928863525, 
+              0.0, 
+              0.0
+            ], 
+            [
+              3.1629951000213623, 
+              2.5510082244873047, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.006687086075544357, 
+              0.003209961811080575, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            10.136734645813704, 
+            7.581404818454757, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            481, 
+            481, 
+            481, 
+            481, 
+            481
+          ], 
+          "final_element": 481, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_10", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.026771945878863335, 
+              0.042026180773973465, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.06761838495731354, 
+              0.06156383454799652, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1626160591840744, 
+              0.06442993134260178, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.00016560149379074574, 
+              -3.3111048196587944e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.20329689676873386, 
+            0.1680166355597521, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -1.0668559074401855, 
+              2.077697992324829, 
+              0.0, 
+              0.0
+            ], 
+            [
+              7.528231143951416, 
+              7.492910385131836, 
+              0.0, 
+              0.0
+            ], 
+            [
+              16.123685836791992, 
+              11.881271362304688, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.013442523777484894, 
+              -0.006786476820707321, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            22.571618549525738, 
+            21.445093262940645, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            481, 
+            481, 
+            481, 
+            481, 
+            481
+          ], 
+          "final_element": 481, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_10", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.1607642024755478, 
+              0.0422380305826664, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.10671111196279526, 
+              0.06037748232483864, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1277408003807068, 
+              0.06203864514827728, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.000193718311493285, 
+              -4.2354176912340336e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.3954098331305431, 
+            0.16464992263809108, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              4.014212131500244, 
+              2.6168453693389893, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.8747200965881348, 
+              2.3387973308563232, 
+              0.0, 
+              0.0
+            ], 
+            [
+              3.1197705268859863, 
+              2.484524965286255, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.003887489438056946, 
+              0.0018385830335319042, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            10.012590244412422, 
+            7.442006248515099, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            781, 
+            781, 
+            781, 
+            781, 
+            781
+          ], 
+          "final_element": 781, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_11", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.024528108537197113, 
+              0.04164259135723114, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.07012246549129486, 
+              0.059817418456077576, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.16315683722496033, 
+              0.061513304710388184, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -7.056078175082803e-05, 
+              -3.428014451856143e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.20868063339730725, 
+            0.16296988650924504, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -0.9020670652389526, 
+              2.1347496509552, 
+              0.0, 
+              0.0
+            ], 
+            [
+              7.684009075164795, 
+              7.461618423461914, 
+              0.0, 
+              0.0
+            ], 
+            [
+              16.073034286499023, 
+              11.676799774169922, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.005779627710580826, 
+              -0.0030399698298424482, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            22.849196668714285, 
+            21.270127878757194, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            781, 
+            781, 
+            781, 
+            781, 
+            781
+          ], 
+          "final_element": 781, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_11", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.16423365473747253, 
+              0.04155507683753967, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0794825404882431, 
+              0.057843226939439774, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.12793631851673126, 
+              0.058014869689941406, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.00024328599101863801, 
+              -1.0572878636594396e-05, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.37140922775142826, 
+            0.15740260058828426, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              4.09182596206665, 
+              2.6443002223968506, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.27311110496521, 
+              2.004997730255127, 
+              0.0, 
+              0.0
+            ], 
+            [
+              3.105217456817627, 
+              2.4151766300201416, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.005069863051176071, 
+              -0.002648223889991641, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            9.465084660798311, 
+            7.0618263587821275, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            931, 
+            931, 
+            931, 
+            931, 
+            931
+          ], 
+          "final_element": 931, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_12", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.025437740609049797, 
+              0.04097677022218704, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0840313509106636, 
+              0.0573260523378849, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.16419066488742828, 
+              0.05749095231294632, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0003300054231658578, 
+              -8.91672789293807e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.22311428061220795, 
+            0.15578485814512533, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -1.0236108303070068, 
+              2.0342602729797363, 
+              0.0, 
+              0.0
+            ], 
+            [
+              8.770195007324219, 
+              7.839764595031738, 
+              0.0, 
+              0.0
+            ], 
+            [
+              15.912480354309082, 
+              11.35047721862793, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.026394009590148926, 
+              0.012385969050228596, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            23.685458540916443, 
+            21.236888055689633, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            931, 
+            931, 
+            931, 
+            931, 
+            931
+          ], 
+          "final_element": 931, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_12", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.1471392661333084, 
+              0.04031340777873993, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.07977540045976639, 
+              0.05403244122862816, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.12346180528402328, 
+              0.05316215753555298, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.0023522484116256237, 
+              -5.700334077118896e-05, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.34802422346547246, 
+            0.14745100320214988, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              3.6715993881225586, 
+              2.419370174407959, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.227678060531616, 
+              1.9238767623901367, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.955136775970459, 
+              2.266636848449707, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.04847022891044617, 
+              -0.024634050205349922, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            8.805943995714188, 
+            6.585249735042453, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            751, 
+            751, 
+            751, 
+            751, 
+            751
+          ], 
+          "final_element": 751, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_13", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.015907710418105125, 
+              0.0397508405148983, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.08245792984962463, 
+              0.05356309935450554, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.1631947010755539, 
+              0.05264826491475105, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0027405729051679373, 
+              -5.162351226317696e-05, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.23248549341224134, 
+            0.14591058127189172, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -0.2536625862121582, 
+              2.3353376388549805, 
+              0.0, 
+              0.0
+            ], 
+            [
+              8.546441078186035, 
+              7.4981842041015625, 
+              0.0, 
+              0.0
+            ], 
+            [
+              15.686885833740234, 
+              10.941637992858887, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.22021062672138214, 
+              0.10473322868347168, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            24.199874952435493, 
+            20.8798930644989, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            751, 
+            751, 
+            751, 
+            751, 
+            751
+          ], 
+          "final_element": 751, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_13", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.15282456576824188, 
+              0.03727499395608902, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.06742601096630096, 
+              0.0487554594874382, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.12062286585569382, 
+              0.047463346272706985, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.002565930364653468, 
+              -0.000303660926874727, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.3383075122255832, 
+            0.13319013878935948, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              3.774759531021118, 
+              2.423016309738159, 
+              0.0, 
+              0.0
+            ], 
+            [
+              1.9120782613754272, 
+              1.6878231763839722, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.849761962890625, 
+              2.126913070678711, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.06017522141337395, 
+              -0.03430556133389473, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            8.476424533873796, 
+            6.2034469954669476, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            463, 
+            463, 
+            463, 
+            463, 
+            463
+          ], 
+          "final_element": 463, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_14", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              -0.02404945157468319, 
+              0.03678152337670326, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.08070860803127289, 
+              0.048303693532943726, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.15653610229492188, 
+              0.04694268852472305, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.020491812378168106, 
+              -0.00034116176539100707, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.23368707112967968, 
+            0.13168674366897903, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              -1.005684494972229, 
+              1.7837092876434326, 
+              0.0, 
+              0.0
+            ], 
+            [
+              8.244861602783203, 
+              7.025859832763672, 
+              0.0, 
+              0.0
+            ], 
+            [
+              14.87880802154541, 
+              10.194284439086914, 
+              0.0, 
+              0.0
+            ], 
+            [
+              1.6750247478485107, 
+              0.8002535700798035, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            23.793009877204895, 
+            19.804107129573822, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            463, 
+            463, 
+            463, 
+            463, 
+            463
+          ], 
+          "final_element": 463, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_14", 
+          "through_layer_fraction": 1.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.05786478891968727, 
+              0.029891885817050934, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.06335844844579697, 
+              0.040662284940481186, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.11219500005245209, 
+              0.04181390628218651, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.016909215599298477, 
+              -2.6063178211188642e-06, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.21650902181863785, 
+            0.11236547072189751, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              1.5257141590118408, 
+              1.2078880071640015, 
+              0.0, 
+              0.0
+            ], 
+            [
+              1.6978894472122192, 
+              1.4580602645874023, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.6129345893859863, 
+              1.9235879182815552, 
+              0.0, 
+              0.0
+            ], 
+            [
+              -0.34300801157951355, 
+              -0.16818676888942719, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            5.493530184030533, 
+            4.421349421143532, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            745, 
+            745, 
+            745, 
+            745, 
+            745
+          ], 
+          "final_element": 745, 
+          "layer": 1, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_15", 
+          "through_layer_fraction": 0.0
+        }, 
+        {
+          "LE_contributions": [
+            [
+              0.009395768865942955, 
+              0.029569080099463463, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.05487054958939552, 
+              0.04024626687169075, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.12763595581054688, 
+              0.041266798973083496, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.025348715484142303, 
+              -1.1990535142558656e-07, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "LE_sum": [
+            0.21725098975002766, 
+            0.11108202603888628, 
+            0.0, 
+            0.0
+          ], 
+          "S_contributions": [
+            [
+              1.787589192390442, 
+              2.7041029930114746, 
+              0.0, 
+              0.0
+            ], 
+            [
+              6.032950401306152, 
+              5.444622993469238, 
+              0.0, 
+              0.0
+            ], 
+            [
+              12.328394889831543, 
+              8.594828605651855, 
+              0.0, 
+              0.0
+            ], 
+            [
+              2.081768274307251, 
+              1.0203471183776855, 
+              0.0, 
+              0.0
+            ], 
+            [
+              0.0, 
+              0.0, 
+              0.0, 
+              0.0
+            ]
+          ], 
+          "S_sum": [
+            22.230702757835388, 
+            17.763901710510254, 
+            0.0, 
+            0.0
+          ], 
+          "ancestor_element_by_segment": [
+            745, 
+            745, 
+            745, 
+            745, 
+            745
+          ], 
+          "final_element": 745, 
+          "layer": 2, 
+          "section": "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_15", 
+          "through_layer_fraction": 1.0
+        }
+      ]
+    }, 
+    "excluded": "Assembly connector, mass and rotary-inertia elements are not material shell fields", 
+    "field_element_counts": {
+      "ENGCUM_ALL": 1500, 
+      "LNCUM_ALL": 1500, 
+      "LNHOOP_ALL": 1500, 
+      "ORIG_ELEM": 1500, 
+      "PEEQ_HSUM": 1500, 
+      "SVM_PATHMAX": 1500, 
+      "SVM_PRE_RESET": 1500
+    }, 
+    "fields": {
+      "ENGCUM_ALL": "Whole shell meridional centreline engineering strain from original material coordinates", 
+      "LNCUM_ALL": "Whole shell meridional centreline logarithmic strain from original material coordinates", 
+      "LNHOOP_ALL": "Whole SAX1 midpoint circumferential logarithmic strain from original radius", 
+      "ORIG_ELEM": "Original material ancestor element label", 
+      "PEEQ_HSUM": "Main-solver-only PEEQ sum; excludes diagnostic PEEQ and is zero for elastic main solves", 
+      "SVM_PATHMAX": "Maximum element Mises in selected ancestry ODB frames through each accepted endpoint", 
+      "SVM_PRE_RESET": "Mapped element maximum Mises at the last accepted remesh source frame"
+    }, 
+    "immutable_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\A31\\v31b_openL_noblend_PEDI2_groupLambda\\IMMUTABLE_SOURCE_Job-3.inp", 
+    "limitations": [
+      "Centreline/hoop geometry strains are not full through-thickness LE tensors.", 
+      "PEEQ_HSUM sums main-solver stage element maxima only. It excludes separate diagnostic PEEQ, is zero for elastic main solves, and is not an upper bound on diagnostic history or a recovered material-point PEEQ tensor.", 
+      "SVM_PATHMAX is a historical scalar envelope, not a stress sum or restored final equilibrium stress."
+    ], 
+    "missing_hoop_axis_elements": 0, 
+    "physical_elements": 1500, 
+    "physical_nodes": 1336, 
+    "remesh_chain": [
+      {
+        "accepted_frame": 40, 
+        "accepted_step": "Step-1", 
+        "accepted_time": 0.7884461283683777, 
+        "ancestry_selection": "INCOMING_ACCEPTED_HANDOFF", 
+        "child_elements": 1147, 
+        "incoming_handoff": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_000\\V48_HANDOFF.json", 
+        "incoming_lineage": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_000\\rf\\V69_STAGE_INPUT_LINEAGE.json", 
+        "mapped_elements": 1147, 
+        "maximum_projection_error": 3.076696124071884e-05, 
+        "minimum_axis_alignment_cosine": 0.9999999409303748, 
+        "parent_elements": 996, 
+        "report": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\A31\\v31b_openL_noblend_PEDI2_groupLambda\\V71_INITIAL_REMESH_RAW_REMESH_RESULT.txt", 
+        "source_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\A31\\v31b_openL_noblend_PEDI2_groupLambda\\J3AZP_iter_004.odb"
+      }, 
+      {
+        "accepted_frame": 39, 
+        "accepted_step": "Step-1", 
+        "accepted_time": 0.8837721943855286, 
+        "ancestry_selection": "INCOMING_ACCEPTED_HANDOFF", 
+        "child_elements": 1291, 
+        "incoming_handoff": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_001\\V48_HANDOFF.json", 
+        "incoming_lineage": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_001\\rf\\V69_STAGE_INPUT_LINEAGE.json", 
+        "mapped_elements": 1291, 
+        "maximum_projection_error": 3.1278955058850345e-05, 
+        "minimum_axis_alignment_cosine": 0.9999999451922693, 
+        "parent_elements": 1147, 
+        "report": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_000\\rf\\V69_REMESH_RAW_S001_REMESH_RESULT.txt", 
+        "source_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_000\\rf\\J3AZP_CASE_RB68_iter_006.odb"
+      }, 
+      {
+        "accepted_frame": 22, 
+        "accepted_step": "Step-1", 
+        "accepted_time": 1.0, 
+        "ancestry_selection": "INCOMING_ACCEPTED_HANDOFF", 
+        "child_elements": 1440, 
+        "incoming_handoff": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_002\\V48_HANDOFF.json", 
+        "incoming_lineage": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_002\\rf\\V69_STAGE_INPUT_LINEAGE.json", 
+        "mapped_elements": 1440, 
+        "maximum_projection_error": 3.1444790632782116e-05, 
+        "minimum_axis_alignment_cosine": 0.9999999468818437, 
+        "parent_elements": 1291, 
+        "report": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_001\\rf\\V69_REMESH_RAW_S002_REMESH_RESULT.txt", 
+        "source_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_001\\rf\\J3AZP_CASE_RB68_iter_010.odb"
+      }, 
+      {
+        "accepted_frame": 17, 
+        "accepted_step": "Step-1", 
+        "accepted_time": 1.0, 
+        "ancestry_selection": "INCOMING_ACCEPTED_HANDOFF", 
+        "child_elements": 1500, 
+        "incoming_handoff": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_003\\V48_HANDOFF.json", 
+        "incoming_lineage": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_003\\rf\\V69_STAGE_INPUT_LINEAGE.json", 
+        "mapped_elements": 1500, 
+        "maximum_projection_error": 3.0785403447973744e-05, 
+        "minimum_axis_alignment_cosine": 0.9999999411456411, 
+        "parent_elements": 1440, 
+        "report": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_002\\rf\\V69_REMESH_RAW_S003_REMESH_RESULT.txt", 
+        "source_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-12\\run\\B69\\chain\\stage_002\\rf\\J3AZP_CASE_RB68_iter_001.odb"
+      }
+    ], 
+    "remesh_count": 4, 
+    "section_element_counts": {
+      "Section-ASSEMBLY_PART-2-1_SET-74": 81, 
+      "Section-ASSEMBLY_PART-2-1_SET-79": 941, 
+      "Section-ASSEMBLY_PART-2-1_SET-82": 269, 
+      "Section-ASSEMBLY_PART-2-1_SET-83": 36, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_01": 10, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_02": 11, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_03": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_04": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_05": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_06": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_07": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_08": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_09": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_10": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_11": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_12": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_13": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_14": 12, 
+      "Section-ASSEMBLY_PART-2-1_V81_AZ_SET_15": 8
+    }, 
+    "status": "PASS", 
+    "strain_display": {
+      "default_field": "LE11_ACC_APPROX", 
+      "direct_components": {
+        "LE11_ACC_APPROX": 1, 
+        "LE22_ACC_APPROX": 2
+      }, 
+      "scalar_values_and_section_point_coverage_verified": true, 
+      "strain_invariants": [
+        "MAX_PRINCIPAL", 
+        "MIN_PRINCIPAL"
+      ], 
+      "units": "dimensionless"
+    }, 
+    "stress_history_scope": "Only ancestry ODB saved frames up to each selected accepted endpoint. No rejected frames or unrelated trials."
+  }
+}

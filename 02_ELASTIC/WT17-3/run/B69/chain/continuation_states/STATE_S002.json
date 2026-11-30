@@ -1,0 +1,26 @@
+{
+  "durable_handoff": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-3\\run\\B69\\chain\\continuation_states\\V48_HANDOFF_AFTER_REMESH_S002.json", 
+  "durable_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-3\\run\\B69\\chain\\continuation_states\\Job-3new_AFTER_REMESH_S002.inp", 
+  "geometry_lineage": {
+    "failed_final_frame_committed": false, 
+    "postyield_failed_solver_safe_frame_remesh": false, 
+    "postyield_safe_frame_decision": null, 
+    "source_failed_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-3\\run\\B69\\chain\\stage_001\\rf\\J3AZP_CASE_RB68_iter_011.inp", 
+    "source_failed_job": "J3AZP_CASE_RB68_iter_011", 
+    "source_failed_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-3\\run\\B69\\chain\\stage_001\\rf\\J3AZP_CASE_RB68_iter_011.odb", 
+    "source_frame_index": "20", 
+    "source_frame_time": "8.6397558450698853e-01", 
+    "source_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-3\\run\\B69\\chain\\continuation_states\\Job-3new_AFTER_REMESH_S002.inp", 
+    "source_input_sha256": "3d275adb219f460542de1fa21e214bdb2b281b3a81ae4e5d2728d3a81395c505", 
+    "source_ready_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-3\\run\\B69\\chain\\stage_001\\rf\\Job-3new_AUTO_S002.inp", 
+    "source_remesh_raw_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-3\\run\\B69\\chain\\stage_001\\rf\\V69_REMESH_RAW_S002.inp", 
+    "source_stage": 1, 
+    "source_step": "Step-1", 
+    "source_type": "PREVIOUS_STAGE_LAST_CONVERGED_REMESH", 
+    "transfer_audit": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-3\\run\\B69\\chain\\stage_001\\rf\\V77_FAILED_FRAME_TO_NEXT_STAGE_START_LENGTH_AUDIT.json"
+  }, 
+  "next_stage_index": 2, 
+  "source_failed_job": "J3AZP_CASE_RB68_iter_011", 
+  "source_ready_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-3\\run\\B69\\chain\\stage_001\\rf\\Job-3new_AUTO_S002.inp", 
+  "source_work_dir": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\WT17-3\\run\\B69\\chain\\stage_001\\rf"
+}

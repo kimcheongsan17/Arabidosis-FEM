@@ -1,0 +1,36 @@
+{
+  "parallel_peeq_localization_active": false, 
+  "parallel_peeq_localization_group": null, 
+  "parallel_peeq_localization_reason": null, 
+  "parallel_peeq_localization_trigger_missing_groups": [], 
+  "parallel_peeq_localization_trigger_success_count": 0, 
+  "serial_batch_active_group": "AZ_01", 
+  "serial_batch_all_unfinished_zero_pressure_exempt": false, 
+  "serial_batch_applied_pressure_by_region": {
+    "AZ_01": 0.012415092497033875, 
+    "AZ_04": 0.0033099143955415133, 
+    "AZ_05": 0.003919377248321421, 
+    "AZ_08": 0.0038941334340862332, 
+    "AZ_09": 0.005239697563936996, 
+    "AZ_12": 0.0023069087327026727
+  }, 
+  "serial_batch_missing_plastic_progress_groups": [], 
+  "serial_batch_next_group": "AZ_01", 
+  "serial_batch_plastic_progress_ready": true, 
+  "serial_batch_plastic_progress_required_groups": [
+    "AZ_01", 
+    "AZ_04", 
+    "AZ_05", 
+    "AZ_08", 
+    "AZ_09", 
+    "AZ_12"
+  ], 
+  "serial_batch_preyield_continue_without_remesh": false, 
+  "serial_batch_preyield_zero_peeq_groups": [], 
+  "serial_batch_remesh_triggered": false, 
+  "serial_batch_required_successes": 5, 
+  "serial_batch_same_az_continues": false, 
+  "serial_batch_success_count": 11, 
+  "serial_batch_target_complete_peeq_exempt_groups": [], 
+  "serial_batch_zero_applied_pressure_exempt_groups": []
+}

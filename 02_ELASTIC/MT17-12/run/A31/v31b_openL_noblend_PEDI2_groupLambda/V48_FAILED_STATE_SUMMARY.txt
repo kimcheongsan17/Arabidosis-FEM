@@ -1,0 +1,55 @@
+V48 FAILED-STATE REPORT
+Source job/frame : J3AZP_iter_003, Step-1/43, t=9.89832699e-01
+Accepted factor  : 9.89832699e-01 (RAMP)
+State source     : state_json:V60_STATE_J3AZP_iter_003.json
+
+GROUP LENGTHS
+  AZ       L0=1.32123600e+02, L=1.39279771e+02, L/L0=1.05416270e+00, eng=+5.416270e-02, log=+5.274680e-02, t/t0=8.99880224e-01
+  PEDI_01  L0=2.13662396e+02, L=2.16804712e+02, L/L0=1.01470692e+00, eng=+1.470692e-02, log=+1.459982e-02, t/t0=9.71222552e-01
+  PEDI_02  L0=4.10599980e+01, L=4.20249379e+01, L/L0=1.02350073e+00, eng=+2.350073e-02, log=+2.322884e-02, t/t0=9.54604960e-01
+  TOP      L0=1.63399994e+02, L=1.64954211e+02, L/L0=1.00951173e+00, eng=+9.511731e-03, log=+9.466779e-03, t/t0=9.81244556e-01
+  AZ_LOCAL_01 L0=9.00000415e+00, L=9.07440317e+00, L/L0=1.00826655e+00, eng=+8.266554e-03, log=+8.232573e-03, t/t0=9.83669663e-01
+  AZ_LOCAL_02 L0=8.98680166e+00, L=9.39234431e+00, L/L0=1.04512647e+00, eng=+4.512647e-02, log=+4.413790e-02, t/t0=9.15508338e-01
+  AZ_LOCAL_03 L0=8.98680253e+00, L=9.47267617e+00, L/L0=1.05406524e+00, eng=+5.406524e-02, log=+5.265435e-02, t/t0=9.00046642e-01
+  AZ_LOCAL_04 L0=8.98680166e+00, L=9.49402620e+00, L/L0=1.05644105e+00, eng=+5.644105e-02, log=+5.490576e-02, t/t0=8.96002998e-01
+  AZ_LOCAL_05 L0=8.98683162e+00, L=9.49578761e+00, L/L0=1.05663353e+00, eng=+5.663353e-02, log=+5.508794e-02, t/t0=8.95676593e-01
+  AZ_LOCAL_06 L0=8.98683262e+00, L=9.49801192e+00, L/L0=1.05688092e+00, eng=+5.688092e-02, log=+5.532204e-02, t/t0=8.95257329e-01
+  AZ_LOCAL_07 L0=8.98680067e+00, L=9.50262263e+00, L/L0=1.05739773e+00, eng=+5.739773e-02, log=+5.581092e-02, t/t0=8.94382415e-01
+  AZ_LOCAL_08 L0=8.98680166e+00, L=9.50895352e+00, L/L0=1.05810208e+00, eng=+5.810208e-02, log=+5.647681e-02, t/t0=8.93192084e-01
+  AZ_LOCAL_09 L0=8.98683162e+00, L=9.52058403e+00, L/L0=1.05939272e+00, eng=+5.939272e-02, log=+5.769584e-02, t/t0=8.91017079e-01
+  AZ_LOCAL_10 L0=8.98680253e+00, L=9.53484611e+00, L/L0=1.06098316e+00, eng=+6.098316e-02, log=+5.919598e-02, t/t0=8.88347781e-01
+  AZ_LOCAL_11 L0=8.98680166e+00, L=9.54778417e+00, L/L0=1.06242293e+00, eng=+6.242293e-02, log=+6.055208e-02, t/t0=8.85941667e-01
+  AZ_LOCAL_12 L0=8.98683162e+00, L=9.57049817e+00, L/L0=1.06494687e+00, eng=+6.494687e-02, log=+6.292491e-02, t/t0=8.81747264e-01
+  AZ_LOCAL_13 L0=8.98680166e+00, L=9.56449271e+00, L/L0=1.06428216e+00, eng=+6.428216e-02, log=+6.230055e-02, t/t0=8.82849007e-01
+  AZ_LOCAL_14 L0=8.98680166e+00, L=9.55427903e+00, L/L0=1.06314564e+00, eng=+6.314564e-02, log=+6.123210e-02, t/t0=8.84737576e-01
+  AZ_LOCAL_15 L0=6.29505269e+00, L=6.54846141e+00, L/L0=1.04025522e+00, eng=+4.025522e-02, log=+3.946609e-02, t/t0=9.24102602e-01
+
+AZ ACTUAL PEEQ STATISTICS (LEGACY DIAGNOSTIC; V81 LOCAL POLICY BELOW USES EACH AZ_LOCAL_XX INDEPENDENTLY)
+  overall: n=132, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  ELASTIC_NO_PEEQ: n=132, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+
+PRESSURE HANDOFF
+  AZ_p_surface_01            previous_base=0.00000000e+00, endpoint_delta=1.83198750e-01, accepted_factor=9.89832699e-01, new_base=1.81336113e-01
+  AZ_p_surface_02            previous_base=0.00000000e+00, endpoint_delta=1.73505151e-01, accepted_factor=9.89832699e-01, new_base=1.71741072e-01
+  AZ_p_surface_03            previous_base=0.00000000e+00, endpoint_delta=1.71411210e-01, accepted_factor=9.89832699e-01, new_base=1.69668421e-01
+  AZ_p_surface_04            previous_base=0.00000000e+00, endpoint_delta=1.70825205e-01, accepted_factor=9.89832699e-01, new_base=1.69088374e-01
+  AZ_p_surface_05            previous_base=0.00000000e+00, endpoint_delta=1.70659260e-01, accepted_factor=9.89832699e-01, new_base=1.68924116e-01
+  AZ_p_surface_06            previous_base=0.00000000e+00, endpoint_delta=1.70466065e-01, accepted_factor=9.89832699e-01, new_base=1.68732885e-01
+  AZ_p_surface_07            previous_base=0.00000000e+00, endpoint_delta=1.70213783e-01, accepted_factor=9.89832699e-01, new_base=1.68483168e-01
+  AZ_p_surface_08            previous_base=0.00000000e+00, endpoint_delta=1.70007681e-01, accepted_factor=9.89832699e-01, new_base=1.68279162e-01
+  AZ_p_surface_09            previous_base=0.00000000e+00, endpoint_delta=1.69698591e-01, accepted_factor=9.89832699e-01, new_base=1.67973214e-01
+  AZ_p_surface_10            previous_base=0.00000000e+00, endpoint_delta=1.69350970e-01, accepted_factor=9.89832699e-01, new_base=1.67629128e-01
+  AZ_p_surface_11            previous_base=0.00000000e+00, endpoint_delta=1.69239032e-01, accepted_factor=9.89832699e-01, new_base=1.67518328e-01
+  AZ_p_surface_12            previous_base=0.00000000e+00, endpoint_delta=1.68632752e-01, accepted_factor=9.89832699e-01, new_base=1.66918212e-01
+  AZ_p_surface_13            previous_base=0.00000000e+00, endpoint_delta=1.69278879e-01, accepted_factor=9.89832699e-01, new_base=1.67557770e-01
+  AZ_p_surface_14            previous_base=0.00000000e+00, endpoint_delta=1.69332721e-01, accepted_factor=9.89832699e-01, new_base=1.67611064e-01
+  AZ_p_surface_15            previous_base=0.00000000e+00, endpoint_delta=1.77111604e-01, accepted_factor=9.89832699e-01, new_base=1.75310857e-01
+  PEDI_p_surface_01          previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=9.89832699e-01, new_base=0.00000000e+00
+  PEDI_p_surface_02          previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=9.89832699e-01, new_base=0.00000000e+00
+  top_surface_p              previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=9.89832699e-01, new_base=0.00000000e+00
+
+Files:
+  V48_HANDOFF.json
+  V48_GROUP_LENGTH_LAST_CONVERGED.csv
+  V48_AZ_PEEQ_LAST_CONVERGED.csv
+  V48_SUGGESTED_PLASTIC_TABLES.txt

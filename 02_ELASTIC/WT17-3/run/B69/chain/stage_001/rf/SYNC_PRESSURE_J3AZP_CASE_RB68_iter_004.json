@@ -1,0 +1,182 @@
+{
+  "Pbase_is_mechanical_load": false, 
+  "actual_pressure_equality_enforced": false, 
+  "command_budget": {
+    "command_delta_budget_over_pref": 0.05, 
+    "command_scale": 0.5759369304849133, 
+    "feedback_correction_included_in_budget": false, 
+    "policy": "JOINT_COMMAND_SCALE_NOT_POSTHOC_PRESSURE_CLAMP", 
+    "requested_peak_delta_over_pref": 0.08681506143025455
+  }, 
+  "format": "AZ_SYNCHRONIZED_PRESSURE_AUDIT_1", 
+  "job": "J3AZP_CASE_RB68_iter_004", 
+  "next_command_max": 0.6575936930484914, 
+  "next_command_min": 0.6575936930484914, 
+  "rows": [
+    {
+      "Papplied_next": 0.21691857805481124, 
+      "Papplied_solved": 0.16466322734028332, 
+      "Pbase_bookkeeping_only": 0.4909854789862827, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.052255350714527915, 
+      "group": "AZ_01", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_01"
+    }, 
+    {
+      "Papplied_next": 0.12803285441620454, 
+      "Papplied_solved": 0.0962835689511169, 
+      "Pbase_bookkeeping_only": 0.37966060044416167, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.03174928546508765, 
+      "group": "AZ_02", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_02"
+    }, 
+    {
+      "Papplied_next": 0.10683458158684983, 
+      "Papplied_solved": 0.07956513433863699, 
+      "Pbase_bookkeeping_only": 0.35665601058506546, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.02726944724821284, 
+      "group": "AZ_03", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_03"
+    }, 
+    {
+      "Papplied_next": 0.10276621340225228, 
+      "Papplied_solved": 0.07627062708952514, 
+      "Pbase_bookkeeping_only": 0.35128446263053037, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.026495586312727137, 
+      "group": "AZ_04", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_04"
+    }, 
+    {
+      "Papplied_next": 0.10304695720748086, 
+      "Papplied_solved": 0.0765024651176458, 
+      "Pbase_bookkeeping_only": 0.3508745603072342, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.02654449208983506, 
+      "group": "AZ_05", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_05"
+    }, 
+    {
+      "Papplied_next": 0.10364517119680439, 
+      "Papplied_solved": 0.07700502939471615, 
+      "Pbase_bookkeeping_only": 0.35100053651952223, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.026640141802088235, 
+      "group": "AZ_06", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_06"
+    }, 
+    {
+      "Papplied_next": 0.10347765061031122, 
+      "Papplied_solved": 0.0768794619661271, 
+      "Pbase_bookkeeping_only": 0.35036602329977484, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.026598188644184118, 
+      "group": "AZ_07", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_07"
+    }, 
+    {
+      "Papplied_next": 0.10263887434355556, 
+      "Papplied_solved": 0.07621706268475614, 
+      "Pbase_bookkeeping_only": 0.3491247316582403, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.02642181165879942, 
+      "group": "AZ_08", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_08"
+    }, 
+    {
+      "Papplied_next": 0.10076000953462749, 
+      "Papplied_solved": 0.07467270163285733, 
+      "Pbase_bookkeeping_only": 0.346750348404687, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.026087307901770163, 
+      "group": "AZ_09", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_09"
+    }, 
+    {
+      "Papplied_next": 0.09802380922652398, 
+      "Papplied_solved": 0.07244810945994895, 
+      "Pbase_bookkeeping_only": 0.34362063995065867, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.025575699766575033, 
+      "group": "AZ_10", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_10"
+    }, 
+    {
+      "Papplied_next": 0.09468649177424293, 
+      "Papplied_solved": 0.06972047558624012, 
+      "Pbase_bookkeeping_only": 0.3402028076283357, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.024966016188002815, 
+      "group": "AZ_11", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_11"
+    }, 
+    {
+      "Papplied_next": 0.0906551085836953, 
+      "Papplied_solved": 0.06650951755727469, 
+      "Pbase_bookkeeping_only": 0.33579635126419355, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.02414559102642061, 
+      "group": "AZ_12", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_12"
+    }, 
+    {
+      "Papplied_next": 0.08841037674117619, 
+      "Papplied_solved": 0.06476697122864955, 
+      "Pbase_bookkeeping_only": 0.33521616318814346, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.02364340551252664, 
+      "group": "AZ_13", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_13"
+    }, 
+    {
+      "Papplied_next": 0.08996218244456128, 
+      "Papplied_solved": 0.06631199740349375, 
+      "Pbase_bookkeeping_only": 0.33903818955735976, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.02365018504106753, 
+      "group": "AZ_14", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_14"
+    }, 
+    {
+      "Papplied_next": 0.11836423330573376, 
+      "Papplied_solved": 0.08932114871897967, 
+      "Pbase_bookkeeping_only": 0.38215585284750186, 
+      "Pref": 1.24, 
+      "delta_Papplied": 0.029043084586754087, 
+      "group": "AZ_15", 
+      "next_command_lambda": 0.6575936930484914, 
+      "solved_command_lambda": 0.6000000000000001, 
+      "surface": "AZ_p_surface_15"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+V68 EMBEDDED-PBASE HISTORY PRESSURE FEEDBACK
+Starting lambda is inherited from V48_HANDOFF.json and never reset by remeshing
+First job: positive pressure <= +1.00000000e-01 MPa
+Seed and Pbase-equivalent lambda are diagnostic; V87 post-solve converged AZ equivalent through 1.1 may become accepted lambda clamped to target
+Stage 0 first job targets the next lambda_increment grid point strictly above inherited lambda
+Later remesh first job resumes failed parent lambda without an extra increment
+The first sequential lambda is held for direct RAW correction until existing pressure/length conditions pass
+Every successful job below target advances lambda without blending
+At target lambda, keep or increase Papplied until no positive pressure deficit remains and the length condition passes
+No under-relaxation and no consecutive-pass rule are introduced
+Solved length is used immediately to calculate the raw required pressure; the same-stage endpoint cannot decrease
+If target lambda pressure is below 0.1 MPa, apply that smaller positive pressure
+Abaqus receives only nonnegative Papplied; embedded Pbase is history metadata
+Phistory=Pbase_memory+Papplied; Pbase-equivalent lambda is diagnostic only
+Every Abaqus controlled pressure value must be >= 0

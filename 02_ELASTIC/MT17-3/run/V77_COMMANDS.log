@@ -1,0 +1,48 @@
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\PREPARED_SOURCE_Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\PREPARED_SOURCE_Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\Job-3_local.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\V81_PRE31_LOCAL_SECTION_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3
+RETURN CODE: 0
+
+RUN: abaqus python "V58_FEEDBACK.py" initial
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" probe "J3AZP_iter_003" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\J3AZP_iter_003.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V60_CURRENT_STATE.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V82_PROBE_J3AZP_iter_003.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" report_failed "J3AZP_iter_003" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\IMMUTABLE_SOURCE_Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\__NO_PREVIOUS_HANDOFF__.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" pbase_audit NONE "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\J3AZP_iter_003.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V77_INITIAL_PBASE_HANDOFF_AUDIT.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" remesh "J3AZP_iter_003" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\J3AZP_iter_003.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V71_INITIAL_REMESH_RAW" 2 RESET_ONLY "Part-2-1"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V71_INITIAL_REMESH_RAW.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\IMMUTABLE_SOURCE_Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_INITIAL_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V81_INITIAL_LOCAL_SECTION_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\J3AZP_iter_003.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\IMMUTABLE_SOURCE_Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V81_INITIAL_FAILED_INPUT_SPLIT_FOR_AUDIT.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V81_INITIAL_FAILED_INPUT_SPLIT_FOR_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" apply_plastic "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_INITIAL_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V60_MATERIAL_TRANSFER.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_INITIAL_MATERIALS.inp"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" apply_thickness "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_INITIAL_MATERIALS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V60_JOB3_BASED_THICKNESS.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_AUTO_FROM_31B.inp" STRICT
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+RETURN CODE: 0
+
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" audit_remesh "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V81_INITIAL_FAILED_INPUT_SPLIT_FOR_AUDIT.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_AUTO_FROM_31B.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V48_GROUP_LENGTH_LAST_CONVERGED.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V77_STAGE_000_FAILED_FRAME_TO_START_LENGTH_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V71_INITIAL_REMESH_RAW_REMESH_MAP.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+RETURN CODE: 0
+
+RUN: abaqus python "V58_MAIN.py" chain
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-3\run\B69
+RETURN CODE: 0
+

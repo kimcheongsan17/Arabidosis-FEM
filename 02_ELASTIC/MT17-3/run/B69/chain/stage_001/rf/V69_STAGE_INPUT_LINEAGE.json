@@ -1,0 +1,28 @@
+{
+  "canonical_stage_filename": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\MT17-3\\run\\B69\\chain\\stage_001\\Job-3new.inp", 
+  "canonical_stage_sha256": "2b7f3fc1ef090abc8a505686eb12c5520b9949b8550e2d051f5b9fb8f5831c82", 
+  "failed_final_frame_committed": false, 
+  "immutable_job3_allowed_roles": [
+    "original_L0", 
+    "materials", 
+    "plastic_reference", 
+    "thickness_reference"
+  ], 
+  "immutable_job3_geometry_role": "FORBIDDEN", 
+  "postyield_failed_solver_safe_frame_remesh": false, 
+  "postyield_safe_frame_decision": null, 
+  "source_failed_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\MT17-3\\run\\B69\\chain\\stage_000\\rf\\J3AZP_CASE_RB68_iter_009.inp", 
+  "source_failed_job": "J3AZP_CASE_RB68_iter_009", 
+  "source_failed_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\MT17-3\\run\\B69\\chain\\stage_000\\rf\\J3AZP_CASE_RB68_iter_009.odb", 
+  "source_frame_index": "40", 
+  "source_frame_time": "9.0295195579528809e-01", 
+  "source_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\MT17-3\\run\\B69\\chain\\continuation_states\\Job-3new_AFTER_REMESH_S001.inp", 
+  "source_input_sha256": "2b7f3fc1ef090abc8a505686eb12c5520b9949b8550e2d051f5b9fb8f5831c82", 
+  "source_ready_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\MT17-3\\run\\B69\\chain\\stage_000\\rf\\Job-3new_AUTO_S001.inp", 
+  "source_remesh_raw_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\MT17-3\\run\\B69\\chain\\stage_000\\rf\\V69_REMESH_RAW_S001.inp", 
+  "source_stage": 0, 
+  "source_step": "Step-1", 
+  "source_type": "PREVIOUS_STAGE_LAST_CONVERGED_REMESH", 
+  "stage_index": 1, 
+  "transfer_audit": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\MT17-3\\run\\B69\\chain\\stage_000\\rf\\V77_FAILED_FRAME_TO_NEXT_STAGE_START_LENGTH_AUDIT.json"
+}

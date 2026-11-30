@@ -1,0 +1,1420 @@
+MT17-12 FRESH FULL CYCLE - PURE LINEAR ELASTIC - NU0.49
+Fixed E: CW15.48 CUT61.50 MPa. No plasticity, PEEQ diagnostic or softening.
+Same geometry, pressure controller, mesh and boundary conditions as the diagnostic comparison.
+Authority: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\Job-3.inp
+Strict lambda ceiling: passive exceptions and Pbase reductions disabled.
+Rejected trials restore the last verified accepted state before a smaller retry.
+Existing BC and connectors retained. OXH uses fixed X and relative Y; no OXH Y ground.
+Full output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\V58_MASTER_CONSOLE_20261130_052922.log
+Console quick-edit guard unavailable; continuing the analysis.
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\PREPARED_SOURCE_Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\PREPARED_SOURCE_Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\Job-3_local.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\V81_PRE31_LOCAL_SECTION_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12
+V81 local section/material split: FIRST_SPLIT_CREATED
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\Job-3_local.inp
+Audit : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\V81_PRE31_LOCAL_SECTION_AUDIT.json
+RETURN CODE: 0
+==============================================================================
+V58 COMPACT LOCAL Job-3 -> CASE-NEUTRAL FULL AUTO
+Package folder: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12
+Case identity (folder name only): MT17-12
+Model-type inference: DISABLED
+User source Job-3: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\Job-3.inp
+Immutable lineage Job-3: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\PREPARED_SOURCE_Job-3.inp
+First analyzed Job-3_local: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\Job-3_local.inp
+Run root: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run
+==============================================================================
+RUN: abaqus python "V58_FEEDBACK.py" initial
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31
+[2026-11-30 05:29:26] Starting coupled preplastic analysis from Job-3_local: local AZ feedback, PEEQ onset enabled
+Current folder: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31
+Base input: Job-3.inp
+Abaqus command: abaqus
+Abaqus CPUs: 2
+Abaqus GPUs: 0
+Abaqus multiprocessing mode: threads
+Pressure feedback is loaded from V58_CONFIG.json pressure_feedback_by_group
+Feedback blending: OFF; each region uses raw boundary-length feedback
+Lambda ramp: INDEPENDENT AZ_01..AZ_15 lambdas plus PEDI_01, PEDI_02, TOP
+Work folder for this run: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+
+Detected groups:
+  AZ local one-to-one surface feedback: 15 surfaces, mode=explicit_numbered_length_elset
+    AZ indices: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    AZ_p_surface_01        -> AZ_L_sur_01 (SNEG)
+    AZ_p_surface_02        -> AZ_L_sur_02 (SNEG)
+    AZ_p_surface_03        -> AZ_L_sur_03 (SNEG)
+    AZ_p_surface_04        -> AZ_L_sur_04 (SNEG)
+    AZ_p_surface_05        -> AZ_L_sur_05 (SNEG)
+    AZ_p_surface_06        -> AZ_L_sur_06 (SNEG)
+    AZ_p_surface_07        -> AZ_L_sur_07 (SNEG)
+    AZ_p_surface_08        -> AZ_L_sur_08 (SNEG)
+    AZ_p_surface_09        -> AZ_L_sur_09 (SNEG)
+    AZ_p_surface_10        -> AZ_L_sur_10 (SNEG)
+    AZ_p_surface_11        -> AZ_L_sur_11 (SNEG)
+    AZ_p_surface_12        -> AZ_L_sur_12 (SNEG)
+    AZ_p_surface_13        -> AZ_L_sur_13 (SNEG)
+    AZ_p_surface_14        -> AZ_L_sur_14 (SNEG)
+    AZ_p_surface_15        -> AZ_L_sur_15 (SNEG)
+  PEDI_01 single feedback with group lambda: area_set=PEDI_L_sur_01, pressure_surfaces=['PEDI_p_surface_01']
+  PEDI_02 single feedback with group lambda: area_set=PEDI_L_sur_02, pressure_surfaces=['PEDI_p_surface_02']
+  TOP single feedback with group lambda: area_set=top_L_sur, pressure_surfaces=['top_surface_p']
+[2026-11-30 05:29:26] IMMUTABLE L0 loaded from PREPARED_SOURCE_Job-3.inp
+  AZ_01: L0=9.0000041474809223e+00
+  AZ_02: L0=8.9868016639114696e+00
+  AZ_03: L0=8.9868025297919854e+00
+  AZ_04: L0=8.9868016639139565e+00
+  AZ_05: L0=8.9868316199388651e+00
+  AZ_06: L0=8.9868326184706344e+00
+  AZ_07: L0=8.9868006653788850e+00
+  AZ_08: L0=8.9868016638972428e+00
+  AZ_09: L0=8.9868316199640876e+00
+  AZ_10: L0=8.9868025297912304e+00
+  AZ_11: L0=8.9868016639138997e+00
+  AZ_12: L0=8.9868316199640859e+00
+  AZ_13: L0=8.9868016639138997e+00
+  AZ_14: L0=8.9868016639121677e+00
+  AZ_15: L0=6.2950526869763754e+00
+  PEDI_01: L0=2.1366239646027094e+02
+  PEDI_02: L0=4.1059998000000007e+01
+  TOP: L0=1.6339999400000002e+02
+
+============================================================
+Iteration 1/60
+group lambdas:
+  AZ_01   : lambda=5.000000e-02
+  AZ_02   : lambda=5.000000e-02
+  AZ_03   : lambda=5.000000e-02
+  AZ_04   : lambda=5.000000e-02
+  AZ_05   : lambda=5.000000e-02
+  AZ_06   : lambda=5.000000e-02
+  AZ_07   : lambda=5.000000e-02
+  AZ_08   : lambda=5.000000e-02
+  AZ_09   : lambda=5.000000e-02
+  AZ_10   : lambda=5.000000e-02
+  AZ_11   : lambda=5.000000e-02
+  AZ_12   : lambda=5.000000e-02
+  AZ_13   : lambda=5.000000e-02
+  AZ_14   : lambda=5.000000e-02
+  AZ_15   : lambda=5.000000e-02
+  PEDI_01 : lambda=2.000000e-01
+  PEDI_02 : lambda=2.000000e-01
+  TOP     : lambda=2.000000e-01
+feedback pressure range = 0.000000e+00 ~ 6.200000e-02 MPa
+current pressure by group:
+  AZ_01  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_02  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_03  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_04  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_05  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_06  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_07  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_08  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_09  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_10  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_11  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_12  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_13  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_14  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  AZ_15  n=01: P = 6.200000e-02 ~ 6.200000e-02 MPa, P/Pref = 0.0500 ~ 0.0500
+  PEDI_01 n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+  PEDI_02 n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+  TOP    n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+============================================================
+[2026-11-30 05:29:26] Iteration 1: launching Abaqus job J3AZP_iter_001
+GUI INPUT SUBMISSION: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\J3AZP_iter_001.inp SHA256=3482cf92792596c26aeba3a91c7898fee6c0dca2538adc2b1b21619efc115726
+RUN: abaqus job=J3AZP_iter_001 input=J3AZP_iter_001.inp interactive cpus=2 gpus=0 mp_mode=threads
+Analysis initiated from SIMULIA established products
+Abaqus JOB J3AZP_iter_001
+Abaqus 2023
+Abaqus License Manager checked out the following licenses:
+Abaqus/Standard checked out 6 tokens from Flexnet server 192.168.50.248.
+<10 out of 16 licenses remain available>.
+Begin Analysis Input File Processor
+11/30/2026 5:29:29 AM
+Run pre.exe
+11/30/2026 5:29:33 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+11/30/2026 5:29:33 AM
+Run standard.exe
+11/30/2026 5:29:43 AM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+11/30/2026 5:29:45 AM
+Run SMASimUtility.exe
+11/30/2026 5:29:45 AM
+End SIM Wrap-up
+Abaqus JOB J3AZP_iter_001 COMPLETED
+RETURN CODE: 0
+
+--- Recent Abaqus .sta progress for J3AZP_iter_001 ---
+ Abaqus/Standard 2023                  DATE 30-Nov-2026 TIME 05:29:36
+ SUMMARY OF JOB INFORMATION:
+ STEP  INC ATT SEVERE EQUIL TOTAL  TOTAL      STEP       INC OF       DOF    IF
+               DISCON ITERS ITERS  TIME/    TIME/LPF    TIME/LPF    MONITOR RIKS
+               ITERS               FREQ
+   1     1   1     0     3     3  0.00100    0.00100    0.001000  
+   1     2   1     0     1     1  0.00200    0.00200    0.001000  
+   1     3   1     0     1     1  0.00350    0.00350    0.001500  
+   1     4   1     0     1     1  0.00575    0.00575    0.002250  
+   1     5   1     0     1     1  0.00913    0.00913    0.003375  
+   1     6   1     0     1     1  0.0142     0.0142     0.005063  
+   1     7   1     0     2     2  0.0218     0.0218     0.007594  
+   1     8   1     0     2     2  0.0332     0.0332     0.01139   
+   1     9   1     0     3     3  0.0503     0.0503     0.01709   
+   1    10   1U    0     6     6  0.0503     0.0503     0.02563   
+   1    10   2     0     3     3  0.0567     0.0567     0.006407  
+   1    11   1     0     1     1  0.0663     0.0663     0.009611  
+   1    12   1     0     2     2  0.0807     0.0807     0.01442   
+   1    13   1     0     2     2  0.102      0.102      0.02162   
+   1    14   1     0     2     2  0.135      0.135      0.03244   
+   1    15   1     0     2     2  0.183      0.183      0.04865   
+   1    16   1     0     2     2  0.256      0.256      0.07298   
+   1    17   1     0     3     3  0.366      0.366      0.1095    
+   1    18   1     0     3     3  0.530      0.530      0.1642    
+   1    19   1     0     3     3  0.776      0.776      0.2463    
+   1    20   1     0     3     3  1.00       1.00       0.2236    
+                          
+ THE ANALYSIS HAS COMPLETED SUCCESSFULLY
+
+--- End .sta progress ---
+[2026-11-30 05:29:46] Iteration 1: extracting batch field-output lengths for 18 sets
+RUN: abaqus python V58_REMESH.py extract31 J3AZP_iter_001.odb measure_sets.txt measures_iter_001.csv > measure_extractor_iter_001.log 2>&1
+RETURN CODE: 0
+RUN: abaqus python V58_REMESH.py probe J3AZP_iter_001 J3AZP_iter_001.inp V60_STATE_J3AZP_iter_001.json V82_PROBE_J3AZP_iter_001.json V58_CONFIG.json
+V82 ODB probe: phase=COUPLED_PREPLASTIC overshoot=False selected_frame=20/20
+RETURN CODE: 0
+boundary length progress from previous iteration:
+  AZ_L_sur_01     : L=9.094143e+00, L/L0=1.010460e+00, N/A
+  AZ_L_sur_02     : L=9.128478e+00, L/L0=1.015765e+00, N/A
+  AZ_L_sur_03     : L=9.139376e+00, L/L0=1.016977e+00, N/A
+  AZ_L_sur_04     : L=9.143436e+00, L/L0=1.017429e+00, N/A
+  AZ_L_sur_05     : L=9.146262e+00, L/L0=1.017740e+00, N/A
+  AZ_L_sur_06     : L=9.148329e+00, L/L0=1.017970e+00, N/A
+  AZ_L_sur_07     : L=9.150726e+00, L/L0=1.018241e+00, N/A
+  AZ_L_sur_08     : L=9.151581e+00, L/L0=1.018336e+00, N/A
+  AZ_L_sur_09     : L=9.152211e+00, L/L0=1.018402e+00, N/A
+  AZ_L_sur_10     : L=9.153465e+00, L/L0=1.018545e+00, N/A
+  AZ_L_sur_11     : L=9.148774e+00, L/L0=1.018023e+00, N/A
+  AZ_L_sur_12     : L=9.152116e+00, L/L0=1.018392e+00, N/A
+  AZ_L_sur_13     : L=9.136955e+00, L/L0=1.016708e+00, N/A
+  AZ_L_sur_14     : L=9.140405e+00, L/L0=1.017092e+00, N/A
+  AZ_L_sur_15     : L=6.348909e+00, L/L0=1.008555e+00, N/A
+  PEDI_L_sur_01   : L=2.148127e+02, L/L0=1.005384e+00, N/A
+  PEDI_L_sur_02   : L=4.132290e+01, L/L0=1.006403e+00, N/A
+  top_L_sur       : L=1.639006e+02, L/L0=1.003064e+00, N/A
+SYNC AZ command next 0.101294..0.101294; local pressures separately audited
+L/L0 range       = 1.003064e+00 ~ 1.018545e+00
+PV progress final= 0.000000e+00 ~ 5.283369e-02
+remaining to final= 94.72% ~ 100.00%
+max PA residual  = 2.681707e-03
+max rel_dS       = N/A
+group lambda status:
+  AZ_01   : lambda=0.050 -> 0.101, stable=True, maxPA=1.537e-03, rel_dS=N/A
+  AZ_02   : lambda=0.050 -> 0.101, stable=True, maxPA=2.292e-03, rel_dS=N/A
+  AZ_03   : lambda=0.050 -> 0.101, stable=True, maxPA=2.463e-03, rel_dS=N/A
+  AZ_04   : lambda=0.050 -> 0.101, stable=True, maxPA=2.526e-03, rel_dS=N/A
+  AZ_05   : lambda=0.050 -> 0.101, stable=True, maxPA=2.569e-03, rel_dS=N/A
+  AZ_06   : lambda=0.050 -> 0.101, stable=True, maxPA=2.601e-03, rel_dS=N/A
+  AZ_07   : lambda=0.050 -> 0.101, stable=True, maxPA=2.639e-03, rel_dS=N/A
+  AZ_08   : lambda=0.050 -> 0.101, stable=True, maxPA=2.652e-03, rel_dS=N/A
+  AZ_09   : lambda=0.050 -> 0.101, stable=True, maxPA=2.662e-03, rel_dS=N/A
+  AZ_10   : lambda=0.050 -> 0.101, stable=True, maxPA=2.682e-03, rel_dS=N/A
+  AZ_11   : lambda=0.050 -> 0.101, stable=True, maxPA=2.609e-03, rel_dS=N/A
+  AZ_12   : lambda=0.050 -> 0.101, stable=True, maxPA=2.660e-03, rel_dS=N/A
+  AZ_13   : lambda=0.050 -> 0.101, stable=True, maxPA=2.425e-03, rel_dS=N/A
+  AZ_14   : lambda=0.050 -> 0.101, stable=True, maxPA=2.479e-03, rel_dS=N/A
+  AZ_15   : lambda=0.050 -> 0.101, stable=True, maxPA=1.262e-03, rel_dS=N/A
+  PEDI_01 : lambda=0.200 -> 0.300, stable=True, maxPA=0.000e+00, rel_dS=N/A
+  PEDI_02 : lambda=0.200 -> 0.300, stable=True, maxPA=0.000e+00, rel_dS=N/A
+  TOP     : lambda=0.200 -> 0.300, stable=True, maxPA=0.000e+00, rel_dS=N/A
+next P range     = 0.000000e+00 ~ 1.224356e-01 MPa
+next pressure by group:
+  AZ_01  n=01: P = 1.217445e-01 ~ 1.217445e-01 MPa, P/Pref = 0.0982 ~ 0.0982
+  AZ_02  n=01: P = 1.198470e-01 ~ 1.198470e-01 MPa, P/Pref = 0.0967 ~ 0.0967
+  AZ_03  n=01: P = 1.194188e-01 ~ 1.194188e-01 MPa, P/Pref = 0.0963 ~ 0.0963
+  AZ_04  n=01: P = 1.192597e-01 ~ 1.192597e-01 MPa, P/Pref = 0.0962 ~ 0.0962
+  AZ_05  n=01: P = 1.191504e-01 ~ 1.191504e-01 MPa, P/Pref = 0.0961 ~ 0.0961
+  AZ_06  n=01: P = 1.190697e-01 ~ 1.190697e-01 MPa, P/Pref = 0.0960 ~ 0.0960
+  AZ_07  n=01: P = 1.189749e-01 ~ 1.189749e-01 MPa, P/Pref = 0.0959 ~ 0.0959
+  AZ_08  n=01: P = 1.189416e-01 ~ 1.189416e-01 MPa, P/Pref = 0.0959 ~ 0.0959
+  AZ_09  n=01: P = 1.189182e-01 ~ 1.189182e-01 MPa, P/Pref = 0.0959 ~ 0.0959
+  AZ_10  n=01: P = 1.188682e-01 ~ 1.188682e-01 MPa, P/Pref = 0.0959 ~ 0.0959
+  AZ_11  n=01: P = 1.190511e-01 ~ 1.190511e-01 MPa, P/Pref = 0.0960 ~ 0.0960
+  AZ_12  n=01: P = 1.189219e-01 ~ 1.189219e-01 MPa, P/Pref = 0.0959 ~ 0.0959
+  AZ_13  n=01: P = 1.195137e-01 ~ 1.195137e-01 MPa, P/Pref = 0.0964 ~ 0.0964
+  AZ_14  n=01: P = 1.193784e-01 ~ 1.193784e-01 MPa, P/Pref = 0.0963 ~ 0.0963
+  AZ_15  n=01: P = 1.224356e-01 ~ 1.224356e-01 MPa, P/Pref = 0.0987 ~ 0.0987
+  PEDI_01 n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+  PEDI_02 n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+  TOP    n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+feedback beta    = 1.000000e+00 (no blend)
+all final stable?= False
+[2026-11-30 05:29:59] Abaqus inter-job cooldown: 5.0s
+
+============================================================
+Iteration 2/60
+group lambdas:
+  AZ_01   : lambda=1.012943e-01
+  AZ_02   : lambda=1.012943e-01
+  AZ_03   : lambda=1.012943e-01
+  AZ_04   : lambda=1.012943e-01
+  AZ_05   : lambda=1.012943e-01
+  AZ_06   : lambda=1.012943e-01
+  AZ_07   : lambda=1.012943e-01
+  AZ_08   : lambda=1.012943e-01
+  AZ_09   : lambda=1.012943e-01
+  AZ_10   : lambda=1.012943e-01
+  AZ_11   : lambda=1.012943e-01
+  AZ_12   : lambda=1.012943e-01
+  AZ_13   : lambda=1.012943e-01
+  AZ_14   : lambda=1.012943e-01
+  AZ_15   : lambda=1.012943e-01
+  PEDI_01 : lambda=3.000000e-01
+  PEDI_02 : lambda=3.000000e-01
+  TOP     : lambda=3.000000e-01
+feedback pressure range = 0.000000e+00 ~ 1.224356e-01 MPa
+current pressure by group:
+  AZ_01  n=01: P = 1.217445e-01 ~ 1.217445e-01 MPa, P/Pref = 0.0982 ~ 0.0982
+  AZ_02  n=01: P = 1.198470e-01 ~ 1.198470e-01 MPa, P/Pref = 0.0967 ~ 0.0967
+  AZ_03  n=01: P = 1.194188e-01 ~ 1.194188e-01 MPa, P/Pref = 0.0963 ~ 0.0963
+  AZ_04  n=01: P = 1.192597e-01 ~ 1.192597e-01 MPa, P/Pref = 0.0962 ~ 0.0962
+  AZ_05  n=01: P = 1.191504e-01 ~ 1.191504e-01 MPa, P/Pref = 0.0961 ~ 0.0961
+  AZ_06  n=01: P = 1.190697e-01 ~ 1.190697e-01 MPa, P/Pref = 0.0960 ~ 0.0960
+  AZ_07  n=01: P = 1.189749e-01 ~ 1.189749e-01 MPa, P/Pref = 0.0959 ~ 0.0959
+  AZ_08  n=01: P = 1.189416e-01 ~ 1.189416e-01 MPa, P/Pref = 0.0959 ~ 0.0959
+  AZ_09  n=01: P = 1.189182e-01 ~ 1.189182e-01 MPa, P/Pref = 0.0959 ~ 0.0959
+  AZ_10  n=01: P = 1.188682e-01 ~ 1.188682e-01 MPa, P/Pref = 0.0959 ~ 0.0959
+  AZ_11  n=01: P = 1.190511e-01 ~ 1.190511e-01 MPa, P/Pref = 0.0960 ~ 0.0960
+  AZ_12  n=01: P = 1.189219e-01 ~ 1.189219e-01 MPa, P/Pref = 0.0959 ~ 0.0959
+  AZ_13  n=01: P = 1.195137e-01 ~ 1.195137e-01 MPa, P/Pref = 0.0964 ~ 0.0964
+  AZ_14  n=01: P = 1.193784e-01 ~ 1.193784e-01 MPa, P/Pref = 0.0963 ~ 0.0963
+  AZ_15  n=01: P = 1.224356e-01 ~ 1.224356e-01 MPa, P/Pref = 0.0987 ~ 0.0987
+  PEDI_01 n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+  PEDI_02 n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+  TOP    n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+============================================================
+[2026-11-30 05:30:04] Iteration 2: launching Abaqus job J3AZP_iter_002
+GUI INPUT SUBMISSION: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\J3AZP_iter_002.inp SHA256=bf35774915060ac2c5e8cd72e7e7762a44556087089bf728d2a3aaf6127b60eb
+RUN: abaqus job=J3AZP_iter_002 input=J3AZP_iter_002.inp interactive cpus=2 gpus=0 mp_mode=threads
+Analysis initiated from SIMULIA established products
+Abaqus JOB J3AZP_iter_002
+Abaqus 2023
+Abaqus License Manager checked out the following licenses:
+Abaqus/Standard checked out 6 tokens from Flexnet server 192.168.50.248.
+<10 out of 16 licenses remain available>.
+Begin Analysis Input File Processor
+11/30/2026 5:30:07 AM
+Run pre.exe
+11/30/2026 5:30:12 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+11/30/2026 5:30:12 AM
+Run standard.exe
+11/30/2026 5:30:27 AM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+11/30/2026 5:30:28 AM
+Run SMASimUtility.exe
+11/30/2026 5:30:28 AM
+End SIM Wrap-up
+Abaqus JOB J3AZP_iter_002 COMPLETED
+RETURN CODE: 0
+
+--- Recent Abaqus .sta progress for J3AZP_iter_002 ---
+   1     1   1     0     4     4  0.00100    0.00100    0.001000  
+   1     2   1     0     1     1  0.00200    0.00200    0.001000  
+   1     3   1     0     1     1  0.00350    0.00350    0.001500  
+   1     4   1     0     1     1  0.00575    0.00575    0.002250  
+   1     5   1     0     2     2  0.00913    0.00913    0.003375  
+   1     6   1     0     1     1  0.0142     0.0142     0.005063  
+   1     7   1     0     3     3  0.0218     0.0218     0.007594  
+   1     8   1     0     4     4  0.0332     0.0332     0.01139   
+   1     9   1     0     4     4  0.0503     0.0503     0.01709   
+   1    10   1     0     2     2  0.0759     0.0759     0.02563   
+   1    11   1U    0     4     4  0.0759     0.0759     0.03844   
+   1    11   2     0     6     6  0.0855     0.0855     0.009611  
+   1    12   1U    0    16    16  0.0855     0.0855     0.009611  
+   1    12   2     0     3     3  0.0879     0.0879     0.002403  
+   1    13   1     0     1     1  0.0903     0.0903     0.002403  
+   1    14   1     0     1     1  0.0939     0.0939     0.003604  
+   1    15   1     0     1     1  0.0993     0.0993     0.005406  
+   1    16   1     0     1     1  0.107      0.107      0.008109  
+   1    17   1     0     1     1  0.120      0.120      0.01216   
+   1    18   1     0     2     2  0.138      0.138      0.01825   
+   1    19   1     0     2     2  0.165      0.165      0.02737   
+   1    20   1     0     2     2  0.206      0.206      0.04105   
+   1    21   1     0     2     2  0.268      0.268      0.06158   
+   1    22   1     0     2     2  0.360      0.360      0.09237   
+   1    23   1     0     4     4  0.499      0.499      0.1386    
+   1    24   1     0     5     5  0.707      0.707      0.2078    
+   1    25   1     0     3     3  0.914      0.914      0.2078    
+   1    26   1     0     3     3  1.00       1.00       0.08559   
+                          
+ THE ANALYSIS HAS COMPLETED SUCCESSFULLY
+
+--- End .sta progress ---
+[2026-11-30 05:30:29] Iteration 2: extracting batch field-output lengths for 18 sets
+RUN: abaqus python V58_REMESH.py extract31 J3AZP_iter_002.odb measure_sets.txt measures_iter_002.csv > measure_extractor_iter_002.log 2>&1
+RETURN CODE: 0
+RUN: abaqus python V58_REMESH.py probe J3AZP_iter_002 J3AZP_iter_002.inp V60_STATE_J3AZP_iter_002.json V82_PROBE_J3AZP_iter_002.json V58_CONFIG.json
+V82 ODB probe: phase=COUPLED_PREPLASTIC overshoot=False selected_frame=26/26
+RETURN CODE: 0
+boundary length progress from previous iteration:
+  AZ_L_sur_01     : L=9.107774e+00, L/L0=1.011974e+00, L/Lprev=1.001499e+00, dLprev=+0.150%
+  AZ_L_sur_02     : L=9.260719e+00, L/L0=1.030480e+00, L/Lprev=1.014487e+00, dLprev=+1.449%
+  AZ_L_sur_03     : L=9.298277e+00, L/L0=1.034659e+00, L/Lprev=1.017386e+00, dLprev=+1.739%
+  AZ_L_sur_04     : L=9.308896e+00, L/L0=1.035841e+00, L/Lprev=1.018096e+00, dLprev=+1.810%
+  AZ_L_sur_05     : L=9.311944e+00, L/L0=1.036177e+00, L/Lprev=1.018115e+00, dLprev=+1.811%
+  AZ_L_sur_06     : L=9.315461e+00, L/L0=1.036568e+00, L/Lprev=1.018269e+00, dLprev=+1.827%
+  AZ_L_sur_07     : L=9.320028e+00, L/L0=1.037080e+00, L/Lprev=1.018502e+00, dLprev=+1.850%
+  AZ_L_sur_08     : L=9.323794e+00, L/L0=1.037499e+00, L/Lprev=1.018818e+00, dLprev=+1.882%
+  AZ_L_sur_09     : L=9.329482e+00, L/L0=1.038128e+00, L/Lprev=1.019369e+00, dLprev=+1.937%
+  AZ_L_sur_10     : L=9.335831e+00, L/L0=1.038838e+00, L/Lprev=1.019923e+00, dLprev=+1.992%
+  AZ_L_sur_11     : L=9.337888e+00, L/L0=1.039067e+00, L/Lprev=1.020671e+00, dLprev=+2.067%
+  AZ_L_sur_12     : L=9.349097e+00, L/L0=1.040311e+00, L/Lprev=1.021523e+00, dLprev=+2.152%
+  AZ_L_sur_13     : L=9.337156e+00, L/L0=1.038985e+00, L/Lprev=1.021911e+00, dLprev=+2.191%
+  AZ_L_sur_14     : L=9.336166e+00, L/L0=1.038875e+00, L/Lprev=1.021417e+00, dLprev=+2.142%
+  AZ_L_sur_15     : L=6.442593e+00, L/L0=1.023438e+00, L/Lprev=1.014756e+00, dLprev=+1.476%
+  PEDI_L_sur_01   : L=2.158284e+02, L/L0=1.010137e+00, L/Lprev=1.004728e+00, dLprev=+0.473%
+  PEDI_L_sur_02   : L=4.165847e+01, L/L0=1.014576e+00, L/Lprev=1.008121e+00, dLprev=+0.812%
+  top_L_sur       : L=1.644220e+02, L/L0=1.006255e+00, L/Lprev=1.003181e+00, dLprev=+0.318%
+SYNC AZ command next 0.153112..0.153112; local pressures separately audited
+L/L0 range       = 1.006255e+00 ~ 1.040311e+00
+PV progress final= 0.000000e+00 ~ 1.080996e-01
+remaining to final= 89.19% ~ 100.00%
+max PA residual  = 6.067666e-03
+max rel_dS       = 2.191102e-02
+group lambda status:
+  AZ_01   : lambda=0.101 -> 0.153, stable=True, maxPA=4.402e-04, rel_dS=1.499e-03
+  AZ_02   : lambda=0.101 -> 0.153, stable=True, maxPA=4.082e-03, rel_dS=1.449e-02
+  AZ_03   : lambda=0.101 -> 0.153, stable=True, maxPA=4.853e-03, rel_dS=1.739e-02
+  AZ_04   : lambda=0.101 -> 0.153, stable=True, maxPA=5.038e-03, rel_dS=1.810e-02
+  AZ_05   : lambda=0.101 -> 0.153, stable=True, maxPA=5.038e-03, rel_dS=1.811e-02
+  AZ_06   : lambda=0.101 -> 0.153, stable=True, maxPA=5.076e-03, rel_dS=1.827e-02
+  AZ_07   : lambda=0.101 -> 0.153, stable=True, maxPA=5.134e-03, rel_dS=1.850e-02
+  AZ_08   : lambda=0.101 -> 0.153, stable=True, maxPA=5.217e-03, rel_dS=1.882e-02
+  AZ_09   : lambda=0.101 -> 0.153, stable=True, maxPA=5.364e-03, rel_dS=1.937e-02
+  AZ_10   : lambda=0.101 -> 0.153, stable=True, maxPA=5.509e-03, rel_dS=1.992e-02
+  AZ_11   : lambda=0.101 -> 0.153, stable=True, maxPA=5.716e-03, rel_dS=2.067e-02
+  AZ_12   : lambda=0.101 -> 0.153, stable=True, maxPA=5.935e-03, rel_dS=2.152e-02
+  AZ_13   : lambda=0.101 -> 0.153, stable=True, maxPA=6.068e-03, rel_dS=2.191e-02
+  AZ_14   : lambda=0.101 -> 0.153, stable=True, maxPA=5.930e-03, rel_dS=2.142e-02
+  AZ_15   : lambda=0.101 -> 0.153, stable=True, maxPA=4.245e-03, rel_dS=1.476e-02
+  PEDI_01 : lambda=0.300 -> 0.400, stable=True, maxPA=0.000e+00, rel_dS=4.728e-03
+  PEDI_02 : lambda=0.300 -> 0.400, stable=True, maxPA=0.000e+00, rel_dS=8.121e-03
+  TOP     : lambda=0.300 -> 0.400, stable=True, maxPA=0.000e+00, rel_dS=3.181e-03
+next P range     = 0.000000e+00 ~ 1.831987e-01 MPa
+next pressure by group:
+  AZ_01  n=01: P = 1.831987e-01 ~ 1.831987e-01 MPa, P/Pref = 0.1477 ~ 0.1477
+  AZ_02  n=01: P = 1.735052e-01 ~ 1.735052e-01 MPa, P/Pref = 0.1399 ~ 0.1399
+  AZ_03  n=01: P = 1.714112e-01 ~ 1.714112e-01 MPa, P/Pref = 0.1382 ~ 0.1382
+  AZ_04  n=01: P = 1.708252e-01 ~ 1.708252e-01 MPa, P/Pref = 0.1378 ~ 0.1378
+  AZ_05  n=01: P = 1.706593e-01 ~ 1.706593e-01 MPa, P/Pref = 0.1376 ~ 0.1376
+  AZ_06  n=01: P = 1.704661e-01 ~ 1.704661e-01 MPa, P/Pref = 0.1375 ~ 0.1375
+  AZ_07  n=01: P = 1.702138e-01 ~ 1.702138e-01 MPa, P/Pref = 0.1373 ~ 0.1373
+  AZ_08  n=01: P = 1.700077e-01 ~ 1.700077e-01 MPa, P/Pref = 0.1371 ~ 0.1371
+  AZ_09  n=01: P = 1.696986e-01 ~ 1.696986e-01 MPa, P/Pref = 0.1369 ~ 0.1369
+  AZ_10  n=01: P = 1.693510e-01 ~ 1.693510e-01 MPa, P/Pref = 0.1366 ~ 0.1366
+  AZ_11  n=01: P = 1.692390e-01 ~ 1.692390e-01 MPa, P/Pref = 0.1365 ~ 0.1365
+  AZ_12  n=01: P = 1.686328e-01 ~ 1.686328e-01 MPa, P/Pref = 0.1360 ~ 0.1360
+  AZ_13  n=01: P = 1.692789e-01 ~ 1.692789e-01 MPa, P/Pref = 0.1365 ~ 0.1365
+  AZ_14  n=01: P = 1.693327e-01 ~ 1.693327e-01 MPa, P/Pref = 0.1366 ~ 0.1366
+  AZ_15  n=01: P = 1.771116e-01 ~ 1.771116e-01 MPa, P/Pref = 0.1428 ~ 0.1428
+  PEDI_01 n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+  PEDI_02 n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+  TOP    n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+feedback beta    = 1.000000e+00 (no blend)
+all final stable?= False
+[2026-11-30 05:30:46] Abaqus inter-job cooldown: 5.0s
+
+============================================================
+Iteration 3/60
+group lambdas:
+  AZ_01   : lambda=1.531121e-01
+  AZ_02   : lambda=1.531121e-01
+  AZ_03   : lambda=1.531121e-01
+  AZ_04   : lambda=1.531121e-01
+  AZ_05   : lambda=1.531121e-01
+  AZ_06   : lambda=1.531121e-01
+  AZ_07   : lambda=1.531121e-01
+  AZ_08   : lambda=1.531121e-01
+  AZ_09   : lambda=1.531121e-01
+  AZ_10   : lambda=1.531121e-01
+  AZ_11   : lambda=1.531121e-01
+  AZ_12   : lambda=1.531121e-01
+  AZ_13   : lambda=1.531121e-01
+  AZ_14   : lambda=1.531121e-01
+  AZ_15   : lambda=1.531121e-01
+  PEDI_01 : lambda=4.000000e-01
+  PEDI_02 : lambda=4.000000e-01
+  TOP     : lambda=4.000000e-01
+feedback pressure range = 0.000000e+00 ~ 1.831987e-01 MPa
+current pressure by group:
+  AZ_01  n=01: P = 1.831987e-01 ~ 1.831987e-01 MPa, P/Pref = 0.1477 ~ 0.1477
+  AZ_02  n=01: P = 1.735052e-01 ~ 1.735052e-01 MPa, P/Pref = 0.1399 ~ 0.1399
+  AZ_03  n=01: P = 1.714112e-01 ~ 1.714112e-01 MPa, P/Pref = 0.1382 ~ 0.1382
+  AZ_04  n=01: P = 1.708252e-01 ~ 1.708252e-01 MPa, P/Pref = 0.1378 ~ 0.1378
+  AZ_05  n=01: P = 1.706593e-01 ~ 1.706593e-01 MPa, P/Pref = 0.1376 ~ 0.1376
+  AZ_06  n=01: P = 1.704661e-01 ~ 1.704661e-01 MPa, P/Pref = 0.1375 ~ 0.1375
+  AZ_07  n=01: P = 1.702138e-01 ~ 1.702138e-01 MPa, P/Pref = 0.1373 ~ 0.1373
+  AZ_08  n=01: P = 1.700077e-01 ~ 1.700077e-01 MPa, P/Pref = 0.1371 ~ 0.1371
+  AZ_09  n=01: P = 1.696986e-01 ~ 1.696986e-01 MPa, P/Pref = 0.1369 ~ 0.1369
+  AZ_10  n=01: P = 1.693510e-01 ~ 1.693510e-01 MPa, P/Pref = 0.1366 ~ 0.1366
+  AZ_11  n=01: P = 1.692390e-01 ~ 1.692390e-01 MPa, P/Pref = 0.1365 ~ 0.1365
+  AZ_12  n=01: P = 1.686328e-01 ~ 1.686328e-01 MPa, P/Pref = 0.1360 ~ 0.1360
+  AZ_13  n=01: P = 1.692789e-01 ~ 1.692789e-01 MPa, P/Pref = 0.1365 ~ 0.1365
+  AZ_14  n=01: P = 1.693327e-01 ~ 1.693327e-01 MPa, P/Pref = 0.1366 ~ 0.1366
+  AZ_15  n=01: P = 1.771116e-01 ~ 1.771116e-01 MPa, P/Pref = 0.1428 ~ 0.1428
+  PEDI_01 n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+  PEDI_02 n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+  TOP    n=01: P = 0.000000e+00 ~ 0.000000e+00 MPa, P/Pref = 0.0000 ~ 0.0000
+============================================================
+[2026-11-30 05:30:52] Iteration 3: launching Abaqus job J3AZP_iter_003
+GUI INPUT SUBMISSION: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\J3AZP_iter_003.inp SHA256=4d1dded13768521568878818b544eea0888aeb79d821efe3fb1cc7baaf4637b7
+RUN: abaqus job=J3AZP_iter_003 input=J3AZP_iter_003.inp interactive cpus=2 gpus=0 mp_mode=threads
+Analysis initiated from SIMULIA established products
+Abaqus JOB J3AZP_iter_003
+Abaqus 2023
+Abaqus License Manager checked out the following licenses:
+Abaqus/Standard checked out 6 tokens from Flexnet server 192.168.50.248.
+<10 out of 16 licenses remain available>.
+Begin Analysis Input File Processor
+11/30/2026 5:30:55 AM
+Run pre.exe
+11/30/2026 5:30:59 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+11/30/2026 5:30:59 AM
+Run standard.exe
+11/30/2026 5:31:22 AM
+Abaqus Error: Abaqus/Standard Analysis exited with an error - Please see the 
+message file for possible error messages if the file exists.
+Begin SIM Wrap-up
+11/30/2026 5:31:23 AM
+Run SMASimUtility.exe
+11/30/2026 5:31:23 AM
+End SIM Wrap-up
+Abaqus/Analysis exited with errors
+RETURN CODE: 0
+
+--- Recent Abaqus .sta progress for J3AZP_iter_003 ---
+   1    28   3     0     2     2  0.989      0.989      0.0002810 
+   1    29   1     0     2     2  0.990      0.990      0.0004215 
+   1    30   1U    0     1     1  0.990      0.990      0.0006322 
+   1    30   2U    0     1     1  0.990      0.990      0.0001581 
+   1    30   3     0     2     2  0.990      0.990      3.952e-05 
+   1    31   1     0     2     2  0.990      0.990      5.927e-05 
+   1    32   1U    0     1     1  0.990      0.990      8.891e-05 
+   1    32   2U    0     1     1  0.990      0.990      2.223e-05 
+   1    32   3     0     2     2  0.990      0.990      5.557e-06 
+   1    33   1     0     2     2  0.990      0.990      8.335e-06 
+   1    34   1U    0     1     1  0.990      0.990      1.250e-05 
+   1    34   2     0     1     1  0.990      0.990      3.126e-06 
+   1    35   1U    0     1     1  0.990      0.990      4.689e-06 
+   1    35   2     0     1     1  0.990      0.990      1.172e-06 
+   1    36   1     0     1     1  0.990      0.990      1.758e-06 
+   1    37   1U    0     1     1  0.990      0.990      2.637e-06 
+   1    37   2     0     1     1  0.990      0.990      6.593e-07 
+   1    38   1U    0     1     1  0.990      0.990      9.890e-07 
+   1    38   2     0     1     1  0.990      0.990      2.472e-07 
+   1    39   1     0     1     1  0.990      0.990      3.709e-07 
+   1    40   1U    0     1     1  0.990      0.990      5.563e-07 
+   1    40   2     0     1     1  0.990      0.990      1.391e-07 
+   1    41   1U    0     1     1  0.990      0.990      2.086e-07 
+   1    41   2     0     1     1  0.990      0.990      5.215e-08 
+   1    42   1     0     1     1  0.990      0.990      7.823e-08 
+   1    43   1U    0     1     1  0.990      0.990      1.173e-07 
+   1    43   2U    0     1     1  0.990      0.990      2.934e-08 
+   1    43   3U    0     1     1  0.990      0.990      1.000e-08 
+                          
+ THE ANALYSIS HAS NOT BEEN COMPLETED
+
+--- End .sta progress ---
+
+Abaqus job did not complete successfully. Diagnostics:
+
+--- tail of J3AZP_iter_003.dat ---
+          THE MINIMUM TIME INCREMENT ALLOWED IS                1.000E-08
+          THE MAXIMUM TIME INCREMENT ALLOWED IS                 1.00    
+
+          THE HALF-INCREMENT RESIDUALS WILL NOT BE CALCULATED
+
+          INITIAL ACCELERATIONS WILL NOT BE CALCULATED
+          AGGRESSIVE   TIME INCREMENTATION IS USED
+          STEP AMPLITUDE IS                                    RAMP
+
+          LARGE DISPLACEMENT THEORY WILL BE USED
+
+          UNSYMMETRIC MATRIX STORAGE AND SOLUTION WILL BE USED
+
+
+
+                    TOTAL MASS OF MODEL
+
+                      1.9184912E-09
+
+
+                    LOCATION OF THE CENTER OF MASS OF THE MODEL
+
+                      2.6062147E-02       374.5002          2.6062147E-02
+
+
+                    MOMENTS OF INERTIA ABOUT THE ORIGIN
+                           I(XX)               I(YY)               I(ZZ)
+
+                      3.0835393E-04      4.0512068E-05      3.0835393E-04
+
+
+                    PRODUCTS OF INERTIA ABOUT THE ORIGIN
+                           I(XY)               I(XZ)               I(YZ)
+
+                     -7.5000000E-09       0.000000           0.000000    
+
+
+                    MOMENTS OF INERTIA ABOUT THE CENTER OF MASS
+                           I(XX)               I(YY)               I(ZZ)
+
+                      3.9284749E-05      4.0512066E-05      3.9284749E-05
+
+
+                    PRODUCTS OF INERTIA ABOUT THE CENTER OF MASS
+                           I(XY)               I(XZ)               I(YZ)
+
+                      1.1225011E-08      1.3031074E-12      1.8725011E-08
+  
+                   M E M O R Y   E S T I M A T E
+  
+ PROCESS      FLOATING PT       MINIMUM MEMORY        MEMORY TO
+              OPERATIONS           REQUIRED          MINIMIZE I/O
+             PER ITERATION           (MB)               (MB)
+  
+     1          1.27E+06               18                 26
+  
+ NOTE:
+      (1) SINCE ABAQUS DOES NOT PRE-ALLOCATE MEMORY AND ONLY ALLOCATES MEMORY AS NEEDED DURING THE ANALYSIS,
+          THE MEMORY REQUIREMENT PRINTED HERE CAN ONLY BE VIEWED AS A GENERAL GUIDELINE BASED ON THE BEST
+          KNOWLEDGE AVAILABLE AT THE BEGINNING OF A STEP BEFORE THE SOLUTION PROCESS HAS BEGUN.
+      (2) THE ESTIMATE IS NORMALLY UPDATED AT THE BEGINNING OF EVERY STEP. IT IS THE MAXIMUM VALUE OF THE
+          ESTIMATE FROM THE CURRENT STEP TO THE LAST STEP OF THE ANALYSIS, WITH UNSYMMETRIC SOLUTION TAKEN
+          INTO ACCOUNT IF APPLICABLE. 
+      (3) SINCE THE ESTIMATE IS BASED ON THE ACTIVE DEGREES OF FREEDOM IN THE FIRST ITERATION OF THE 
+          CURRENT STEP, THE MEMORY ESTIMATE MIGHT BE SIGNIFICANTLY DIFFERENT THAN ACTUAL USAGE FOR 
+          PROBLEMS WITH SUBSTANTIAL CHANGES IN ACTIVE DEGREES OF FREEDOM BETWEEN STEPS (OR EVEN WITHIN
+          THE SAME STEP). EXAMPLES ARE: PROBLEMS WITH SIGNIFICANT CONTACT CHANGES, PROBLEMS WITH MODEL
+          CHANGE, PROBLEMS WITH BOTH STATIC STEP AND STEADY STATE DYNAMIC PROCEDURES WHERE ACOUSTIC 
+          ELEMENTS WILL ONLY BE ACTIVATED IN THE STEADY STATE DYNAMIC STEPS.
+      (4) FOR MULTI-PROCESS EXECUTION, THE ESTIMATED VALUE OF FLOATING POINT OPERATIONS FOR EACH PROCESS
+          IS BASED ON AN INITIAL SCHEDULING OF OPERATIONS AND MIGHT NOT REFLECT THE ACTUAL FLOATING 
+          POINT OPERATIONS COMPLETED ON EACH PROCESS. OPERATIONS ARE DYNAMICALLY BALANCED DURING EXECUTION, 
+          SO THE ACTUAL BALANCE OF OPERATIONS BETWEEN PROCESSES IS EXPECTED TO BE BETTER THAN THE ESTIMATE
+          PRINTED HERE.
+      (5) THE UPPER LIMIT OF MEMORY THAT CAN BE ALLOCATED BY ABAQUS WILL IN GENERAL DEPEND ON THE VALUE OF
+          THE "MEMORY" PARAMETER AND THE AMOUNT OF PHYSICAL MEMORY AVAILABLE ON THE MACHINE. PLEASE SEE
+          THE "ABAQUS ANALYSIS USER'S MANUAL" FOR MORE DETAILS. THE ACTUAL USAGE OF MEMORY AND OF DISK
+          SPACE FOR SCRATCH DATA WILL DEPEND ON THIS UPPER LIMIT AS WELL AS THE MEMORY REQUIRED TO MINIMIZE
+          I/O. IF THE MEMORY UPPER LIMIT IS GREATER THAN THE MEMORY REQUIRED TO MINIMIZE I/O, THEN THE ACTUAL
+          MEMORY USAGE WILL BE CLOSE TO THE ESTIMATED "MEMORY TO MINIMIZE I/O" VALUE, AND THE SCRATCH DISK
+          USAGE WILL BE CLOSE-TO-ZERO; OTHERWISE, THE ACTUAL MEMORY USED WILL BE CLOSE TO THE PREVIOUSLY
+          MENTIONED MEMORY LIMIT, AND THE SCRATCH DISK USAGE WILL BE ROUGHLY PROPORTIONAL TO THE DIFFERENCE
+          BETWEEN THE ESTIMATED "MEMORY TO MINIMIZE I/O" AND THE MEMORY UPPER LIMIT. HOWEVER ACCURATE
+          ESTIMATE OF THE SCRATCH DISK SPACE IS NOT POSSIBLE.
+      (6) USING "*RESTART, WRITE" CAN GENERATE A LARGE AMOUNT OF DATA WRITTEN IN THE WORK DIRECTORY.
+
+
+
+                              ANALYSIS COMPLETE
+                              WITH      2 ERROR MESSAGES ON THE MSG FILE
+                              AND      44 WARNING MESSAGES ON THE MSG FILE
+                                        6 WARNINGS ARE FOR NEGATIVE EIGENVALUES
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =      18.    
+       SYSTEM TIME (SEC)    =      2.1    
+       TOTAL CPU TIME (SEC) =      20.    
+       WALLCLOCK TIME (SEC) =           15
+
+
+--- tail of J3AZP_iter_003.msg ---
+     CHECK POINT  END OF SOLVER       
+
+       ELAPSED USER TIME (SEC)      =  0.10000    
+       ELAPSED SYSTEM TIME (SEC)    =   0.0000    
+       ELAPSED TOTAL CPU TIME (SEC) =  0.10000    
+       ELAPSED WALLCLOCK TIME (SEC) =            0
+
+               CONVERGENCE CHECKS FOR EQUILIBRIUM ITERATION     1
+
+
+ AVERAGE FORCE                       180.       TIME AVG. FORCE        112.    
+ LARGEST RESIDUAL FORCE            -5.758E-06   AT NODE        214   DOF  2
+   INSTANCE: PART-2-1                                                                        
+ LARGEST INCREMENT OF DISP.         1.601E-06   AT NODE        821   DOF  2
+   INSTANCE: PART-2-1                                                                        
+ LARGEST CORRECTION TO DISP.        3.960E-09   AT NODE        731   DOF  1
+   INSTANCE: PART-2-1                                                                        
+          THE FORCE     EQUILIBRIUM EQUATIONS HAVE CONVERGED
+
+ AVERAGE MOMENT                     4.233E+03   TIME AVG. MOMENT      2.584E+03
+ LARGEST RESIDUAL MOMENT            8.171E-07   AT NODE        817   DOF  6
+   INSTANCE: PART-2-1                                                                        
+ LARGEST INCREMENT OF ROTATION      1.161E-07   AT NODE        180   DOF  6
+   INSTANCE: PART-2-1                                                                        
+ LARGEST CORRECTION TO ROTATION     4.963E-09   AT NODE        817   DOF  6
+   INSTANCE: PART-2-1                                                                        
+          THE MOMENT    EQUILIBRIUM RESPONSE WAS LINEAR IN THIS INCREMENT
+          TIME INCREMENT MAY NOW INCREASE TO    1.173E-07
+
+ ITERATION SUMMARY FOR THE INCREMENT:   1 TOTAL ITERATIONS, OF WHICH
+   0 ARE SEVERE DISCONTINUITY ITERATIONS AND  1 ARE EQUILIBRIUM ITERATIONS.
+
+ TIME INCREMENT COMPLETED  7.823E-08,  FRACTION OF STEP COMPLETED  0.990    
+ STEP TIME COMPLETED       0.990    ,  TOTAL TIME COMPLETED        0.990    
+
+
+  INCREMENT    43 STARTS. ATTEMPT NUMBER  1, TIME INCREMENT  1.173E-07
+
+ ***WARNING: EXCESSIVE DISTORTION OR EXCESSIVE ROTATION OF THE NORMAL IN 1 
+             SHELL ELEMENTS
+ 
+
+ ***NOTE: ELEMENTS ARE DISTORTING EXCESSIVELY. CONVERGENCE IS JUDGED UNLIKELY.
+
+ ***WARNING: CONVERGENCE JUDGED UNLIKELY.  INCREMENT WILL BE ATTEMPTED AGAIN 
+             WITH A TIME INCREMENT OF 2.93366E-08
+
+
+  INCREMENT    43 STARTS. ATTEMPT NUMBER  2, TIME INCREMENT  2.934E-08
+
+ ***WARNING: EXCESSIVE DISTORTION OR EXCESSIVE ROTATION OF THE NORMAL IN 1 
+             SHELL ELEMENTS
+ 
+
+ ***NOTE: ELEMENTS ARE DISTORTING EXCESSIVELY. CONVERGENCE IS JUDGED UNLIKELY.
+
+ ***WARNING: CONVERGENCE JUDGED UNLIKELY.  INCREMENT WILL BE ATTEMPTED AGAIN 
+             WITH A TIME INCREMENT OF 1.00000E-08
+
+
+  INCREMENT    43 STARTS. ATTEMPT NUMBER  3, TIME INCREMENT  1.000E-08
+
+ ***WARNING: EXCESSIVE DISTORTION OR EXCESSIVE ROTATION OF THE NORMAL IN 1 
+             SHELL ELEMENTS
+ 
+
+ ***NOTE: ELEMENTS ARE DISTORTING EXCESSIVELY. CONVERGENCE IS JUDGED UNLIKELY.
+ 
+
+ ***ERROR: TIME INCREMENT REQUIRED IS LESS THAN THE MINIMUM SPECIFIED
+
+ ***ERROR: THE ANALYSIS HAS BEEN TERMINATED DUE TO PREVIOUS ERRORS. ALL OUTPUT 
+           REQUESTS HAVE BEEN WRITTEN FOR THE LAST CONVERGED INCREMENT.
+
+
+
+     ANALYSIS SUMMARY:
+     TOTAL OF         43  INCREMENTS
+                      20  CUTBACKS IN AUTOMATIC INCREMENTATION
+                     100  ITERATIONS INCLUDING CONTACT ITERATIONS IF PRESENT
+                     100  PASSES THROUGH THE EQUATION SOLVER OF WHICH 
+                     100  INVOLVE MATRIX DECOMPOSITION, INCLUDING
+                       0  DECOMPOSITION(S) OF THE MASS MATRIX
+                       1  REORDERING OF EQUATIONS TO MINIMIZE WAVEFRONT
+                       7  ADDITIONAL RESIDUAL EVALUATIONS FOR LINE SEARCHES
+                       3  ADDITIONAL OPERATOR EVALUATIONS FOR LINE SEARCHES
+                       0  WARNING MESSAGES DURING USER INPUT PROCESSING
+                      44  WARNING MESSAGES DURING ANALYSIS
+                       0  ANALYSIS WARNINGS ARE NUMERICAL PROBLEM MESSAGES
+                       6  ANALYSIS WARNINGS ARE NEGATIVE EIGENVALUE MESSAGES
+                       2  ERROR MESSAGES
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =      18.    
+       SYSTEM TIME (SEC)    =      2.1    
+       TOTAL CPU TIME (SEC) =      20.    
+       WALLCLOCK TIME (SEC) =           15
+       MEMORY PEAK (GB)     =            0
+
+
+--- tail of J3AZP_iter_003.sta ---
+ Abaqus/Standard 2023                  DATE 30-Nov-2026 TIME 05:31:02
+ SUMMARY OF JOB INFORMATION:
+ STEP  INC ATT SEVERE EQUIL TOTAL  TOTAL      STEP       INC OF       DOF    IF
+               DISCON ITERS ITERS  TIME/    TIME/LPF    TIME/LPF    MONITOR RIKS
+               ITERS               FREQ
+   1     1   1     0     4     4  0.00100    0.00100    0.001000  
+   1     2   1     0     1     1  0.00200    0.00200    0.001000  
+   1     3   1     0     1     1  0.00350    0.00350    0.001500  
+   1     4   1     0     3     3  0.00575    0.00575    0.002250  
+   1     5   1     0     1     1  0.00913    0.00913    0.003375  
+   1     6   1     0     2     2  0.0142     0.0142     0.005063  
+   1     7   1     0     3     3  0.0218     0.0218     0.007594  
+   1     8   1     0     3     3  0.0332     0.0332     0.01139   
+   1     9   1     0     2     2  0.0503     0.0503     0.01709   
+   1    10   1     0     2     2  0.0759     0.0759     0.02563   
+   1    11   1     0     3     3  0.114      0.114      0.03844   
+   1    12   1     0     3     3  0.172      0.172      0.05767   
+   1    13   1     0     3     3  0.258      0.258      0.08650   
+   1    14   1     0     7     7  0.388      0.388      0.1297    
+   1    15   1U    0     7     7  0.388      0.388      0.1297    
+   1    15   2     0     2     2  0.421      0.421      0.03244   
+   1    16   1     0     2     2  0.453      0.453      0.03244   
+   1    17   1     0     3     3  0.502      0.502      0.04865   
+   1    18   1     0     3     3  0.575      0.575      0.07298   
+   1    19   1     0     3     3  0.684      0.684      0.1095    
+   1    20   1     0     4     4  0.848      0.848      0.1642    
+   1    21   1U    0     1     1  0.848      0.848      0.1516    
+   1    21   2     0     3     3  0.886      0.886      0.03789   
+   1    22   1     0     3     3  0.943      0.943      0.05684   
+   1    23   1U    0     1     1  0.943      0.943      0.05684   
+   1    23   2     0     3     3  0.957      0.957      0.01421   
+   1    24   1     0     3     3  0.979      0.979      0.02131   
+   1    25   1U    0     1     1  0.979      0.979      0.02131   
+   1    25   2     0     2     2  0.984      0.984      0.005329  
+   1    26   1U    0     1     1  0.984      0.984      0.007993  
+   1    26   2     0     1     1  0.986      0.986      0.001998  
+   1    27   1     0     2     2  0.989      0.989      0.002997  
+   1    28   1U    0     1     1  0.989      0.989      0.004496  
+   1    28   2U    0     1     1  0.989      0.989      0.001124  
+   1    28   3     0     2     2  0.989      0.989      0.0002810 
+   1    29   1     0     2     2  0.990      0.990      0.0004215 
+   1    30   1U    0     1     1  0.990      0.990      0.0006322 
+   1    30   2U    0     1     1  0.990      0.990      0.0001581 
+   1    30   3     0     2     2  0.990      0.990      3.952e-05 
+   1    31   1     0     2     2  0.990      0.990      5.927e-05 
+   1    32   1U    0     1     1  0.990      0.990      8.891e-05 
+   1    32   2U    0     1     1  0.990      0.990      2.223e-05 
+   1    32   3     0     2     2  0.990      0.990      5.557e-06 
+   1    33   1     0     2     2  0.990      0.990      8.335e-06 
+   1    34   1U    0     1     1  0.990      0.990      1.250e-05 
+   1    34   2     0     1     1  0.990      0.990      3.126e-06 
+   1    35   1U    0     1     1  0.990      0.990      4.689e-06 
+   1    35   2     0     1     1  0.990      0.990      1.172e-06 
+   1    36   1     0     1     1  0.990      0.990      1.758e-06 
+   1    37   1U    0     1     1  0.990      0.990      2.637e-06 
+   1    37   2     0     1     1  0.990      0.990      6.593e-07 
+   1    38   1U    0     1     1  0.990      0.990      9.890e-07 
+   1    38   2     0     1     1  0.990      0.990      2.472e-07 
+   1    39   1     0     1     1  0.990      0.990      3.709e-07 
+   1    40   1U    0     1     1  0.990      0.990      5.563e-07 
+   1    40   2     0     1     1  0.990      0.990      1.391e-07 
+   1    41   1U    0     1     1  0.990      0.990      2.086e-07 
+   1    41   2     0     1     1  0.990      0.990      5.215e-08 
+   1    42   1     0     1     1  0.990      0.990      7.823e-08 
+   1    43   1U    0     1     1  0.990      0.990      1.173e-07 
+   1    43   2U    0     1     1  0.990      0.990      2.934e-08 
+   1    43   3U    0     1     1  0.990      0.990      1.000e-08 
+                          
+ THE ANALYSIS HAS NOT BEEN COMPLETED
+
+
+--- tail of J3AZP_iter_003.log ---
+<file not found or empty>
+RETURN CODE: 0
+31b file-based classification: REMESHABLE_ANALYSIS_FAILURE
+31b launcher return code (advisory only): 0
+31b remeshable failure: J3AZP_iter_003
+Target instance: Part-2-1
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" probe "J3AZP_iter_003" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\J3AZP_iter_003.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V60_CURRENT_STATE.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V82_PROBE_J3AZP_iter_003.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+V82 ODB probe: phase=COUPLED_PREPLASTIC overshoot=False selected_frame=43/43
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" report_failed "J3AZP_iter_003" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\IMMUTABLE_SOURCE_Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\__NO_PREVIOUS_HANDOFF__.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+IMMUTABLE L0 loaded from PREPARED_SOURCE_Job-3.inp
+  AZ_01: L0=9.0000041474809223e+00
+  AZ_02: L0=8.9868016639114696e+00
+  AZ_03: L0=8.9868025297919854e+00
+  AZ_04: L0=8.9868016639139565e+00
+  AZ_05: L0=8.9868316199388651e+00
+  AZ_06: L0=8.9868326184706344e+00
+  AZ_07: L0=8.9868006653788850e+00
+  AZ_08: L0=8.9868016638972428e+00
+  AZ_09: L0=8.9868316199640876e+00
+  AZ_10: L0=8.9868025297912304e+00
+  AZ_11: L0=8.9868016639138997e+00
+  AZ_12: L0=8.9868316199640859e+00
+  AZ_13: L0=8.9868016639138997e+00
+  AZ_14: L0=8.9868016639121677e+00
+  AZ_15: L0=6.2950526869763754e+00
+  PEDI_01: L0=2.1366239646027094e+02
+  PEDI_02: L0=4.1059998000000007e+01
+  TOP: L0=1.6339999400000002e+02
+V60 target instance: Part-2-1
+V48 FAILED-STATE REPORT
+Source job/frame : J3AZP_iter_003, Step-1/43, t=9.89832699e-01
+Accepted factor  : 9.89832699e-01 (RAMP)
+State source     : state_json:V60_STATE_J3AZP_iter_003.json
+
+GROUP LENGTHS
+  AZ       L0=1.32123600e+02, L=1.39279771e+02, L/L0=1.05416270e+00, eng=+5.416270e-02, log=+5.274680e-02, t/t0=8.99880224e-01
+  PEDI_01  L0=2.13662396e+02, L=2.16804712e+02, L/L0=1.01470692e+00, eng=+1.470692e-02, log=+1.459982e-02, t/t0=9.71222552e-01
+  PEDI_02  L0=4.10599980e+01, L=4.20249379e+01, L/L0=1.02350073e+00, eng=+2.350073e-02, log=+2.322884e-02, t/t0=9.54604960e-01
+  TOP      L0=1.63399994e+02, L=1.64954211e+02, L/L0=1.00951173e+00, eng=+9.511731e-03, log=+9.466779e-03, t/t0=9.81244556e-01
+  AZ_LOCAL_01 L0=9.00000415e+00, L=9.07440317e+00, L/L0=1.00826655e+00, eng=+8.266554e-03, log=+8.232573e-03, t/t0=9.83669663e-01
+  AZ_LOCAL_02 L0=8.98680166e+00, L=9.39234431e+00, L/L0=1.04512647e+00, eng=+4.512647e-02, log=+4.413790e-02, t/t0=9.15508338e-01
+  AZ_LOCAL_03 L0=8.98680253e+00, L=9.47267617e+00, L/L0=1.05406524e+00, eng=+5.406524e-02, log=+5.265435e-02, t/t0=9.00046642e-01
+  AZ_LOCAL_04 L0=8.98680166e+00, L=9.49402620e+00, L/L0=1.05644105e+00, eng=+5.644105e-02, log=+5.490576e-02, t/t0=8.96002998e-01
+  AZ_LOCAL_05 L0=8.98683162e+00, L=9.49578761e+00, L/L0=1.05663353e+00, eng=+5.663353e-02, log=+5.508794e-02, t/t0=8.95676593e-01
+  AZ_LOCAL_06 L0=8.98683262e+00, L=9.49801192e+00, L/L0=1.05688092e+00, eng=+5.688092e-02, log=+5.532204e-02, t/t0=8.95257329e-01
+  AZ_LOCAL_07 L0=8.98680067e+00, L=9.50262263e+00, L/L0=1.05739773e+00, eng=+5.739773e-02, log=+5.581092e-02, t/t0=8.94382415e-01
+  AZ_LOCAL_08 L0=8.98680166e+00, L=9.50895352e+00, L/L0=1.05810208e+00, eng=+5.810208e-02, log=+5.647681e-02, t/t0=8.93192084e-01
+  AZ_LOCAL_09 L0=8.98683162e+00, L=9.52058403e+00, L/L0=1.05939272e+00, eng=+5.939272e-02, log=+5.769584e-02, t/t0=8.91017079e-01
+  AZ_LOCAL_10 L0=8.98680253e+00, L=9.53484611e+00, L/L0=1.06098316e+00, eng=+6.098316e-02, log=+5.919598e-02, t/t0=8.88347781e-01
+  AZ_LOCAL_11 L0=8.98680166e+00, L=9.54778417e+00, L/L0=1.06242293e+00, eng=+6.242293e-02, log=+6.055208e-02, t/t0=8.85941667e-01
+  AZ_LOCAL_12 L0=8.98683162e+00, L=9.57049817e+00, L/L0=1.06494687e+00, eng=+6.494687e-02, log=+6.292491e-02, t/t0=8.81747264e-01
+  AZ_LOCAL_13 L0=8.98680166e+00, L=9.56449271e+00, L/L0=1.06428216e+00, eng=+6.428216e-02, log=+6.230055e-02, t/t0=8.82849007e-01
+  AZ_LOCAL_14 L0=8.98680166e+00, L=9.55427903e+00, L/L0=1.06314564e+00, eng=+6.314564e-02, log=+6.123210e-02, t/t0=8.84737576e-01
+  AZ_LOCAL_15 L0=6.29505269e+00, L=6.54846141e+00, L/L0=1.04025522e+00, eng=+4.025522e-02, log=+3.946609e-02, t/t0=9.24102602e-01
+
+AZ ACTUAL PEEQ STATISTICS (LEGACY DIAGNOSTIC; V81 LOCAL POLICY BELOW USES EACH AZ_LOCAL_XX INDEPENDENTLY)
+  overall: n=132, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  ELASTIC_NO_PEEQ: n=132, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+
+PRESSURE HANDOFF
+  AZ_p_surface_01            previous_base=0.00000000e+00, endpoint_delta=1.83198750e-01, accepted_factor=9.89832699e-01, new_base=1.81336113e-01
+  AZ_p_surface_02            previous_base=0.00000000e+00, endpoint_delta=1.73505151e-01, accepted_factor=9.89832699e-01, new_base=1.71741072e-01
+  AZ_p_surface_03            previous_base=0.00000000e+00, endpoint_delta=1.71411210e-01, accepted_factor=9.89832699e-01, new_base=1.69668421e-01
+  AZ_p_surface_04            previous_base=0.00000000e+00, endpoint_delta=1.70825205e-01, accepted_factor=9.89832699e-01, new_base=1.69088374e-01
+  AZ_p_surface_05            previous_base=0.00000000e+00, endpoint_delta=1.70659260e-01, accepted_factor=9.89832699e-01, new_base=1.68924116e-01
+  AZ_p_surface_06            previous_base=0.00000000e+00, endpoint_delta=1.70466065e-01, accepted_factor=9.89832699e-01, new_base=1.68732885e-01
+  AZ_p_surface_07            previous_base=0.00000000e+00, endpoint_delta=1.70213783e-01, accepted_factor=9.89832699e-01, new_base=1.68483168e-01
+  AZ_p_surface_08            previous_base=0.00000000e+00, endpoint_delta=1.70007681e-01, accepted_factor=9.89832699e-01, new_base=1.68279162e-01
+  AZ_p_surface_09            previous_base=0.00000000e+00, endpoint_delta=1.69698591e-01, accepted_factor=9.89832699e-01, new_base=1.67973214e-01
+  AZ_p_surface_10            previous_base=0.00000000e+00, endpoint_delta=1.69350970e-01, accepted_factor=9.89832699e-01, new_base=1.67629128e-01
+  AZ_p_surface_11            previous_base=0.00000000e+00, endpoint_delta=1.69239032e-01, accepted_factor=9.89832699e-01, new_base=1.67518328e-01
+  AZ_p_surface_12            previous_base=0.00000000e+00, endpoint_delta=1.68632752e-01, accepted_factor=9.89832699e-01, new_base=1.66918212e-01
+  AZ_p_surface_13            previous_base=0.00000000e+00, endpoint_delta=1.69278879e-01, accepted_factor=9.89832699e-01, new_base=1.67557770e-01
+  AZ_p_surface_14            previous_base=0.00000000e+00, endpoint_delta=1.69332721e-01, accepted_factor=9.89832699e-01, new_base=1.67611064e-01
+  AZ_p_surface_15            previous_base=0.00000000e+00, endpoint_delta=1.77111604e-01, accepted_factor=9.89832699e-01, new_base=1.75310857e-01
+  PEDI_p_surface_01          previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=9.89832699e-01, new_base=0.00000000e+00
+  PEDI_p_surface_02          previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=9.89832699e-01, new_base=0.00000000e+00
+  top_surface_p              previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=9.89832699e-01, new_base=0.00000000e+00
+
+Files:
+  V48_HANDOFF.json
+  V48_GROUP_LENGTH_LAST_CONVERGED.csv
+  V48_AZ_PEEQ_LAST_CONVERGED.csv
+  V48_SUGGESTED_PLASTIC_TABLES.txt
+V81 LOCAL FAILED-STATE HANDOFF COMPLETE
+failed job=J3AZP_iter_003
+immutable Job-3=D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\IMMUTABLE_SOURCE_Job-3.inp
+local regions=15
+plastic-capable regions=[]
+Job-3 nonplastic pedi-lineage regions=['AZ_01', 'AZ_02', 'AZ_03', 'AZ_04', 'AZ_05', 'AZ_06', 'AZ_07', 'AZ_08', 'AZ_09', 'AZ_10', 'AZ_11', 'AZ_12', 'AZ_13', 'AZ_14', 'AZ_15']
+local plastic table materials=0
+local thickness rows=30
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" pbase_audit NONE "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\J3AZP_iter_003.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V77_INITIAL_PBASE_HANDOFF_AUDIT.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+V77 PBASE HANDOFF AUDIT
+STATUS: PASS
+accepted_factor=9.8983269929885864e-01
+AZ_p_surface_01          old= 0.00000000e+00 endpoint= 1.83198750e-01 expected= 1.81336113e-01 actual= 1.81336113e-01 err= 0.000e+00
+AZ_p_surface_02          old= 0.00000000e+00 endpoint= 1.73505151e-01 expected= 1.71741072e-01 actual= 1.71741072e-01 err= 0.000e+00
+AZ_p_surface_03          old= 0.00000000e+00 endpoint= 1.71411210e-01 expected= 1.69668421e-01 actual= 1.69668421e-01 err= 0.000e+00
+AZ_p_surface_04          old= 0.00000000e+00 endpoint= 1.70825205e-01 expected= 1.69088374e-01 actual= 1.69088374e-01 err= 0.000e+00
+AZ_p_surface_05          old= 0.00000000e+00 endpoint= 1.70659260e-01 expected= 1.68924116e-01 actual= 1.68924116e-01 err= 0.000e+00
+AZ_p_surface_06          old= 0.00000000e+00 endpoint= 1.70466065e-01 expected= 1.68732885e-01 actual= 1.68732885e-01 err= 0.000e+00
+AZ_p_surface_07          old= 0.00000000e+00 endpoint= 1.70213783e-01 expected= 1.68483168e-01 actual= 1.68483168e-01 err= 0.000e+00
+AZ_p_surface_08          old= 0.00000000e+00 endpoint= 1.70007681e-01 expected= 1.68279162e-01 actual= 1.68279162e-01 err= 0.000e+00
+AZ_p_surface_09          old= 0.00000000e+00 endpoint= 1.69698591e-01 expected= 1.67973214e-01 actual= 1.67973214e-01 err= 0.000e+00
+AZ_p_surface_10          old= 0.00000000e+00 endpoint= 1.69350970e-01 expected= 1.67629128e-01 actual= 1.67629128e-01 err= 0.000e+00
+AZ_p_surface_11          old= 0.00000000e+00 endpoint= 1.69239032e-01 expected= 1.67518328e-01 actual= 1.67518328e-01 err= 0.000e+00
+AZ_p_surface_12          old= 0.00000000e+00 endpoint= 1.68632752e-01 expected= 1.66918212e-01 actual= 1.66918212e-01 err= 0.000e+00
+AZ_p_surface_13          old= 0.00000000e+00 endpoint= 1.69278879e-01 expected= 1.67557770e-01 actual= 1.67557770e-01 err= 0.000e+00
+AZ_p_surface_14          old= 0.00000000e+00 endpoint= 1.69332721e-01 expected= 1.67611064e-01 actual= 1.67611064e-01 err= 0.000e+00
+AZ_p_surface_15          old= 0.00000000e+00 endpoint= 1.77111604e-01 expected= 1.75310857e-01 actual= 1.75310857e-01 err= 0.000e+00
+PEDI_p_surface_01        old= 0.00000000e+00 endpoint= 0.00000000e+00 expected= 0.00000000e+00 actual= 0.00000000e+00 err= 0.000e+00
+PEDI_p_surface_02        old= 0.00000000e+00 endpoint= 0.00000000e+00 expected= 0.00000000e+00 actual= 0.00000000e+00 err= 0.000e+00
+top_surface_p            old= 0.00000000e+00 endpoint= 0.00000000e+00 expected= 0.00000000e+00 actual= 0.00000000e+00 err= 0.000e+00
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" remesh "J3AZP_iter_003" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\J3AZP_iter_003.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V71_INITIAL_REMESH_RAW" 2 RESET_ONLY "Part-2-1"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+========================================================================
+V60 SAX1 remesh/state input generated
+Source job       : J3AZP_iter_003
+Source step/frame: Step-1 43 time= 0.989832699299
+Target instance  : Part-2-1
+State mode       : RESET_ONLY
+Nodes            : 832 -> 944
+Elements         : 996 -> 1108
+Refined parents  : 105
+Output input     : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V71_INITIAL_REMESH_RAW.inp
+Result file      : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V71_INITIAL_REMESH_RAW_REMESH_RESULT.txt
+Direction map    : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V71_INITIAL_REMESH_RAW_REMESH_MAP.json
+========================================================================
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V71_INITIAL_REMESH_RAW.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\IMMUTABLE_SOURCE_Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_INITIAL_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V81_INITIAL_LOCAL_SECTION_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+V81 local section/material split: ALREADY_SPLIT_VALIDATED
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_INITIAL_LOCAL_SECTIONS.inp
+Audit : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V81_INITIAL_LOCAL_SECTION_AUDIT.json
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\J3AZP_iter_003.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\IMMUTABLE_SOURCE_Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V81_INITIAL_FAILED_INPUT_SPLIT_FOR_AUDIT.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V81_INITIAL_FAILED_INPUT_SPLIT_FOR_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+V81 local section/material split: ALREADY_SPLIT_VALIDATED
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V81_INITIAL_FAILED_INPUT_SPLIT_FOR_AUDIT.inp
+Audit : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V81_INITIAL_FAILED_INPUT_SPLIT_FOR_AUDIT.json
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" apply_plastic "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_INITIAL_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V60_MATERIAL_TRANSFER.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_INITIAL_MATERIALS.inp"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+V60 material models applied to exact material names: []
+Exact material-model block count audit: PASS
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_INITIAL_MATERIALS.inp
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" apply_thickness "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_INITIAL_MATERIALS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V60_JOB3_BASED_THICKNESS.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_AUTO_FROM_31B.inp" STRICT
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+V60 Job-3-based thickness applied: 30 rows
+Strict exact-row audit: PASS
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_AUTO_FROM_31B.inp
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V58_REMESH.py" audit_remesh "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V81_INITIAL_FAILED_INPUT_SPLIT_FOR_AUDIT.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\Job-3new_AUTO_FROM_31B.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V48_GROUP_LENGTH_LAST_CONVERGED.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V77_STAGE_000_FAILED_FRAME_TO_START_LENGTH_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda\V71_INITIAL_REMESH_RAW_REMESH_MAP.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\A31\v31b_openL_noblend_PEDI2_groupLambda
+V78 LOCAL-AZ PREVIOUS-FAILED-FRAME TO NEW-STAGE LENGTH / NAME / DIRECTION AUDIT
+STATUS: PASS
+materials=35 sections=19 surfaces=18
+AZ_L_sur_TOTAL     failed= 1.392797711670e+02 new= 1.392797711670e+02 rel= 4.081e-16
+PEDI_L_sur_01      failed= 2.168047115528e+02 new= 2.168047115528e+02 rel= 2.622e-16
+PEDI_L_sur_02      failed= 4.202493792909e+01 new= 4.202493792909e+01 rel= 0.000e+00
+top_L_sur          failed= 1.649542107582e+02 new= 1.649542107582e+02 rel= 0.000e+00
+AZ_L_sur_01        failed= 9.074403169579e+00 new= 9.074403169579e+00 rel= 1.958e-16
+AZ_L_sur_02        failed= 9.392344313352e+00 new= 9.392344313352e+00 rel= 0.000e+00
+AZ_L_sur_03        failed= 9.472676171963e+00 new= 9.472676171963e+00 rel= 0.000e+00
+AZ_L_sur_04        failed= 9.494026197225e+00 new= 9.494026197225e+00 rel= 0.000e+00
+AZ_L_sur_05        failed= 9.495787608572e+00 new= 9.495787608572e+00 rel= 1.871e-16
+AZ_L_sur_06        failed= 9.498011922196e+00 new= 9.498011922196e+00 rel= 0.000e+00
+AZ_L_sur_07        failed= 9.502622632939e+00 new= 9.502622632939e+00 rel= 0.000e+00
+AZ_L_sur_08        failed= 9.508953516127e+00 new= 9.508953516127e+00 rel= 0.000e+00
+AZ_L_sur_09        failed= 9.520584027034e+00 new= 9.520584027034e+00 rel= 0.000e+00
+AZ_L_sur_10        failed= 9.534846107464e+00 new= 9.534846107464e+00 rel= 0.000e+00
+AZ_L_sur_11        failed= 9.547784173869e+00 new= 9.547784173869e+00 rel= 0.000e+00
+AZ_L_sur_12        failed= 9.570498166866e+00 new= 9.570498166866e+00 rel= 0.000e+00
+AZ_L_sur_13        failed= 9.564492713066e+00 new= 9.564492713066e+00 rel= 0.000e+00
+AZ_L_sur_14        failed= 9.554279034581e+00 new= 9.554279034581e+00 rel= 1.859e-16
+AZ_L_sur_15        failed= 6.548461412153e+00 new= 6.548461412153e+00 rel= 0.000e+00
+RETURN CODE: 0
+RUN: abaqus python "V58_MAIN.py" chain
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69
+==============================================================================
+V69 STRICT LAST-CONVERGED STAGE CHAIN FULL AUTO START
+Model folder: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69
+Immutable Job-3: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\Job-3.inp
+Starting Job-3new: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\Job-3new.inp
+Starting handoff: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V48_HANDOFF.json
+Target instance: Part-2-1
+New run root: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain
+Stage 0 alone may use the model-folder Job-3new.inp. Stage 1+ must use the immediately preceding failed stage's selected last-converged ODB frame remeshed into a new stress-free input. Job-3.inp is never used as a geometry source.
+Material before transition: linear Elastic plus original Plastic tables.
+PEEQ onset enabled; configured softening factors: CW=0.36, cuticle=0.45.
+Stages follow accepted numerical remesh and common material-transition lineage.
+==============================================================================
+
+==============================================================================
+V69 FULLY AUTOMATIC STAGE 0
+ACTUAL geometry source: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\Job-3new.inp
+Geometry source type  : INITIAL_MODEL_FOLDER_JOB3NEW
+Canonical stage alias : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\Job-3new.inp
+Storage class         : CHAIN
+NOTE: the name Job-3new.inp inside a stage is only an alias for the source above.
+==============================================================================
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\V58_FEEDBACK.py" stage
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" probe "J3AZP_CASE_RB68_iter_007" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\J3AZP_CASE_RB68_iter_007.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V60_CURRENT_STATE.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V82_PROBE_J3AZP_CASE_RB68_iter_007.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+V82 ODB probe: phase=COUPLED_PREPLASTIC overshoot=False selected_frame=34/34
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" report_failed "J3AZP_CASE_RB68_iter_007" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+IMMUTABLE L0 loaded from PREPARED_SOURCE_Job-3.inp
+  AZ_01: L0=9.0000041474809223e+00
+  AZ_02: L0=8.9868016639114696e+00
+  AZ_03: L0=8.9868025297919854e+00
+  AZ_04: L0=8.9868016639139565e+00
+  AZ_05: L0=8.9868316199388651e+00
+  AZ_06: L0=8.9868326184706344e+00
+  AZ_07: L0=8.9868006653788850e+00
+  AZ_08: L0=8.9868016638972428e+00
+  AZ_09: L0=8.9868316199640876e+00
+  AZ_10: L0=8.9868025297912304e+00
+  AZ_11: L0=8.9868016639138997e+00
+  AZ_12: L0=8.9868316199640859e+00
+  AZ_13: L0=8.9868016639138997e+00
+  AZ_14: L0=8.9868016639121677e+00
+  AZ_15: L0=6.2950526869763754e+00
+  PEDI_01: L0=2.1366239646027094e+02
+  PEDI_02: L0=4.1059998000000007e+01
+  TOP: L0=1.6339999400000002e+02
+V60 target instance: Part-2-1
+V48 FAILED-STATE REPORT
+Source job/frame : J3AZP_CASE_RB68_iter_007, Step-1/34, t=8.70166779e-01
+Accepted factor  : 8.70166779e-01 (RAMP)
+State source     : state_json:V60_STATE_J3AZP_CASE_RB68_iter_007.json
+
+GROUP LENGTHS
+  AZ       L0=1.32123600e+02, L=1.52133047e+02, L/L0=1.15144491e+00, eng=+1.514449e-01, log=+1.410176e-01, t/t0=7.54247140e-01
+  PEDI_01  L0=2.13662396e+02, L=2.22376049e+02, L/L0=1.04078234e+00, eng=+4.078234e-02, log=+3.997268e-02, t/t0=9.23166783e-01
+  PEDI_02  L0=4.10599980e+01, L=4.40578294e+01, L/L0=1.07301100e+00, eng=+7.301100e-02, log=+7.046871e-02, t/t0=8.68543658e-01
+  TOP      L0=1.63399994e+02, L=1.67252229e+02, L/L0=1.02357549e+00, eng=+2.357549e-02, log=+2.330188e-02, t/t0=9.54465514e-01
+  AZ_LOCAL_01 L0=9.00000415e+00, L=9.21572395e+00, L/L0=1.02396886e+00, eng=+2.396886e-02, log=+2.368611e-02, t/t0=9.53732329e-01
+  AZ_LOCAL_02 L0=8.98680166e+00, L=1.01339242e+01, L/L0=1.12764524e+00, eng=+1.276452e-01, log=+1.201316e-01, t/t0=7.86420842e-01
+  AZ_LOCAL_03 L0=8.98680253e+00, L=1.03621200e+01, L/L0=1.15303746e+00, eng=+1.530375e-01, log=+1.423997e-01, t/t0=7.52165077e-01
+  AZ_LOCAL_04 L0=8.98680166e+00, L=1.04094231e+01, L/L0=1.15830120e+00, eng=+1.583012e-01, log=+1.469544e-01, t/t0=7.45344394e-01
+  AZ_LOCAL_05 L0=8.98683162e+00, L=1.04045152e+01, L/L0=1.15775121e+00, eng=+1.577512e-01, log=+1.464795e-01, t/t0=7.46052713e-01
+  AZ_LOCAL_06 L0=8.98683262e+00, L=1.04012369e+01, L/L0=1.15738629e+00, eng=+1.573863e-01, log=+1.461643e-01, t/t0=7.46523235e-01
+  AZ_LOCAL_07 L0=8.98680067e+00, L=1.04061335e+01, L/L0=1.15793527e+00, eng=+1.579353e-01, log=+1.466385e-01, t/t0=7.45815547e-01
+  AZ_LOCAL_08 L0=8.98680166e+00, L=1.04208222e+01, L/L0=1.15956962e+00, eng=+1.595696e-01, log=+1.480489e-01, t/t0=7.43714665e-01
+  AZ_LOCAL_09 L0=8.98683162e+00, L=1.04499662e+01, L/L0=1.16280872e+00, eng=+1.628087e-01, log=+1.508384e-01, t/t0=7.39577071e-01
+  AZ_LOCAL_10 L0=8.98680253e+00, L=1.04877156e+01, L/L0=1.16701303e+00, eng=+1.670130e-01, log=+1.544475e-01, t/t0=7.34257840e-01
+  AZ_LOCAL_11 L0=8.98680166e+00, L=1.05332077e+01, L/L0=1.17207524e+00, eng=+1.720752e-01, log=+1.587759e-01, t/t0=7.27928995e-01
+  AZ_LOCAL_12 L0=8.98683162e+00, L=1.05949100e+01, L/L0=1.17893719e+00, eng=+1.789372e-01, log=+1.646133e-01, t/t0=7.19479895e-01
+  AZ_LOCAL_13 L0=8.98680166e+00, L=1.06181428e+01, L/L0=1.18152633e+00, eng=+1.815263e-01, log=+1.668071e-01, t/t0=7.16330088e-01
+  AZ_LOCAL_14 L0=8.98680166e+00, L=1.05850646e+01, L/L0=1.17784558e+00, eng=+1.778456e-01, log=+1.636870e-01, t/t0=7.20814119e-01
+  AZ_LOCAL_15 L0=6.29505269e+00, L=7.11014068e+00, L/L0=1.12948073e+00, eng=+1.294807e-01, log=+1.217580e-01, t/t0=7.83866946e-01
+
+AZ ACTUAL PEEQ STATISTICS (LEGACY DIAGNOSTIC; V81 LOCAL POLICY BELOW USES EACH AZ_LOCAL_XX INDEPENDENTLY)
+  overall: n=147, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  ELASTIC_NO_PEEQ: n=147, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+
+PRESSURE HANDOFF
+  AZ_p_surface_01            previous_base=1.81336113e-01, endpoint_delta=3.45180474e-01, accepted_factor=8.70166779e-01, new_base=4.81700694e-01
+  AZ_p_surface_02            previous_base=1.71741072e-01, endpoint_delta=2.22363725e-01, accepted_factor=8.70166779e-01, new_base=3.65234599e-01
+  AZ_p_surface_03            previous_base=1.69668421e-01, endpoint_delta=1.98224379e-01, accepted_factor=8.70166779e-01, new_base=3.42156691e-01
+  AZ_p_surface_04            previous_base=1.69088374e-01, endpoint_delta=1.93413241e-01, accepted_factor=8.70166779e-01, new_base=3.37390150e-01
+  AZ_p_surface_05            previous_base=1.68924116e-01, endpoint_delta=1.93967893e-01, accepted_factor=8.70166779e-01, new_base=3.37708533e-01
+  AZ_p_surface_06            previous_base=1.68732885e-01, endpoint_delta=1.94487704e-01, accepted_factor=8.70166779e-01, new_base=3.37969624e-01
+  AZ_p_surface_07            previous_base=1.68483168e-01, endpoint_delta=1.94281083e-01, accepted_factor=8.70166779e-01, new_base=3.37540112e-01
+  AZ_p_surface_08            previous_base=1.68279162e-01, endpoint_delta=1.93067702e-01, accepted_factor=8.70166779e-01, new_base=3.36280262e-01
+  AZ_p_surface_09            previous_base=1.67973214e-01, endpoint_delta=1.90535481e-01, accepted_factor=8.70166779e-01, new_base=3.33770860e-01
+  AZ_p_surface_10            previous_base=1.67629128e-01, endpoint_delta=1.87227437e-01, accepted_factor=8.70166779e-01, new_base=3.30548224e-01
+  AZ_p_surface_11            previous_base=1.67518328e-01, endpoint_delta=1.82972506e-01, accepted_factor=8.70166779e-01, new_base=3.26734925e-01
+  AZ_p_surface_12            previous_base=1.66918212e-01, endpoint_delta=1.77663066e-01, accepted_factor=8.70166779e-01, new_base=3.21514710e-01
+  AZ_p_surface_13            previous_base=1.67557770e-01, endpoint_delta=1.74872397e-01, accepted_factor=8.70166779e-01, new_base=3.19725920e-01
+  AZ_p_surface_14            previous_base=1.67611064e-01, endpoint_delta=1.78121247e-01, accepted_factor=8.70166779e-01, new_base=3.22606256e-01
+  AZ_p_surface_15            previous_base=1.75310857e-01, endpoint_delta=2.17005479e-01, accepted_factor=8.70166779e-01, new_base=3.64141816e-01
+  PEDI_p_surface_01          previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=8.70166779e-01, new_base=0.00000000e+00
+  PEDI_p_surface_02          previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=8.70166779e-01, new_base=0.00000000e+00
+  top_surface_p              previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=8.70166779e-01, new_base=0.00000000e+00
+
+Files:
+  V48_HANDOFF.json
+  V48_GROUP_LENGTH_LAST_CONVERGED.csv
+  V48_AZ_PEEQ_LAST_CONVERGED.csv
+  V48_SUGGESTED_PLASTIC_TABLES.txt
+V81 LOCAL FAILED-STATE HANDOFF COMPLETE
+failed job=J3AZP_CASE_RB68_iter_007
+immutable Job-3=D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3.inp
+local regions=15
+plastic-capable regions=[]
+Job-3 nonplastic pedi-lineage regions=['AZ_01', 'AZ_02', 'AZ_03', 'AZ_04', 'AZ_05', 'AZ_06', 'AZ_07', 'AZ_08', 'AZ_09', 'AZ_10', 'AZ_11', 'AZ_12', 'AZ_13', 'AZ_14', 'AZ_15']
+local plastic table materials=0
+local thickness rows=30
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" pbase_audit "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\J3AZP_CASE_RB68_iter_007.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V77_PBASE_HANDOFF_AUDIT.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+V77 PBASE HANDOFF AUDIT
+STATUS: PASS
+accepted_factor=8.7016677856445312e-01
+AZ_p_surface_01          old= 1.81336113e-01 endpoint= 3.45180474e-01 expected= 4.81700694e-01 actual= 4.81700694e-01 err= 0.000e+00
+AZ_p_surface_02          old= 1.71741072e-01 endpoint= 2.22363725e-01 expected= 3.65234599e-01 actual= 3.65234599e-01 err= 0.000e+00
+AZ_p_surface_03          old= 1.69668421e-01 endpoint= 1.98224379e-01 expected= 3.42156691e-01 actual= 3.42156691e-01 err= 0.000e+00
+AZ_p_surface_04          old= 1.69088374e-01 endpoint= 1.93413241e-01 expected= 3.37390150e-01 actual= 3.37390150e-01 err= 0.000e+00
+AZ_p_surface_05          old= 1.68924116e-01 endpoint= 1.93967893e-01 expected= 3.37708533e-01 actual= 3.37708533e-01 err= 0.000e+00
+AZ_p_surface_06          old= 1.68732885e-01 endpoint= 1.94487704e-01 expected= 3.37969624e-01 actual= 3.37969624e-01 err= 0.000e+00
+AZ_p_surface_07          old= 1.68483168e-01 endpoint= 1.94281083e-01 expected= 3.37540112e-01 actual= 3.37540112e-01 err= 0.000e+00
+AZ_p_surface_08          old= 1.68279162e-01 endpoint= 1.93067702e-01 expected= 3.36280262e-01 actual= 3.36280262e-01 err= 0.000e+00
+AZ_p_surface_09          old= 1.67973214e-01 endpoint= 1.90535481e-01 expected= 3.33770860e-01 actual= 3.33770860e-01 err= 0.000e+00
+AZ_p_surface_10          old= 1.67629128e-01 endpoint= 1.87227437e-01 expected= 3.30548224e-01 actual= 3.30548224e-01 err= 0.000e+00
+AZ_p_surface_11          old= 1.67518328e-01 endpoint= 1.82972506e-01 expected= 3.26734925e-01 actual= 3.26734925e-01 err= 0.000e+00
+AZ_p_surface_12          old= 1.66918212e-01 endpoint= 1.77663066e-01 expected= 3.21514710e-01 actual= 3.21514710e-01 err= 0.000e+00
+AZ_p_surface_13          old= 1.67557770e-01 endpoint= 1.74872397e-01 expected= 3.19725920e-01 actual= 3.19725920e-01 err= 0.000e+00
+AZ_p_surface_14          old= 1.67611064e-01 endpoint= 1.78121247e-01 expected= 3.22606256e-01 actual= 3.22606256e-01 err= 0.000e+00
+AZ_p_surface_15          old= 1.75310857e-01 endpoint= 2.17005479e-01 expected= 3.64141816e-01 actual= 3.64141816e-01 err= 0.000e+00
+PEDI_p_surface_01        old= 0.00000000e+00 endpoint= 0.00000000e+00 expected= 0.00000000e+00 actual= 0.00000000e+00 err= 0.000e+00
+PEDI_p_surface_02        old= 0.00000000e+00 endpoint= 0.00000000e+00 expected= 0.00000000e+00 actual= 0.00000000e+00 err= 0.000e+00
+top_surface_p            old= 0.00000000e+00 endpoint= 0.00000000e+00 expected= 0.00000000e+00 actual= 0.00000000e+00 err= 0.000e+00
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" remesh "J3AZP_CASE_RB68_iter_007" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\J3AZP_CASE_RB68_iter_007.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V69_REMESH_RAW_S001" 2 RESET_ONLY "Part-2-1"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+========================================================================
+V60 SAX1 remesh/state input generated
+Source job       : J3AZP_CASE_RB68_iter_007
+Source step/frame: Step-1 34 time= 0.870166778564
+Target instance  : Part-2-1
+State mode       : RESET_ONLY
+Nodes            : 944 -> 1085
+Elements         : 1108 -> 1249
+Refined parents  : 131
+Output input     : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V69_REMESH_RAW_S001.inp
+Result file      : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V69_REMESH_RAW_S001_REMESH_RESULT.txt
+Direction map    : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V69_REMESH_RAW_S001_REMESH_MAP.json
+========================================================================
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V69_REMESH_RAW_S001.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V80_LOCAL_SECTION_AUDIT_S001.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+V81 local section/material split: ALREADY_SPLIT_VALIDATED
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001_LOCAL_SECTIONS.inp
+Audit : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V80_LOCAL_SECTION_AUDIT_S001.json
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\J3AZP_CASE_RB68_iter_007.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S001.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S001.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+V81 local section/material split: ALREADY_SPLIT_VALIDATED
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S001.inp
+Audit : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S001.json
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" apply_plastic "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V60_MATERIAL_TRANSFER.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001_MATERIALS.inp"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+V60 material models applied to exact material names: []
+Exact material-model block count audit: PASS
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001_MATERIALS.inp
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" apply_thickness "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001_MATERIALS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V60_JOB3_BASED_THICKNESS.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001.inp" STRICT
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+V60 Job-3-based thickness applied: 30 rows
+Strict exact-row audit: PASS
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001.inp
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" audit_remesh "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S001.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\Job-3new_AUTO_S001.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V48_GROUP_LENGTH_LAST_CONVERGED.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V77_FAILED_FRAME_TO_NEXT_STAGE_START_LENGTH_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf\V69_REMESH_RAW_S001_REMESH_MAP.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_000\rf
+V78 LOCAL-AZ PREVIOUS-FAILED-FRAME TO NEW-STAGE LENGTH / NAME / DIRECTION AUDIT
+STATUS: PASS
+materials=35 sections=19 surfaces=18
+AZ_L_sur_TOTAL     failed= 1.521330465778e+02 new= 1.521330465778e+02 rel= 1.868e-16
+PEDI_L_sur_01      failed= 2.223760493466e+02 new= 2.223760493466e+02 rel= 2.556e-16
+PEDI_L_sur_02      failed= 4.405782941076e+01 new= 4.405782941076e+01 rel= 0.000e+00
+top_L_sur          failed= 1.672522294521e+02 new= 1.672522294521e+02 rel= 0.000e+00
+AZ_L_sur_01        failed= 9.215723953757e+00 new= 9.215723953757e+00 rel= 0.000e+00
+AZ_L_sur_02        failed= 1.013392415543e+01 new= 1.013392415543e+01 rel= 0.000e+00
+AZ_L_sur_03        failed= 1.036211997043e+01 new= 1.036211997043e+01 rel= 1.714e-16
+AZ_L_sur_04        failed= 1.040942313023e+01 new= 1.040942313023e+01 rel= 1.706e-16
+AZ_L_sur_05        failed= 1.040451517011e+01 new= 1.040451517011e+01 rel= 0.000e+00
+AZ_L_sur_06        failed= 1.040123690573e+01 new= 1.040123690573e+01 rel= 0.000e+00
+AZ_L_sur_07        failed= 1.040613348862e+01 new= 1.040613348862e+01 rel= 1.707e-16
+AZ_L_sur_08        failed= 1.042082216276e+01 new= 1.042082216276e+01 rel= 0.000e+00
+AZ_L_sur_09        failed= 1.044996619834e+01 new= 1.044996619834e+01 rel= 1.700e-16
+AZ_L_sur_10        failed= 1.048771561855e+01 new= 1.048771561855e+01 rel= 1.694e-16
+AZ_L_sur_11        failed= 1.053320769357e+01 new= 1.053320769357e+01 rel= 1.686e-16
+AZ_L_sur_12        failed= 1.059491003778e+01 new= 1.059491003778e+01 rel= 0.000e+00
+AZ_L_sur_13        failed= 1.061814276855e+01 new= 1.061814276855e+01 rel= 0.000e+00
+AZ_L_sur_14        failed= 1.058506464411e+01 new= 1.058506464411e+01 rel= 0.000e+00
+AZ_L_sur_15        failed= 7.110140679800e+00 new= 7.110140679800e+00 rel= 0.000e+00
+RETURN CODE: 0
+
+==============================================================================
+V69 FULLY AUTOMATIC STAGE 1
+ACTUAL geometry source: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\continuation_states\Job-3new_AFTER_REMESH_S001.inp
+Geometry source type  : PREVIOUS_STAGE_LAST_CONVERGED_REMESH
+Parent failed job     : J3AZP_CASE_RB68_iter_007
+Parent selected frame : step=Step-1, frame=34, time=8.7016677856445312e-01
+Canonical stage alias : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\Job-3new.inp
+Storage class         : CHAIN
+NOTE: the name Job-3new.inp inside a stage is only an alias for the source above.
+==============================================================================
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\V58_FEEDBACK.py" stage
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" probe "J3AZP_CASE_RB68_iter_011" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\J3AZP_CASE_RB68_iter_011.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V60_CURRENT_STATE.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V82_PROBE_J3AZP_CASE_RB68_iter_011.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+V82 ODB probe: phase=COUPLED_PREPLASTIC overshoot=True selected_frame=21/22
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" report_failed "J3AZP_CASE_RB68_iter_011" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+IMMUTABLE L0 loaded from PREPARED_SOURCE_Job-3.inp
+  AZ_01: L0=9.0000041474809223e+00
+  AZ_02: L0=8.9868016639114696e+00
+  AZ_03: L0=8.9868025297919854e+00
+  AZ_04: L0=8.9868016639139565e+00
+  AZ_05: L0=8.9868316199388651e+00
+  AZ_06: L0=8.9868326184706344e+00
+  AZ_07: L0=8.9868006653788850e+00
+  AZ_08: L0=8.9868016638972428e+00
+  AZ_09: L0=8.9868316199640876e+00
+  AZ_10: L0=8.9868025297912304e+00
+  AZ_11: L0=8.9868016639138997e+00
+  AZ_12: L0=8.9868316199640859e+00
+  AZ_13: L0=8.9868016639138997e+00
+  AZ_14: L0=8.9868016639121677e+00
+  AZ_15: L0=6.2950526869763754e+00
+  PEDI_01: L0=2.1366239646027094e+02
+  PEDI_02: L0=4.1059998000000007e+01
+  TOP: L0=1.6339999400000002e+02
+V60 target instance: Part-2-1
+V48 FAILED-STATE REPORT
+Source job/frame : J3AZP_CASE_RB68_iter_011, Step-1/21, t=9.50473130e-01
+Accepted factor  : 9.50473130e-01 (RAMP)
+State source     : state_json:V60_STATE_J3AZP_CASE_RB68_iter_011.json
+
+GROUP LENGTHS
+  AZ       L0=1.32123600e+02, L=1.79539501e+02, L/L0=1.35887533e+00, eng=+3.588753e-01, log=+3.066574e-01, t/t0=5.41552757e-01
+  PEDI_01  L0=2.13662396e+02, L=2.34445902e+02, L/L0=1.09727264e+00, eng=+9.727264e-02, log=+9.282769e-02, t/t0=8.30559781e-01
+  PEDI_02  L0=4.10599980e+01, L=4.84595000e+01, L/L0=1.18021194e+00, eng=+1.802119e-01, log=+1.656940e-01, t/t0=7.17926511e-01
+  TOP      L0=1.63399994e+02, L=1.69507442e+02, L/L0=1.03737728e+00, eng=+3.737728e-02, log=+3.669568e-02, t/t0=9.29237087e-01
+  AZ_LOCAL_01 L0=9.00000415e+00, L=9.89803020e+00, L/L0=1.09978063e+00, eng=+9.978063e-02, log=+9.511073e-02, t/t0=8.26776017e-01
+  AZ_LOCAL_02 L0=8.98680166e+00, L=1.17149923e+01, L/L0=1.30357749e+00, eng=+3.035775e-01, log=+2.651124e-01, t/t0=5.88472668e-01
+  AZ_LOCAL_03 L0=8.98680253e+00, L=1.22606791e+01, L/L0=1.36429826e+00, eng=+3.642983e-01, log=+3.106402e-01, t/t0=5.37256090e-01
+  AZ_LOCAL_04 L0=8.98680166e+00, L=1.23712588e+01, L/L0=1.37660307e+00, eng=+3.766031e-01, log=+3.196189e-01, t/t0=5.27694456e-01
+  AZ_LOCAL_05 L0=8.98683162e+00, L=1.23685800e+01, L/L0=1.37630040e+00, eng=+3.763004e-01, log=+3.193990e-01, t/t0=5.27926577e-01
+  AZ_LOCAL_06 L0=8.98683262e+00, L=1.23575617e+01, L/L0=1.37507421e+00, eng=+3.750742e-01, log=+3.185077e-01, t/t0=5.28868534e-01
+  AZ_LOCAL_07 L0=8.98680067e+00, L=1.23584246e+01, L/L0=1.37517511e+00, eng=+3.751751e-01, log=+3.185811e-01, t/t0=5.28790923e-01
+  AZ_LOCAL_08 L0=8.98680166e+00, L=1.23734616e+01, L/L0=1.37684819e+00, eng=+3.768482e-01, log=+3.197970e-01, t/t0=5.27506581e-01
+  AZ_LOCAL_09 L0=8.98683162e+00, L=1.24094069e+01, L/L0=1.38084338e+00, eng=+3.808434e-01, log=+3.226945e-01, t/t0=5.24458536e-01
+  AZ_LOCAL_10 L0=8.98680253e+00, L=1.24612328e+01, L/L0=1.38661473e+00, eng=+3.866147e-01, log=+3.268653e-01, t/t0=5.20101827e-01
+  AZ_LOCAL_11 L0=8.98680166e+00, L=1.25337345e+01, L/L0=1.39468244e+00, eng=+3.946824e-01, log=+3.326667e-01, t/t0=5.14102047e-01
+  AZ_LOCAL_12 L0=8.98683162e+00, L=1.26405384e+01, L/L0=1.40656228e+00, eng=+4.065623e-01, log=+3.411486e-01, t/t0=5.05454500e-01
+  AZ_LOCAL_13 L0=8.98680166e+00, L=1.27124074e+01, L/L0=1.41456414e+00, eng=+4.145641e-01, log=+3.468215e-01, t/t0=4.99752196e-01
+  AZ_LOCAL_14 L0=8.98680166e+00, L=1.27013384e+01, L/L0=1.41333245e+00, eng=+4.133324e-01, log=+3.459504e-01, t/t0=5.00623624e-01
+  AZ_LOCAL_15 L0=6.29505269e+00, L=8.37785403e+00, L/L0=1.33086321e+00, eng=+3.308632e-01, log=+2.858278e-01, t/t0=5.64589972e-01
+
+AZ ACTUAL PEEQ STATISTICS (LEGACY DIAGNOSTIC; V81 LOCAL POLICY BELOW USES EACH AZ_LOCAL_XX INDEPENDENTLY)
+  overall: n=161, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  ELASTIC_NO_PEEQ: n=161, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+
+PRESSURE HANDOFF
+  AZ_p_surface_01            previous_base=4.81700694e-01, endpoint_delta=4.34105647e-01, accepted_factor=9.50473130e-01, new_base=8.94306447e-01
+  AZ_p_surface_02            previous_base=3.65234599e-01, endpoint_delta=2.05584107e-01, accepted_factor=9.50473130e-01, new_base=5.60636768e-01
+  AZ_p_surface_03            previous_base=3.42156691e-01, endpoint_delta=1.61897708e-01, accepted_factor=9.50473130e-01, new_base=4.96036112e-01
+  AZ_p_surface_04            previous_base=3.37390150e-01, endpoint_delta=1.55871989e-01, accepted_factor=9.50473130e-01, new_base=4.85542288e-01
+  AZ_p_surface_05            previous_base=3.37708533e-01, endpoint_delta=1.56951107e-01, accepted_factor=9.50473130e-01, new_base=4.86886343e-01
+  AZ_p_surface_06            previous_base=3.37969624e-01, endpoint_delta=1.58380323e-01, accepted_factor=9.50473130e-01, new_base=4.88505866e-01
+  AZ_p_surface_07            previous_base=3.37540112e-01, endpoint_delta=1.58460741e-01, accepted_factor=9.50473130e-01, new_base=4.88152788e-01
+  AZ_p_surface_08            previous_base=3.36280262e-01, endpoint_delta=1.57130540e-01, accepted_factor=9.50473130e-01, new_base=4.85628619e-01
+  AZ_p_surface_09            previous_base=3.33770860e-01, endpoint_delta=1.54078621e-01, accepted_factor=9.50473130e-01, new_base=4.80218449e-01
+  AZ_p_surface_10            previous_base=3.30548224e-01, endpoint_delta=1.49808594e-01, accepted_factor=9.50473130e-01, new_base=4.72937267e-01
+  AZ_p_surface_11            previous_base=3.26734925e-01, endpoint_delta=1.44163702e-01, accepted_factor=9.50473130e-01, new_base=4.63758650e-01
+  AZ_p_surface_12            previous_base=3.21514710e-01, endpoint_delta=1.36895320e-01, accepted_factor=9.50473130e-01, new_base=4.51630033e-01
+  AZ_p_surface_13            previous_base=3.19725920e-01, endpoint_delta=1.30758822e-01, accepted_factor=9.50473130e-01, new_base=4.44008667e-01
+  AZ_p_surface_14            previous_base=3.22606256e-01, endpoint_delta=1.29260174e-01, accepted_factor=9.50473130e-01, new_base=4.45464578e-01
+  AZ_p_surface_15            previous_base=3.64141816e-01, endpoint_delta=1.75076108e-01, accepted_factor=9.50473130e-01, new_base=5.30546952e-01
+  PEDI_p_surface_01          previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=9.50473130e-01, new_base=0.00000000e+00
+  PEDI_p_surface_02          previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=9.50473130e-01, new_base=0.00000000e+00
+  top_surface_p              previous_base=0.00000000e+00, endpoint_delta=0.00000000e+00, accepted_factor=9.50473130e-01, new_base=0.00000000e+00
+
+Files:
+  V48_HANDOFF.json
+  V48_GROUP_LENGTH_LAST_CONVERGED.csv
+  V48_AZ_PEEQ_LAST_CONVERGED.csv
+  V48_SUGGESTED_PLASTIC_TABLES.txt
+V81 LOCAL FAILED-STATE HANDOFF COMPLETE
+failed job=J3AZP_CASE_RB68_iter_011
+immutable Job-3=D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3.inp
+local regions=15
+plastic-capable regions=[]
+Job-3 nonplastic pedi-lineage regions=['AZ_01', 'AZ_02', 'AZ_03', 'AZ_04', 'AZ_05', 'AZ_06', 'AZ_07', 'AZ_08', 'AZ_09', 'AZ_10', 'AZ_11', 'AZ_12', 'AZ_13', 'AZ_14', 'AZ_15']
+local plastic table materials=0
+local thickness rows=30
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" pbase_audit "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\J3AZP_CASE_RB68_iter_011.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V48_HANDOFF.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V77_PBASE_HANDOFF_AUDIT.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+V77 PBASE HANDOFF AUDIT
+STATUS: PASS
+accepted_factor=9.5047312974929810e-01
+AZ_p_surface_01          old= 4.81700694e-01 endpoint= 4.34105647e-01 expected= 8.94306447e-01 actual= 8.94306447e-01 err= 0.000e+00
+AZ_p_surface_02          old= 3.65234599e-01 endpoint= 2.05584107e-01 expected= 5.60636768e-01 actual= 5.60636768e-01 err= 0.000e+00
+AZ_p_surface_03          old= 3.42156691e-01 endpoint= 1.61897708e-01 expected= 4.96036112e-01 actual= 4.96036112e-01 err= 0.000e+00
+AZ_p_surface_04          old= 3.37390150e-01 endpoint= 1.55871989e-01 expected= 4.85542288e-01 actual= 4.85542288e-01 err= 0.000e+00
+AZ_p_surface_05          old= 3.37708533e-01 endpoint= 1.56951107e-01 expected= 4.86886343e-01 actual= 4.86886343e-01 err= 0.000e+00
+AZ_p_surface_06          old= 3.37969624e-01 endpoint= 1.58380323e-01 expected= 4.88505866e-01 actual= 4.88505866e-01 err= 0.000e+00
+AZ_p_surface_07          old= 3.37540112e-01 endpoint= 1.58460741e-01 expected= 4.88152788e-01 actual= 4.88152788e-01 err= 0.000e+00
+AZ_p_surface_08          old= 3.36280262e-01 endpoint= 1.57130540e-01 expected= 4.85628619e-01 actual= 4.85628619e-01 err= 0.000e+00
+AZ_p_surface_09          old= 3.33770860e-01 endpoint= 1.54078621e-01 expected= 4.80218449e-01 actual= 4.80218449e-01 err= 0.000e+00
+AZ_p_surface_10          old= 3.30548224e-01 endpoint= 1.49808594e-01 expected= 4.72937267e-01 actual= 4.72937267e-01 err= 0.000e+00
+AZ_p_surface_11          old= 3.26734925e-01 endpoint= 1.44163702e-01 expected= 4.63758650e-01 actual= 4.63758650e-01 err= 0.000e+00
+AZ_p_surface_12          old= 3.21514710e-01 endpoint= 1.36895320e-01 expected= 4.51630033e-01 actual= 4.51630033e-01 err= 0.000e+00
+AZ_p_surface_13          old= 3.19725920e-01 endpoint= 1.30758822e-01 expected= 4.44008667e-01 actual= 4.44008667e-01 err= 0.000e+00
+AZ_p_surface_14          old= 3.22606256e-01 endpoint= 1.29260174e-01 expected= 4.45464578e-01 actual= 4.45464578e-01 err= 0.000e+00
+AZ_p_surface_15          old= 3.64141816e-01 endpoint= 1.75076108e-01 expected= 5.30546952e-01 actual= 5.30546952e-01 err= 0.000e+00
+PEDI_p_surface_01        old= 0.00000000e+00 endpoint= 0.00000000e+00 expected= 0.00000000e+00 actual= 0.00000000e+00 err= 0.000e+00
+PEDI_p_surface_02        old= 0.00000000e+00 endpoint= 0.00000000e+00 expected= 0.00000000e+00 actual= 0.00000000e+00 err= 0.000e+00
+top_surface_p            old= 0.00000000e+00 endpoint= 0.00000000e+00 expected= 0.00000000e+00 actual= 0.00000000e+00 err= 0.000e+00
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" remesh "J3AZP_CASE_RB68_iter_011" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\J3AZP_CASE_RB68_iter_011.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V69_REMESH_RAW_S002" 2 RESET_ONLY "Part-2-1"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+========================================================================
+V60 SAX1 remesh/state input generated
+Source job       : J3AZP_CASE_RB68_iter_011
+Source step/frame: Step-1 21 time= 0.950473129749
+Target instance  : Part-2-1
+State mode       : RESET_ONLY
+Nodes            : 1085 -> 1233
+Elements         : 1249 -> 1397
+Refined parents  : 127
+Output input     : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V69_REMESH_RAW_S002.inp
+Result file      : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V69_REMESH_RAW_S002_REMESH_RESULT.txt
+Direction map    : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V69_REMESH_RAW_S002_REMESH_MAP.json
+========================================================================
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V69_REMESH_RAW_S002.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V80_LOCAL_SECTION_AUDIT_S002.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+V81 local section/material split: ALREADY_SPLIT_VALIDATED
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002_LOCAL_SECTIONS.inp
+Audit : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V80_LOCAL_SECTION_AUDIT_S002.json
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" local_section "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\J3AZP_CASE_RB68_iter_011.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S002.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S002.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V58_CONFIG.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+V81 local section/material split: ALREADY_SPLIT_VALIDATED
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S002.inp
+Audit : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S002.json
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" apply_plastic "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002_LOCAL_SECTIONS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V60_MATERIAL_TRANSFER.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002_MATERIALS.inp"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+V60 material models applied to exact material names: []
+Exact material-model block count audit: PASS
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002_MATERIALS.inp
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" apply_thickness "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002_MATERIALS.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V60_JOB3_BASED_THICKNESS.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002.inp" STRICT
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+V60 Job-3-based thickness applied: 30 rows
+Strict exact-row audit: PASS
+Output: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002.inp
+RETURN CODE: 0
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\V58_REMESH.py" audit_remesh "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V80_FAILED_INPUT_SPLIT_FOR_AUDIT_S002.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\Job-3new_AUTO_S002.inp" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V48_GROUP_LENGTH_LAST_CONVERGED.csv" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V77_FAILED_FRAME_TO_NEXT_STAGE_START_LENGTH_AUDIT.json" "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf\V69_REMESH_RAW_S002_REMESH_MAP.json"
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_001\rf
+V78 LOCAL-AZ PREVIOUS-FAILED-FRAME TO NEW-STAGE LENGTH / NAME / DIRECTION AUDIT
+STATUS: PASS
+materials=35 sections=19 surfaces=18
+AZ_L_sur_TOTAL     failed= 1.795395007185e+02 new= 1.795395007185e+02 rel= 0.000e+00
+PEDI_L_sur_01      failed= 2.344459024875e+02 new= 2.344459024875e+02 rel= 1.212e-16
+PEDI_L_sur_02      failed= 4.845949995984e+01 new= 4.845949995984e+01 rel= 0.000e+00
+top_L_sur          failed= 1.695074415240e+02 new= 1.695074415240e+02 rel= 1.677e-16
+AZ_L_sur_01        failed= 9.898030199332e+00 new= 9.898030199332e+00 rel= 0.000e+00
+AZ_L_sur_02        failed= 1.171499233541e+01 new= 1.171499233541e+01 rel= 0.000e+00
+AZ_L_sur_03        failed= 1.226067908466e+01 new= 1.226067908466e+01 rel= 0.000e+00
+AZ_L_sur_04        failed= 1.237125877032e+01 new= 1.237125877032e+01 rel= 0.000e+00
+AZ_L_sur_05        failed= 1.236857997740e+01 new= 1.236857997740e+01 rel= 1.436e-16
+AZ_L_sur_06        failed= 1.235756172878e+01 new= 1.235756172878e+01 rel= 0.000e+00
+AZ_L_sur_07        failed= 1.235842462502e+01 new= 1.235842462502e+01 rel= 0.000e+00
+AZ_L_sur_08        failed= 1.237346162626e+01 new= 1.237346162626e+01 rel= 1.436e-16
+AZ_L_sur_09        failed= 1.240940691672e+01 new= 1.240940691672e+01 rel= 0.000e+00
+AZ_L_sur_10        failed= 1.246123279122e+01 new= 1.246123279122e+01 rel= 1.426e-16
+AZ_L_sur_11        failed= 1.253373448926e+01 new= 1.253373448926e+01 rel= 1.417e-16
+AZ_L_sur_12        failed= 1.264053836721e+01 new= 1.264053836721e+01 rel= 0.000e+00
+AZ_L_sur_13        failed= 1.271240737175e+01 new= 1.271240737175e+01 rel= 0.000e+00
+AZ_L_sur_14        failed= 1.270133840780e+01 new= 1.270133840780e+01 rel= 1.399e-16
+AZ_L_sur_15        failed= 8.377854027405e+00 new= 8.377854027405e+00 rel= 2.120e-16
+RETURN CODE: 0
+
+==============================================================================
+V69 FULLY AUTOMATIC STAGE 2
+ACTUAL geometry source: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\continuation_states\Job-3new_AFTER_REMESH_S002.inp
+Geometry source type  : PREVIOUS_STAGE_LAST_CONVERGED_REMESH
+Parent failed job     : J3AZP_CASE_RB68_iter_011
+Parent selected frame : step=Step-1, frame=21, time=9.5047312974929810e-01
+Canonical stage alias : D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_002\Job-3new.inp
+Storage class         : CHAIN
+NOTE: the name Job-3new.inp inside a stage is only an alias for the source above.
+==============================================================================
+RUN: abaqus python "D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_002\V58_FEEDBACK.py" stage
+CWD: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_002
+RETURN CODE: 0
+V69 completed a successful target-lambda job using the strict last-converged stage chain.
+Final ODB: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_002\rf\J3AZP_CASE_RB68_iter_001.odb
+RETURN CODE: 0
+Softening-condition chain completed. Inspect accepted controller and final materials for actual transition.
+Final ODB: D:\kcs_arabidosis\Final_261129\Distribution_R2\02_ELASTIC\MT17-12\run\B69\chain\stage_002\rf\J3AZP_CASE_RB68_iter_001.odb
+Finished or stopped: 0
+Results remain in this case folder.

@@ -1,0 +1,158 @@
+{
+  "expected_odb": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\MT17-12\\run\\B69\\chain\\stage_001\\rf\\J3AZP_CASE_RB68_iter_006.odb", 
+  "field_output": "EVERY_INCREMENT", 
+  "impact": "QUASI-STATIC_DEFAULT_NO", 
+  "input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\02_ELASTIC\\MT17-12\\run\\B69\\chain\\stage_001\\rf\\J3AZP_CASE_RB68_iter_006.inp", 
+  "input_sha256_before_solve": "2ab72c3541f4939f41aa0585cdde27ee09c6759b37635631c17a793a0da43ffd", 
+  "job": "J3AZP_CASE_RB68_iter_006", 
+  "linear_ep_material_audit": {
+    "PEEQ": "DISABLED", 
+    "materials": {
+      "CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "CELL_WALL-NOPLA": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "CUTICLE-NOPLIA": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "MATERIAL-3": {
+        "E_MPa": 60.0, 
+        "nu": 0.49
+      }, 
+      "V81_AZ01_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ01_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ02_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ02_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ03_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ03_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ04_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ04_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ05_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ05_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ06_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ06_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ07_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ07_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ08_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ08_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ09_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ09_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ10_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ10_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ11_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ11_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ12_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ12_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ13_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ13_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ14_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ14_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }, 
+      "V81_AZ15_CELL_WALL": {
+        "E_MPa": 15.48, 
+        "nu": 0.49
+      }, 
+      "V81_AZ15_CUTICLE": {
+        "E_MPa": 61.5, 
+        "nu": 0.49
+      }
+    }, 
+    "softening": false, 
+    "status": "PASS"
+  }, 
+  "policy": "SAME_GUI_READABLE_INPUT_IS_SUBMITTED_TO_SOLVER", 
+  "status": "PASS", 
+  "zero_pressure_discovery_rows_preserved": true
+}

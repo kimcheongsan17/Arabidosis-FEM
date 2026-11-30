@@ -1,0 +1,19 @@
+{
+  "active_group": "AZ_01", 
+  "base_limit": 60, 
+  "cap": 800, 
+  "cap_reached": false, 
+  "enabled": true, 
+  "groups": {
+    "AZ_01": {
+      "current_command_lambda": 0.952099747531362, 
+      "microstep": 0.1, 
+      "remaining_lambda": 0.04790025246863805, 
+      "required_microsteps": 1, 
+      "required_with_margin": 31
+    }
+  }, 
+  "margin": 30, 
+  "phase": "SERIAL_PREYIELD_PRIORITY", 
+  "selected_limit": 60
+}

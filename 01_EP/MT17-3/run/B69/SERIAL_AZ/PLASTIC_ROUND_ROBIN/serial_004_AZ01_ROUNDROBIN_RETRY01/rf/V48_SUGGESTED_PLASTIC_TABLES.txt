@@ -1,0 +1,17 @@
+V48 COMMON AZ-MEAN PEEQ OFFSET GUIDANCE
+Source job/frame: J3AZP_CASE_RB68_iter_003, Step-1/17, t=1.00000000e+00
+
+Policy: one arithmetic-mean AZ PEEQ0 is shared by bonded cell-wall/cuticle.
+Zero-valued AZ PEEQ points are included in the arithmetic mean.
+PEEQ0_common = 9.47589689e-03
+Definition: sigma_new(DeltaPEEQ) = sigma_floor + sigma_original(PEEQ0_common + DeltaPEEQ) - sigma_original(PEEQ0_common)
+Do NOT also apply *Initial Conditions, type=HARDENING when using these shifted tables.
+
+MATERIAL: CELLWALL
+  material PEEQ statistics for reference: n=1145, mean=1.16039517e-02, median=0.00000000e+00, P90=4.46250960e-02, max=1.74356818e-01
+  No *Plastic table was found for this material in J3AZP_CASE_RB68_iter_003.inp
+
+MATERIAL: CUTICLE
+  material PEEQ statistics for reference: n=1145, mean=7.34784212e-03, median=0.00000000e+00, P90=1.92614570e-02, max=1.71021596e-01
+  No *Plastic table was found for this material in J3AZP_CASE_RB68_iter_003.inp
+

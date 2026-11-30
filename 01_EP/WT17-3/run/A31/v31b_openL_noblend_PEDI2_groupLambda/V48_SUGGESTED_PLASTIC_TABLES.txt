@@ -1,0 +1,2385 @@
+V48 COMMON AZ-MEAN PEEQ OFFSET GUIDANCE
+Source job/frame: J3AZP_iter_003, Step-1/17, t=1.00000000e+00
+
+Policy: one arithmetic-mean AZ PEEQ0 is shared by bonded cell-wall/cuticle.
+Zero-valued AZ PEEQ points are included in the arithmetic mean.
+PEEQ0_common = 2.17335980e-03
+Definition: sigma_new(DeltaPEEQ) = sigma_floor + sigma_original(PEEQ0_common + DeltaPEEQ) - sigma_original(PEEQ0_common)
+Do NOT also apply *Initial Conditions, type=HARDENING when using these shifted tables.
+
+MATERIAL: V119_AZ01_E836_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E836_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E837_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E837_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E838_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E838_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E839_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E839_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E840_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E840_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E841_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E841_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E842_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E842_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E843_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E843_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E844_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ01_E844_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E976_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=4.95152093e-02, median=3.67765017e-02, P90=1.09978518e-01, max=1.28293499e-01
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E976_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E977_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E977_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E978_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E978_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E979_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E979_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E980_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E980_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E981_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E981_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E982_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E982_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E983_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E983_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E984_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.73441430e-03, median=0.00000000e+00, P90=8.20324291e-03, max=1.36720715e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ02_E984_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E987_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.89361570e-02, median=1.54887270e-02, P90=6.78784996e-02, max=8.10083821e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E987_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E988_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E988_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E989_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E989_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E990_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E990_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E991_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E991_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E992_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E992_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E993_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E993_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E994_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E994_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E995_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=1.37371771e-02, median=0.00000000e+00, P90=3.68649922e-02, max=4.69531901e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ03_E995_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E961_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.29007654e-02, median=9.29112732e-03, P90=5.55042297e-02, max=6.70957491e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E961_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E962_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E962_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E963_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E963_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E964_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E964_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E965_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E965_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E966_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E966_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E967_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E967_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E968_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E968_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E969_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.04401427e-02, median=6.40688883e-03, P90=5.06736547e-02, max=6.17806241e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ04_E969_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E818_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=1.96663990e-02, median=5.68441255e-03, P90=4.90438409e-02, max=5.99240400e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E818_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E819_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E819_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E820_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E820_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E821_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E821_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E822_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E822_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E823_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E823_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E824_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E824_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E825_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E825_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E826_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.04130301e-02, median=6.60207961e-03, P90=5.04843414e-02, max=6.14955649e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ05_E826_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E499_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.10773629e-02, median=7.48483697e-03, P90=5.17262533e-02, max=6.28273115e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E499_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E500_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E500_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E501_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E501_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E502_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E502_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E503_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E503_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E504_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E504_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E505_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E505_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E506_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E506_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E507_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.01066421e-02, median=6.31719548e-03, P90=4.98381756e-02, max=6.07588477e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ06_E507_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E809_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.16528706e-02, median=8.28135014e-03, P90=5.27829945e-02, max=6.39489666e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E809_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E810_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E810_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E811_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E811_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E812_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E812_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E813_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E813_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E814_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E814_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E815_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E815_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E816_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E816_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E817_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.10266101e-02, median=7.52037158e-03, P90=5.15694693e-02, max=6.26219884e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ07_E817_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E948_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.09091062e-02, median=7.54208956e-03, P90=5.12429230e-02, max=6.22077323e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E948_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E949_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E949_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E950_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E950_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E951_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E951_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E952_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E952_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E953_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E953_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E954_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E954_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E955_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E955_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E956_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=1.91832022e-02, median=5.45672746e-03, P90=4.78917129e-02, max=5.85399978e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ08_E956_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E790_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.29242120e-02, median=1.01954471e-02, P90=5.50242946e-02, max=6.62702471e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E790_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E791_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E791_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E792_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E792_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E793_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E793_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E794_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E794_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E795_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E795_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E796_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E796_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E797_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E797_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E798_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=1.90524545e-02, median=5.52689843e-03, P90=4.75006714e-02, max=5.80326095e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ09_E798_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E481_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.27834640e-02, median=1.03017082e-02, P90=5.45849428e-02, max=6.56934902e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E481_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E482_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E482_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E483_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E483_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E484_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E484_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E485_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E485_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E486_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E486_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E487_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E487_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E488_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E488_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E489_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.15525631e-02, median=8.80686380e-03, P90=5.21996215e-02, max=6.30862042e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ10_E489_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E781_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.07598258e-02, median=8.15918110e-03, P90=5.04735433e-02, max=6.10878207e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E781_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E782_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E782_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E783_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E783_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E784_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E784_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E785_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E785_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E786_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E786_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E787_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E787_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E788_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E788_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E789_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=1.43640469e-02, median=4.32129629e-04, P90=3.80541250e-02, max=4.74944152e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ11_E789_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E931_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.65724931e-02, median=1.53469387e-02, P90=6.16612792e-02, max=7.32753426e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E931_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E932_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E932_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E933_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E933_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E934_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E934_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E935_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E935_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E936_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E936_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E937_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E937_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E938_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E938_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E939_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.85950292e-02, median=1.77281667e-02, P90=6.56260192e-02, max=7.76361376e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ12_E939_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E751_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=1.19877066e-02, median=0.00000000e+00, P90=3.21904585e-02, max=4.10752259e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E751_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E752_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E752_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E753_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E753_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E754_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E754_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E755_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E755_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E756_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E756_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E757_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E757_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E758_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E758_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E759_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=1.20516945e-02, median=0.00000000e+00, P90=3.23669679e-02, max=4.13178951e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ13_E759_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E463_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=2.02497241e-02, median=5.90580935e-03, P90=5.04641823e-02, max=6.16352893e-02
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E463_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E464_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E464_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E465_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E465_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E466_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E466_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E467_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E467_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E468_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E468_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E469_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E469_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E470_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E470_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E471_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=5.05746845e-02, median=4.20923270e-02, P90=1.09549031e-01, max=1.26434252e-01
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ14_E471_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E745_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E745_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E746_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E746_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E747_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E747_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E748_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E748_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E749_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E749_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E750_L1_CELLWALL
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=2.72319226e+00, local slope=6.53010000e+00
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    2.709000000000e-03, 0.000000000000e+00
+    6.415267431673e-01, 9.782664019958e-02
+    3.253586743167e+00, 4.978266401996e-01
+    6.518656743167e+00, 9.978266401996e-01
+
+MATERIAL: V119_AZ15_E750_L2_CUTICLE
+  material PEEQ statistics for reference: n=5, mean=0.00000000e+00, median=0.00000000e+00, P90=0.00000000e+00, max=0.00000000e+00
+  COMMON AZ MEAN used: PEEQ0=2.17335980e-03, current yield=1.08197680e+01, local slope=2.63500000e+01
+  Suggested incremental stress-offset table for the SAME original material name (DeltaPEEQ axis):
+    1.076250000000e-02, 0.000000000000e+00
+    2.588494469259e+00, 9.782664019958e-02
+    1.312879446926e+01, 4.978266401996e-01
+    2.630419446926e+01, 9.978266401996e-01
+

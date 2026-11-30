@@ -1,0 +1,443 @@
+{
+  "base_input": "D:\\kcs_arabidosis\\Final_261129\\Distribution_R2\\01_EP\\MT17-12\\run\\B69\\SERIAL_AZ\\ELASTIC_PRELOAD\\serial_003_AZ01_PREYIELD\\Job-3new.inp", 
+  "details_by_set": {
+    "AZ_L_sur_01": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        10
+      ], 
+      "component_lengths": [
+        9.647811413597376
+      ], 
+      "component_node_counts": [
+        11
+      ], 
+      "components": 1, 
+      "edges": 10, 
+      "elements": 10, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 11, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_01", 
+      "resolved_set_name": "AZ_L_sur_01", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_02": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        11
+      ], 
+      "component_lengths": [
+        10.760223234828931
+      ], 
+      "component_node_counts": [
+        12
+      ], 
+      "components": 1, 
+      "edges": 11, 
+      "elements": 11, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 12, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_02", 
+      "resolved_set_name": "AZ_L_sur_02", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_03": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        12
+      ], 
+      "component_lengths": [
+        11.55919577627985
+      ], 
+      "component_node_counts": [
+        13
+      ], 
+      "components": 1, 
+      "edges": 12, 
+      "elements": 12, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 13, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_03", 
+      "resolved_set_name": "AZ_L_sur_03", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_04": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        12
+      ], 
+      "component_lengths": [
+        11.595884077085966
+      ], 
+      "component_node_counts": [
+        13
+      ], 
+      "components": 1, 
+      "edges": 12, 
+      "elements": 12, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 13, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_04", 
+      "resolved_set_name": "AZ_L_sur_04", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_05": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        12
+      ], 
+      "component_lengths": [
+        11.576018624843423
+      ], 
+      "component_node_counts": [
+        13
+      ], 
+      "components": 1, 
+      "edges": 12, 
+      "elements": 12, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 13, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_05", 
+      "resolved_set_name": "AZ_L_sur_05", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_06": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        12
+      ], 
+      "component_lengths": [
+        11.560117900031699
+      ], 
+      "component_node_counts": [
+        13
+      ], 
+      "components": 1, 
+      "edges": 12, 
+      "elements": 12, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 13, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_06", 
+      "resolved_set_name": "AZ_L_sur_06", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_07": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        12
+      ], 
+      "component_lengths": [
+        11.560969164228533
+      ], 
+      "component_node_counts": [
+        13
+      ], 
+      "components": 1, 
+      "edges": 12, 
+      "elements": 12, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 13, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_07", 
+      "resolved_set_name": "AZ_L_sur_07", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_08": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        12
+      ], 
+      "component_lengths": [
+        11.574767148791697
+      ], 
+      "component_node_counts": [
+        13
+      ], 
+      "components": 1, 
+      "edges": 12, 
+      "elements": 12, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 13, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_08", 
+      "resolved_set_name": "AZ_L_sur_08", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_09": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        12
+      ], 
+      "component_lengths": [
+        11.580953819901843
+      ], 
+      "component_node_counts": [
+        13
+      ], 
+      "components": 1, 
+      "edges": 12, 
+      "elements": 12, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 13, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_09", 
+      "resolved_set_name": "AZ_L_sur_09", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_10": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        12
+      ], 
+      "component_lengths": [
+        11.817109209978527
+      ], 
+      "component_node_counts": [
+        13
+      ], 
+      "components": 1, 
+      "edges": 12, 
+      "elements": 12, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 13, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_10", 
+      "resolved_set_name": "AZ_L_sur_10", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_11": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        13
+      ], 
+      "component_lengths": [
+        12.088284918015551
+      ], 
+      "component_node_counts": [
+        14
+      ], 
+      "components": 1, 
+      "edges": 13, 
+      "elements": 13, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 14, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_11", 
+      "resolved_set_name": "AZ_L_sur_11", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_12": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        12
+      ], 
+      "component_lengths": [
+        11.905152697068262
+      ], 
+      "component_node_counts": [
+        13
+      ], 
+      "components": 1, 
+      "edges": 12, 
+      "elements": 12, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 13, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_12", 
+      "resolved_set_name": "AZ_L_sur_12", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_13": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        13
+      ], 
+      "component_lengths": [
+        12.099644032744138
+      ], 
+      "component_node_counts": [
+        14
+      ], 
+      "components": 1, 
+      "edges": 13, 
+      "elements": 13, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 14, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_13", 
+      "resolved_set_name": "AZ_L_sur_13", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_14": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        13
+      ], 
+      "component_lengths": [
+        12.192419587715301
+      ], 
+      "component_node_counts": [
+        14
+      ], 
+      "components": 1, 
+      "edges": 13, 
+      "elements": 13, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 14, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_14", 
+      "resolved_set_name": "AZ_L_sur_14", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "AZ_L_sur_15": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        9
+      ], 
+      "component_lengths": [
+        8.060812683312735
+      ], 
+      "component_node_counts": [
+        10
+      ], 
+      "components": 1, 
+      "edges": 9, 
+      "elements": 9, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 10, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "AZ_L_sur_15", 
+      "resolved_set_name": "AZ_L_sur_15", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "PEDI_L_sur_01": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        215
+      ], 
+      "component_lengths": [
+        228.05490769672315
+      ], 
+      "component_node_counts": [
+        216
+      ], 
+      "components": 1, 
+      "edges": 215, 
+      "elements": 215, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 216, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "PEDI_L_sur_01", 
+      "resolved_set_name": "PEDI_L_sur_01", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "PEDI_L_sur_02": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        41
+      ], 
+      "component_lengths": [
+        45.907487924899186
+      ], 
+      "component_node_counts": [
+        42
+      ], 
+      "components": 1, 
+      "edges": 41, 
+      "elements": 41, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 42, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "PEDI_L_sur_02", 
+      "resolved_set_name": "PEDI_L_sur_02", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }, 
+    "top_L_sur": {
+      "closed_path": false, 
+      "component_edge_counts": [
+        33
+      ], 
+      "component_lengths": [
+        168.83489966392617
+      ], 
+      "component_node_counts": [
+        34
+      ], 
+      "components": 1, 
+      "edges": 33, 
+      "elements": 33, 
+      "fallback_reason": "", 
+      "instance": "Part-2-1", 
+      "nodes": 34, 
+      "ordering": "assembly_elset_total_wire_length", 
+      "requested_set_name": "top_L_sur", 
+      "resolved_set_name": "top_L_sur", 
+      "source": "assembly-set:exact-elset-total-wire-length", 
+      "topology": "sum_unique_element_edges"
+    }
+  }, 
+  "feedback_reference_policy": "ORIGINAL_JOB3_L0_PROGRESSIVE_LAMBDA_EMBEDDED_PBASE_HISTORY_PLUS_NONNEGATIVE_APPLIED", 
+  "format": "V60_INP_GEOMETRY_EXACT_ASSEMBLY_ELSET_TOTAL_WIRE_LENGTH_1", 
+  "job3new_length_used_as_reference": false, 
+  "job3new_role": "STRESS_FREE_REMESHED_GEOMETRY_ASSOCIATED_WITH_EMBEDDED_PBASE_HISTORY", 
+  "length_by_set": {
+    "AZ_L_sur_01": 9.647811413597376, 
+    "AZ_L_sur_02": 10.760223234828931, 
+    "AZ_L_sur_03": 11.55919577627985, 
+    "AZ_L_sur_04": 11.595884077085966, 
+    "AZ_L_sur_05": 11.576018624843423, 
+    "AZ_L_sur_06": 11.560117900031699, 
+    "AZ_L_sur_07": 11.560969164228533, 
+    "AZ_L_sur_08": 11.574767148791697, 
+    "AZ_L_sur_09": 11.580953819901843, 
+    "AZ_L_sur_10": 11.817109209978527, 
+    "AZ_L_sur_11": 12.088284918015551, 
+    "AZ_L_sur_12": 11.905152697068262, 
+    "AZ_L_sur_13": 12.099644032744138, 
+    "AZ_L_sur_14": 12.192419587715301, 
+    "AZ_L_sur_15": 8.060812683312735, 
+    "PEDI_L_sur_01": 228.05490769672315, 
+    "PEDI_L_sur_02": 45.907487924899186, 
+    "top_L_sur": 168.83489966392617
+  }
+}

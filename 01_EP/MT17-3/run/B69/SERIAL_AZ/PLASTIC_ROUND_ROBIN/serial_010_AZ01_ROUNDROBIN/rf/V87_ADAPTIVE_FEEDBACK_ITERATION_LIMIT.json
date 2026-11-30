@@ -1,0 +1,19 @@
+{
+  "active_group": "AZ_01", 
+  "base_limit": 60, 
+  "cap": 800, 
+  "cap_reached": false, 
+  "enabled": true, 
+  "groups": {
+    "AZ_01": {
+      "current_command_lambda": 0.804965171559762, 
+      "microstep": 0.025, 
+      "remaining_lambda": 0.195034828440238, 
+      "required_microsteps": 8, 
+      "required_with_margin": 38
+    }
+  }, 
+  "margin": 30, 
+  "phase": "SERIAL_ALL_PLASTIC_ROUND_ROBIN", 
+  "selected_limit": 60
+}
