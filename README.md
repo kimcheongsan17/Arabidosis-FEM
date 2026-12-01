@@ -8,6 +8,8 @@
 - Both sets contain case-local `Job-3.inp`, configuration JSON, BAT launcher, four runtime Python modules, postprocessing code and documentation.
 - Test, monitoring and collection scripts are not part of this distribution.
 
+The case labels *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12 correspond to the existing directory IDs `MT17-3` and `MT17-12`, respectively. These IDs are retained in file paths and filenames.
+
 ## 2. Conditions
 
 - Initial Young's moduli: cell wall 15.48 MPa; cuticle 61.50 MPa. Poisson's ratio: 0.49.
@@ -24,7 +26,7 @@
 3. Run that set's `RUN_ALL.bat`. It runs four cases and then creates cumulative stress and membrane-tension ODBs.
 4. The launcher refuses existing case `run` folders to prevent mixing old and new results. Do not start duplicate batches.
 
-The fresh validation invokes `01_EP/RUN_ALL.bat` and then `02_ELASTIC/RUN_ALL.bat`, without `PostOnly` or reuse of completed cases. All eight cases, including WT17-12 and MT17-12, start from their local `Job-3.inp`. Previous runs remain outside this package in `Final_261129/Distribution`. External verification scripts are not part of the package.
+The fresh validation invokes `01_EP/RUN_ALL.bat` and then `02_ELASTIC/RUN_ALL.bat`, without `PostOnly` or reuse of completed cases. All eight cases, including WT17-12 and *abcg1 abcg16* 17-12, start from their local `Job-3.inp`. Previous runs remain outside this package in `Final_261129/Distribution`. External verification scripts are not part of the package.
 
 ## 4. View completed results
 

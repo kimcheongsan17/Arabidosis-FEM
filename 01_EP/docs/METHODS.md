@@ -6,14 +6,14 @@
 - Use linear elasticity for every main structural solve. Run a separate elastoplastic diagnostic to determine when each AZ region should use softened elastic moduli. Diagnostic geometry and stress do not replace the main result.
 - Control each AZ region independently using an equivalent-lambda completion band of 0.95–1.05. When a region first reaches this band in an accepted state, record its completion and request remeshing. Hold its accepted pressure on the same mesh; after remeshing, retain that pressure in the loading history and hold its additional pressure at zero while other regions continue loading.
 
-The table gives initial source AZ section thicknesses.
+The table gives initial source AZ section thicknesses. The case labels *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12 correspond to the existing directory IDs `MT17-3` and `MT17-12`, respectively. These IDs are retained in file paths and filenames.
 
 | Case | Cell wall (µm) | Cuticle (µm) |
 |---|---:|---:|
 | WT17-12 | 0.412 | 0.194 |
-| MT17-12 | 0.409 | 0.086 |
+| *abcg1 abcg16* 17-12 | 0.409 | 0.086 |
 | WT17-3 | 0.249 | 0.148 |
-| MT17-3 | 0.223 | 0.018 |
+| *abcg1 abcg16* 17-3 | 0.223 | 0.018 |
 
 In all four cases, the PEDI section starts with 0.412 µm of cell wall and 0.194 µm of cuticle. The inner cell walls, AZ internal walls and rigid-top sections each start at 0.412 µm.
 
@@ -122,10 +122,12 @@ All paths below are relative to `01_EP/`. The four case folders have the same la
 
 ### 4.2 Execution sequence
 
+Run order: WT17-12 → *abcg1 abcg16* 17-12 → WT17-3 → *abcg1 abcg16* 17-3.
+
 ```text
 RUN_ALL.bat
 └─ RUN_ALL.ps1
-   ├─ For each case: WT17-12 → MT17-12 → WT17-3 → MT17-3
+   ├─ For each case in the sequence above
    │  └─ 00_RUN_LINESEARCH_KEEP_OPEN.bat
    │     └─ V58_MAIN.py
    │        ├─ V58_FEEDBACK.py + V58_COMMON.py

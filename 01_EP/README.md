@@ -10,12 +10,14 @@ The reference AZ pressure is 1.24 MPa. Each AZ region uses an independent equiva
 
 All four cases were run through this set's batch launcher, followed by cumulative-stress and membrane-tension reconstruction. Select a case below to view the final membrane-tension results in Abaqus/CAE. No rerun is needed.
 
+The case labels *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12 correspond to the existing directory IDs `MT17-3` and `MT17-12`, respectively. These IDs are retained in file paths and filenames.
+
 | Case | Membrane-tension result |
 |---|---|
 | WT17-3 | [Open ODB](CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/WT17-3/WT17-3_FINAL_CUMULATIVE_MEMBRANE_NPM.odb) |
 | WT17-12 | [Open ODB](CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/WT17-12/WT17-12_FINAL_CUMULATIVE_MEMBRANE_NPM.odb) |
-| MT17-3 | [Open ODB](CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/MT17-3/MT17-3_FINAL_CUMULATIVE_MEMBRANE_NPM.odb) |
-| MT17-12 | [Open ODB](CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/MT17-12/MT17-12_FINAL_CUMULATIVE_MEMBRANE_NPM.odb) |
+| *abcg1 abcg16* 17-3 | [Open ODB](CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/MT17-3/MT17-3_FINAL_CUMULATIVE_MEMBRANE_NPM.odb) |
+| *abcg1 abcg16* 17-12 | [Open ODB](CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/MT17-12/MT17-12_FINAL_CUMULATIVE_MEMBRANE_NPM.odb) |
 
 1. Open the ODB in **Abaqus/CAE → Visualization**. Select the last frame of the last step.
 2. Select `N11_ACC_APPROX` for the two layers together. Select `N11_CW_ACC_APPROX` for the cell wall or `N11_CUT_ACC_APPROX` for the cuticle.
@@ -29,7 +31,7 @@ To inspect the solver result before reconstruction, open `<case>/run/B69/chain/F
 1. On Windows, use Abaqus/Standard 2023 and make `abaqus` available on the command path. Choose a writable local folder with an English name. The launcher checks for at least 5 GB of free space before starting each case; allow additional space for the full set.
 2. Keep the completed results unchanged. Make a separate **source-only copy** with `RUN_ALL.bat`, `RUN_ALL.ps1`, the four case folders' inputs/configurations/runtime files, and the postprocessing Python files under `CUMULATIVE/`. Preserve the layout shown in [Methods Section 4](docs/METHODS.md#4-code-implementation-and-handoffs). Do not copy generated `run/`, `run_N/`, temporary folders, logs, cumulative outputs or membrane-result folders and audit files into the fresh copy.
 3. In that fresh set folder, run `RUN_ALL.bat -Preflight` from a command prompt to check the Abaqus command, required files and JSON configurations without submitting jobs. This option belongs to the set launcher, not the case batch files.
-4. Double-click `RUN_ALL.bat`. It runs **WT17-12 → MT17-12 → WT17-3 → MT17-3**, then builds the cumulative and membrane-tension ODBs. It uses two CPUs per solver job and waits for six available Abaqus license tokens before starting a case.
+4. Double-click `RUN_ALL.bat`. It runs WT17-12 → *abcg1 abcg16* 17-12 → WT17-3 → *abcg1 abcg16* 17-3, then builds the cumulative and membrane-tension ODBs. It uses two CPUs per solver job and waits for six available Abaqus license tokens before starting a case.
 5. Read `LINEAR_QUEUE.log` for set progress. Solver files are written under each case's `run/`; postprocessed files are written under the set's `CUMULATIVE/` folder. The launcher checks the completion records and stops if a required stage fails.
 
 The set launcher refuses to start a new analysis if a case already contains `run/` or `run_N/`. To solve only one case in a fresh copy, run its `00_RUN_LINESEARCH_KEEP_OPEN.bat`; this performs the solver workflow only, not the set-level cumulative and tension processing.
