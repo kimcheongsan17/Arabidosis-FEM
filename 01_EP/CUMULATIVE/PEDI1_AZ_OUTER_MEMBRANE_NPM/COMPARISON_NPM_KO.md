@@ -1,19 +1,19 @@
-# 누적 선분방향 막력 비교 (근사)
+# Cumulative meridional membrane tension comparison (approximate)
 
-단위 µN/µm (= N/m, 수치 동일). 누적 S11 × 최종 실제 해석 INP의 층별 기준 두께. 셀월과 큐티클을 합산했다.
-두께는 마지막 재매시 기준값이며 최종 증분의 실제 변형 두께 STH가 아니다.
-응력은 층별 저장 표면값이다. 정확한 단면 적분력 SF1 또는 최종 평형 전달력이 아니다.
-양수는 인장, 음수는 압축. 절댓값 또는 양수 필터를 사용하지 않았다.
+Units: µN/µm (= N/m; numerically identical). Values are calculated as cumulative S11 multiplied by each layer's reference thickness from the final submitted analysis INP, with the cell-wall and cuticle contributions summed.
+Thicknesses are reference values at the last remesh, not the actual deformed thickness STH at the final increment.
+Stresses are surface values stored for each layer. These estimates are neither the exact section-integrated force SF1 nor the final force transmitted at equilibrium.
+Positive values indicate tension; negative values indicate compression. No absolute-value transformation or positive-only filtering was applied.
 
 In the existing folder and file names, `MT` denotes *abcg1 abcg16*. The folders `MT17-3/` and `MT17-12/` correspond to *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12, respectively. Existing names are retained so that scripts and result links continue to work.
 
-| 케이스 | AZ 셀월 | AZ 큐티클 | AZ 합계 | PEDI1 셀월 | PEDI1 큐티클 | PEDI1 합계 |
+| Case | AZ cell wall | AZ cuticle | AZ total | PEDI1 cell wall | PEDI1 cuticle | PEDI1 total |
 |---|---:|---:|---:|---:|---:|---:|
 | WT17-12 | 1.114166 | 2.781249 | 3.807321 | 0.587187 | 1.018541 | 1.593575 |
 | *abcg1 abcg16* 17-12 | 1.043785 | 1.184983 | 2.206412 | 0.436856 | 0.751724 | 1.180981 |
 | WT17-3 | 0.697669 | 1.919532 | 2.617775 | 0.461886 | 0.796211 | 1.251586 |
 | *abcg1 abcg16* 17-3 | 0.399911 | 0.164666 | 0.565298 | 0.112578 | 0.179405 | 0.296189 |
 
-AZ는 영역별 요소 중앙값을 구한 뒤 15개 영역 중앙값, PEDI1은 요소 중앙값이다.
-합계는 요소마다 셀월+큐티클을 먼저 더한 뒤 중앙값을 계산했다.
-원본 해석 및 전체 누적 ODB는 변경하지 않았다. 마지막 프레임에만 새 필드를 추가했다.
+AZ values are the median of the 15 regional medians, each calculated over the elements in that region. PEDI1 values are medians over its elements.
+Totals are calculated by summing the cell-wall and cuticle contributions for each element before taking the median.
+The original analysis ODB and full cumulative ODB were left unchanged. New fields were added only to the last frame.
