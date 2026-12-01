@@ -3,7 +3,7 @@
 ## 1. Structural solution
 
 - Start from the case-local `Job-3.inp` and generate regional AZ sections. Keep this source input unchanged; it supplies the geometry and diagnostic material tables.
-- Use linear elasticity for every main structural solve. Run a separate elastoplastic diagnostic to determine when each AZ region should use softened elastic moduli. Diagnostic geometry and stress do not replace the main result.
+- Use linear elasticity for every main structural solve. Run a separate elastoplastic diagnostic to determine when each AZ region should use softened Young's moduli. Diagnostic geometry and stress do not replace the main result.
 - Control each AZ region independently using an equivalent-lambda completion band of 0.95–1.05. When a region first reaches this band in an accepted state, record its completion and request remeshing. Hold its accepted pressure on the same mesh; after remeshing, retain that pressure in the loading history and hold its additional pressure at zero while other regions continue loading.
 
 The table gives initial source AZ section thicknesses. In the existing folder and file names, `WT` denotes wild type and `MT` denotes *abcg1 abcg16*. The folders `MT17-3/` and `MT17-12/` correspond to *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12, respectively. Existing names are retained so that scripts and result links continue to work.
@@ -24,8 +24,8 @@ In all four cases, the PEDI section starts with 0.412 µm of cell wall and 0.194
 | Before its switching criterion is met | Linear elastic | Linear elastic + plastic | 15.48 | 61.50 |
 | After its accepted switch is applied at remeshing | Linear elastic | Linear elastic, without plasticity | 5.5728 | 27.675 |
 
-- **Material values:** Both layers use Poisson's ratio 0.49. The softened moduli retain 36% and 45% of the initial cell-wall and cuticle values. PEDI and internal walls retain their original moduli; the rigid-top material uses E = 60 MPa and ν = 0.49. No hyperelastic law is used.
-- **Main and diagnostic pair:** The two inputs use the same starting geometry, loads, boundary conditions and current elastic moduli. Plastic tables are present only in the diagnostic assignments for unsoftened AZ elements. All `*Plastic` blocks are removed from the submitted main input.
+- **Material values:** Both layers use Poisson's ratio 0.49. The softened Young's moduli are 36% and 45% of the unsoftened cell-wall and cuticle values, respectively. PEDI and internal walls retain their original moduli; the rigid-top material uses E = 60 MPa and ν = 0.49. No hyperelastic law is used.
+- **Main and diagnostic pair:** The two inputs use the same starting geometry, loads, boundary conditions and current Young's moduli. Plastic tables are present only in the diagnostic assignments for unsoftened AZ elements. All `*Plastic` blocks are removed from the submitted main input.
 - **Diagnostic yield:** The source tables use `σy/E = 0.175`, giving initial yield stresses of 2.709 MPa for the cell wall and 10.7625 MPa for the cuticle. This 17.5% is the source diagnostic yield strain, not the AZ completion target. The remaining yield allowance is updated from element history as described below.
 - **Regional criterion:** For each element, take the maximum cumulative diagnostic PEEQ across its matching layer/section points. An AZ region becomes ready when at least 50% of its elements have this value strictly greater than 0.01. The 50% is an element fraction, not a strain value.
 - **Independent switch:** Assess AZ01–AZ15 separately. A ready region switches both layers in the next remeshed main solve, without waiting for other regions. Its diagnostic assignments also become elastic-only. A region can finish its pressure-loading cycle without meeting the softening criterion.
@@ -47,7 +47,7 @@ This is scalar-history transfer for the switching rule, not a full constitutive 
 - Use an accepted main structural frame for geometry and pressure/length history, with the verified diagnostic history described in Section 1.2.
 - Preserve source polyline vertices while splitting shell segments. Carry section, layer, load-surface and boundary-set identity through the remesh.
 - For AZ01–AZ15, update each layer's thickness as `t = t₀ × (L₀/L)²`, where `t₀` is its initial thickness, `L₀` is the corresponding initial length and `L` is the length in the accepted deformed geometry. Reset the solver stress field at a new mesh reference.
-- Transfer each element's accepted diagnostic history through the recorded parent-child mapping. Apply the softened moduli to accepted-ready regions at this handoff; retain previously applied switches.
+- Transfer each element's accepted diagnostic history through the recorded parent-child mapping. Apply the softened Young's moduli to accepted-ready regions at this handoff; retain previously applied switches.
 - Retain the equal-Y top boundary and downward-resisting connector.
 - After remeshing, constrain the two outer endpoints of each AZ region whose additional applied pressure is zero within 10⁻¹² MPa:
 
@@ -71,7 +71,7 @@ We drew on the deformed-geometry remeshing approach described by Lee and Bathe (
 
 Estimating the final membrane tension required accounting for stress carried by each layer before and after remeshing. In our simulations, however, each remesh reset the stress field. To reconstruct stress across mesh resets, we drew on the incremental approach described by Pourboghrat et al. (2000) in *A hybrid membrane/shell method for calculating springback of anisotropic sheet metals undergoing axisymmetric loading*. We treated the signed meridional stress (`S11`) at each accepted segment endpoint as that segment's contribution and summed these values at matching points within each layer.
 
-**Reference comparison.** The median aggregation described in the [comparison table](../CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) applies only to that reference table. Those summary values were used only for a rough comparison between cases and were not used as data in the study's analyses.
+The median aggregation described in the [summary table](../CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) applies only to that table, which is provided to give a quick overview of the calculated values.
 
 ## 4. Code implementation and handoffs
 

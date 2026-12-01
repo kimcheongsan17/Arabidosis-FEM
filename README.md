@@ -12,9 +12,9 @@ In the existing folder and file names, `WT` denotes wild type and `MT` denotes *
 
 ## 2. Conditions
 
-- Initial Young's moduli: cell wall 15.48 MPa; cuticle 61.50 MPa. Poisson's ratio: 0.49.
+- Young's moduli: cell wall 15.48 MPa; cuticle 61.50 MPa. Poisson's ratio: 0.49.
 - EP diagnostic source yield ratio: 0.175. Each AZ set independently becomes ready when at least 50% of its elements have cumulative diagnostic PEEQ > 0.01.
-- Ready sets switch both layers at the next remesh. Retained stiffness factors: 0.36 and 0.45.
+- In the EP set, ready AZ regions switch both layers to softened Young's moduli at the next remesh. Retained stiffness factors: 0.36 and 0.45.
 - Individual equivalent-lambda completion band: 0.95–1.05.
 - Material, pressure, remeshing, thickness and boundary-condition code is unchanged from the validated source snapshot.
 - R2 changes postprocessing lineage selection only. The accepted source ODB and frame identify each mesh reset; input hashes, node coordinates and element connectivity still validate that link. Similar coordinates do not cause a reset to be skipped or counted twice. Conflicting records stop postprocessing.
@@ -30,7 +30,7 @@ The fresh validation invokes `01_EP/RUN_ALL.bat` and then `02_ELASTIC/RUN_ALL.ba
 
 ## 4. View completed results
 
-**Reference comparisons.** The median summaries in the [EP comparison table](01_EP/CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) and [elastic comparison table](02_ELASTIC/CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) were used only for rough comparison between cases. They were not used as data in the study's analyses.
+The median summaries in the [EP summary table](01_EP/CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) and [elastic summary table](02_ELASTIC/CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) are provided only to give a quick overview of the calculated values.
 
 - Each `<set>/<case>/run/V77_FINAL_RESULT.json` identifies that fresh run's final accepted ODB. Its matching `.inp` and `.sta` are in the same directory as the ODB.
 - `<set>/CUMULATIVE/OUTPUT/` contains reconstructed cumulative results after all four cases complete.

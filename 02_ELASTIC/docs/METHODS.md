@@ -3,7 +3,7 @@
 ## 1. Structural solution
 
 - Start from the case-local `Job-3.inp` and generate regional AZ sections.
-- Keep fixed linear-elastic moduli throughout the calculation.
+- Keep fixed Young's moduli throughout the linear-elastic calculation.
 - Control each AZ region independently using an equivalent-lambda completion band of 0.95–1.05. When a region first reaches this band in an accepted state, record its completion and request remeshing. Hold its accepted pressure on the same mesh; after remeshing, retain that pressure in the loading history and hold its additional pressure at zero while other regions continue loading.
 
 The table gives initial source AZ section thicknesses. In the existing folder and file names, `WT` denotes wild type and `MT` denotes *abcg1 abcg16*. The folders `MT17-3/` and `MT17-12/` correspond to *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12, respectively. Existing names are retained so that scripts and result links continue to work.
@@ -45,7 +45,7 @@ We drew on the deformed-geometry remeshing approach described by Lee and Bathe (
 
 Estimating the final membrane tension required accounting for stress carried by each layer before and after remeshing. In our simulations, however, each remesh reset the stress field. To reconstruct stress across mesh resets, we drew on the incremental approach described by Pourboghrat et al. (2000) in *A hybrid membrane/shell method for calculating springback of anisotropic sheet metals undergoing axisymmetric loading*. We treated the signed meridional stress (`S11`) at each accepted segment endpoint as that segment's contribution and summed these values at matching points within each layer.
 
-**Reference comparison.** The median aggregation described in the [comparison table](../CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) applies only to that reference table. Those summary values were used only for a rough comparison between cases and were not used as data in the study's analyses.
+The median aggregation described in the [summary table](../CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) applies only to that table, which is provided to give a quick overview of the calculated values.
 
 ## 4. Code implementation and handoffs
 

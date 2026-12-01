@@ -2,11 +2,11 @@
 
 These Abaqus models compare deformation and wall tension in the abscission zone (AZ) and the adjoining pedicel wall (PEDI1). This folder contains four pure linear-elastic cases. Plasticity, diagnostic PEEQ and material softening are disabled.
 
-The cell-wall and cuticle moduli are 15.48 and 61.50 MPa, respectively, with a Poisson's ratio of 0.49. The reference AZ pressure is 1.24 MPa. Each AZ region uses an independent equivalent-lambda completion band of 0.95–1.05. Large-deformation geometry remains enabled. See [Modeling methods](docs/METHODS.md) for the conditions and thicknesses.
+The cell-wall and cuticle Young's moduli are 15.48 and 61.50 MPa, respectively, with a Poisson's ratio of 0.49. The reference AZ pressure is 1.24 MPa. Each AZ region uses an independent equivalent-lambda completion band of 0.95–1.05. Large-deformation geometry remains enabled. See [Modeling methods](docs/METHODS.md) for the conditions and thicknesses.
 
 ## 1. Results from completed simulations
 
-**Reference comparison.** The [median comparison table](CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) provides summaries used only for a rough comparison between cases. These summary values were not used as data in the study's analyses.
+The [median summary table](CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) is provided only to give a quick overview of the calculated values.
 
 All four cases were run through this set's batch launcher, followed by cumulative-stress and membrane-tension reconstruction. Select a case below to view the final membrane-tension results in Abaqus/CAE. No rerun is needed.
 
