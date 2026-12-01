@@ -45,6 +45,8 @@ We drew on the deformed-geometry remeshing approach described by Lee and Bathe (
 
 Estimating the final membrane tension required accounting for stress carried by each layer before and after remeshing. In our simulations, however, each remesh reset the stress field. To reconstruct stress across mesh resets, we drew on the incremental approach described by Pourboghrat et al. (2000) in *A hybrid membrane/shell method for calculating springback of anisotropic sheet metals undergoing axisymmetric loading*. We treated the signed meridional stress (`S11`) at each accepted segment endpoint as that segment's contribution and summed these values at matching points within each layer.
 
+**Reference comparison.** The median aggregation described in the [comparison table](../CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) applies only to that reference table. Those summary values were used only for a rough comparison between cases and were not used as data in the study's analyses.
+
 ## 4. Code implementation and handoffs
 
 ### 4.1 Folder hierarchy

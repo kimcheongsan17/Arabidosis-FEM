@@ -30,6 +30,8 @@ The fresh validation invokes `01_EP/RUN_ALL.bat` and then `02_ELASTIC/RUN_ALL.ba
 
 ## 4. View completed results
 
+**Reference comparisons.** The median summaries in the [EP comparison table](01_EP/CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) and [elastic comparison table](02_ELASTIC/CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) were used only for rough comparison between cases. They were not used as data in the study's analyses.
+
 - Each `<set>/<case>/run/V77_FINAL_RESULT.json` identifies that fresh run's final accepted ODB. Its matching `.inp` and `.sta` are in the same directory as the ODB.
 - `<set>/CUMULATIVE/OUTPUT/` contains reconstructed cumulative results after all four cases complete.
 - `<set>/CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/` contains generated membrane-tension ODBs and element CSVs.

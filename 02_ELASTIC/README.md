@@ -6,6 +6,8 @@ The cell-wall and cuticle moduli are 15.48 and 61.50 MPa, respectively, with a P
 
 ## 1. Results from completed simulations
 
+**Reference comparison.** The [median comparison table](CUMULATIVE/PEDI1_AZ_OUTER_MEMBRANE_NPM/COMPARISON_NPM_KO.md) provides summaries used only for a rough comparison between cases. These summary values were not used as data in the study's analyses.
+
 All four cases were run through this set's batch launcher, followed by cumulative-stress and membrane-tension reconstruction. Select a case below to view the final membrane-tension results in Abaqus/CAE. No rerun is needed.
 
 In the existing folder and file names, `WT` denotes wild type and `MT` denotes *abcg1 abcg16*. The folders `MT17-3/` and `MT17-12/` correspond to *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12, respectively. Existing names are retained so that scripts and result links continue to work.
