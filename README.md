@@ -8,7 +8,7 @@
 - Both sets contain case-local `Job-3.inp`, configuration JSON, BAT launcher, four runtime Python modules, postprocessing code and documentation.
 - Test, monitoring and collection scripts are not part of this distribution.
 
-In the existing folder and file names, `MT` denotes *abcg1 abcg16*. The folders `MT17-3/` and `MT17-12/` correspond to *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12, respectively. Existing names are retained so that scripts and result links continue to work.
+In the existing folder and file names, `WT` denotes wild type and `MT` denotes *abcg1 abcg16*. The folders `MT17-3/` and `MT17-12/` correspond to *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12, respectively. Existing names are retained so that scripts and result links continue to work.
 
 ## 2. Conditions
 
@@ -26,7 +26,7 @@ In the existing folder and file names, `MT` denotes *abcg1 abcg16*. The folders 
 3. Run that set's `RUN_ALL.bat`. It runs four cases and then creates cumulative stress and membrane-tension ODBs.
 4. The launcher refuses existing case `run` folders to prevent mixing old and new results. Do not start duplicate batches.
 
-The fresh validation invokes `01_EP/RUN_ALL.bat` and then `02_ELASTIC/RUN_ALL.bat`, without `PostOnly` or reuse of completed cases. All eight cases, including WT17-12 and *abcg1 abcg16* 17-12, start from their local `Job-3.inp`. Previous runs remain outside this package in `Final_261129/Distribution`. External verification scripts are not part of the package.
+The fresh validation invokes `01_EP/RUN_ALL.bat` and then `02_ELASTIC/RUN_ALL.bat`, without `PostOnly` or reuse of completed cases. All eight cases, including wild type 17-12 and *abcg1 abcg16* 17-12, start from their local `Job-3.inp`. Previous runs remain outside this package in `Final_261129/Distribution`. External verification scripts are not part of the package.
 
 ## 4. View completed results
 
