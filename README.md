@@ -1,5 +1,7 @@
 # Arabidopsis AZ simulation distribution R2
 
+The `02_ELASTIC/` cases correspond to **Fig. 4d,e**, and the `01_EP/` cases correspond to **Supplementary Note 4**.
+
 ## 1. Folder contents
 
 - `01_EP/`: four cases with linear-elastic structural solves, separate elastoplastic PEEQ diagnostics and independent AZ softening.
