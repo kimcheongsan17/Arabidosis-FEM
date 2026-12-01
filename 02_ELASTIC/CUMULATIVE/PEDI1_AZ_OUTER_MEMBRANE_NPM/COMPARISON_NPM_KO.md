@@ -5,7 +5,7 @@
 응력은 층별 저장 표면값이다. 정확한 단면 적분력 SF1 또는 최종 평형 전달력이 아니다.
 양수는 인장, 음수는 압축. 절댓값 또는 양수 필터를 사용하지 않았다.
 
-표의 *abcg1 abcg16* 17-3과 *abcg1 abcg16* 17-12는 각각 기존 결과 폴더 `MT17-3`과 `MT17-12`에 해당한다. 파일 경로와 파일명에는 기존 ID를 유지했다.
+In the existing folder and file names, `MT` denotes *abcg1 abcg16*. The folders `MT17-3/` and `MT17-12/` correspond to *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12, respectively. Existing names are retained so that scripts and result links continue to work.
 
 | 케이스 | AZ 셀월 | AZ 큐티클 | AZ 합계 | PEDI1 셀월 | PEDI1 큐티클 | PEDI1 합계 |
 |---|---:|---:|---:|---:|---:|---:|

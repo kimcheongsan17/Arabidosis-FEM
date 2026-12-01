@@ -6,7 +6,7 @@
 - Keep fixed linear-elastic moduli throughout the calculation.
 - Control each AZ region independently using an equivalent-lambda completion band of 0.95–1.05. When a region first reaches this band in an accepted state, record its completion and request remeshing. Hold its accepted pressure on the same mesh; after remeshing, retain that pressure in the loading history and hold its additional pressure at zero while other regions continue loading.
 
-The table gives initial source AZ section thicknesses. The case labels *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12 correspond to the existing directory IDs `MT17-3` and `MT17-12`, respectively. These IDs are retained in file paths and filenames.
+The table gives initial source AZ section thicknesses. In the existing folder and file names, `MT` denotes *abcg1 abcg16*. The folders `MT17-3/` and `MT17-12/` correspond to *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12, respectively. Existing names are retained so that scripts and result links continue to work.
 
 | Case | Cell wall (µm) | Cuticle (µm) |
 |---|---:|---:|

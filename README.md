@@ -8,7 +8,7 @@
 - Both sets contain case-local `Job-3.inp`, configuration JSON, BAT launcher, four runtime Python modules, postprocessing code and documentation.
 - Test, monitoring and collection scripts are not part of this distribution.
 
-The case labels *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12 correspond to the existing directory IDs `MT17-3` and `MT17-12`, respectively. These IDs are retained in file paths and filenames.
+In the existing folder and file names, `MT` denotes *abcg1 abcg16*. The folders `MT17-3/` and `MT17-12/` correspond to *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12, respectively. Existing names are retained so that scripts and result links continue to work.
 
 ## 2. Conditions
 

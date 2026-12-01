@@ -10,7 +10,7 @@ The reference AZ pressure is 1.24 MPa. Each AZ region uses an independent equiva
 
 All four cases were run through this set's batch launcher, followed by cumulative-stress and membrane-tension reconstruction. Select a case below to view the final membrane-tension results in Abaqus/CAE. No rerun is needed.
 
-The case labels *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12 correspond to the existing directory IDs `MT17-3` and `MT17-12`, respectively. These IDs are retained in file paths and filenames.
+In the existing folder and file names, `MT` denotes *abcg1 abcg16*. The folders `MT17-3/` and `MT17-12/` correspond to *abcg1 abcg16* 17-3 and *abcg1 abcg16* 17-12, respectively. Existing names are retained so that scripts and result links continue to work.
 
 | Case | Membrane-tension result |
 |---|---|
